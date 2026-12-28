@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "catalogVersion": 4,
+  "catalogVersion": 6,
   "products": [
     {
       "name": "Acqua di Parma Colonia",
@@ -144,7 +144,8 @@
       "descEn": "A historic barbers' aftershave, born in Spain and much loved in Italy too.",
       "features": ["fresco_mentolato", "classico_barbiere"],
       "intensity": "media",
-      "aliases": ["floid", "floid genuine"]
+      "aliases": ["floid", "floid genuine"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/floid-genuine.jpg"
     },
     {
       "name": "Haslinger Schafmilch",
@@ -589,6 +590,97 @@
       "features": ["marino_acquatico", "fresco_mentolato"],
       "intensity": "leggera",
       "aliases": ["1805", "truefitt 1805"]
+    },
+    {
+      "name": "Geo F. Trumper Eucris",
+      "brand": "Geo F. Trumper",
+      "type": "sapone_crema",
+      "notesIt": "ribes nero, spezie, sandalo e muschio di quercia",
+      "notesEn": "blackcurrant, spices, sandalwood and oakmoss",
+      "descIt": "Classico inglese dal 1912, scuro ed elegante, icona della barberia londinese.",
+      "descEn": "An English classic since 1912, dark and elegant, an icon of the London barbershop.",
+      "features": ["speziato", "legnoso", "verde_erbaceo", "classico_barbiere"],
+      "intensity": "intensa",
+      "aliases": ["eucris", "trumper eucris", "geo f trumper eucris"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/eucris.jpg"
+    },
+    {
+      "name": "4711 Original Eau de Cologne",
+      "brand": "4711",
+      "type": "colonia",
+      "notesIt": "limone, bergamotto, lavanda e rosmarino",
+      "notesEn": "lemon, bergamot, lavender and rosemary",
+      "descIt": "La storica acqua di Colonia dal 1792, fresca e pulita; il numero è il civico della casa a Colonia.",
+      "descEn": "The historic eau de cologne since 1792, fresh and clean; the number is the house number in Cologne.",
+      "features": ["agrumato", "verde_erbaceo", "floreale", "classico_barbiere"],
+      "intensity": "leggera",
+      "aliases": ["4711", "4711 original", "acqua di colonia 4711"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/4711.jpg"
+    },
+    {
+      "name": "Floïd Mentolado Vigoroso",
+      "brand": "Floïd",
+      "type": "dopobarba",
+      "notesIt": "mentolo intenso, note talcate e un tocco di cannella",
+      "notesEn": "intense menthol, powdery notes and a touch of cinnamon",
+      "descIt": "Il Floïd spagnolo dal 1932: mentolo deciso e carattere da barbiere, per chi ama la botta di freddo.",
+      "descEn": "The Spanish Floïd since 1932: bold menthol and barbershop character, for those who love the cold blast.",
+      "features": ["fresco_mentolato", "talcato", "classico_barbiere", "speziato"],
+      "intensity": "intensa",
+      "aliases": ["floid vigoroso", "mentolado vigoroso", "floid mentolado vigoroso"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/floid-vigoroso.jpg"
+    },
+    {
+      "name": "Floïd Mentolado Suave",
+      "brand": "Floïd",
+      "type": "dopobarba",
+      "notesIt": "mentolo delicato, arancia e cardamomo, fondo di muschio e vaniglia",
+      "notesEn": "gentle menthol, orange and cardamom, a base of musk and vanilla",
+      "descIt": "Il fratello gentile del Vigoroso: stessa anima da barbiere, mentolo più morbido e portabile ogni giorno.",
+      "descEn": "The Vigoroso's gentler brother: the same barbershop soul, with softer menthol made for everyday use.",
+      "features": ["fresco_mentolato", "floreale", "legnoso", "classico_barbiere"],
+      "intensity": "media",
+      "aliases": ["floid suave", "mentolado suave", "floid mentolado suave"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/floid-suave.jpg"
+    },
+    {
+      "name": "Floïd Black",
+      "brand": "Floïd",
+      "type": "dopobarba",
+      "notesIt": "ananas e note fruttate, cuore di patchouli, caramello e vaniglia, fondo legnoso e ambrato",
+      "notesEn": "pineapple and fruity notes, a heart of patchouli, caramel and vanilla, a woody amber base",
+      "descIt": "Il Floïd moderno: dolce, fruttato e legnoso, lontanissimo dai classici mentolati di casa; fuori produzione da anni.",
+      "descEn": "The modern Floïd: sweet, fruity and woody, a world away from the house's classic menthol splashes; discontinued years ago.",
+      "features": ["fruttato", "dolce_gourmand", "legnoso", "floreale"],
+      "intensity": "intensa",
+      "aliases": ["floid black", "floid nero"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/floid-black.jpg"
+    },
+    {
+      "name": "Floïd Blue",
+      "brand": "Floïd",
+      "type": "dopobarba",
+      "notesIt": "fresco e pulito, mentolo leggero e fondo talcato da barbiere",
+      "notesEn": "fresh and clean, light menthol and a powdery barbershop dry-down",
+      "descIt": "La versione leggera e fresca, dal liquido azzurro: fuori produzione da anni, è diventato un piccolo mito tra gli appassionati.",
+      "descEn": "The light, fresh version with the blue liquid: discontinued years ago, it has become a small legend among enthusiasts.",
+      "features": ["fresco_mentolato", "marino_acquatico", "talcato", "classico_barbiere"],
+      "intensity": "leggera",
+      "aliases": ["floid blue", "floid blu"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/floid-blue.jpg"
+    },
+    {
+      "name": "Geo F. Trumper Eucris Skin Food",
+      "brand": "Geo F. Trumper",
+      "type": "dopobarba",
+      "notesIt": "ribes nero, spezie, sandalo e muschio di quercia",
+      "notesEn": "blackcurrant, spices, sandalwood and oakmoss",
+      "descIt": "Il dopobarba della linea Eucris: gel leggero alla glicerina, anche prebarba, che lenisce la pelle con la stessa fragranza scura del sapone.",
+      "descEn": "The Eucris line's aftershave: a light glycerine gel, also a pre-shave, that soothes the skin with the same dark scent as the soap.",
+      "features": ["speziato", "legnoso", "verde_erbaceo", "classico_barbiere"],
+      "intensity": "media",
+      "aliases": ["eucris skin food", "eucris aftershave", "eucris dopobarba", "trumper eucris skin food", "skin food eucris"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/eucris-aftershave.jpg"
     }
   ]
 }
