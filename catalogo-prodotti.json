@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "catalogVersion": 8,
+  "catalogVersion": 9,
   "products": [
     {
       "name": "Acqua di Parma Colonia",
@@ -12,7 +12,8 @@
       "descEn": "The Parma house's classic cologne, an icon of Italian elegance.",
       "features": ["agrumato", "floreale", "classico_barbiere"],
       "intensity": "leggera",
-      "aliases": ["adp colonia", "acqua di parma"]
+      "aliases": ["adp colonia", "acqua di parma"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/acqua-di-parma-colonia.jpg"
     },
     {
       "name": "Aqua Velva Ice Blue",
@@ -24,7 +25,8 @@
       "descEn": "A historic American aftershave, famous for its icy menthol kick.",
       "features": ["fresco_mentolato"],
       "intensity": "intensa",
-      "aliases": ["aqua velva", "ice blue"]
+      "aliases": ["aqua velva", "ice blue"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/aqua-velva-ice-blue.jpg"
     },
     {
       "name": "Arko",
@@ -36,7 +38,8 @@
       "descEn": "Turkish shaving soap stick, inexpensive with an easy lather, a barbers' favourite.",
       "features": ["agrumato", "fresco_mentolato"],
       "intensity": "media",
-      "aliases": ["arko stick"]
+      "aliases": ["arko stick"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/arko.jpg"
     },
     {
       "name": "Barrister and Mann Seville",
@@ -48,7 +51,8 @@
       "descEn": "American artisan soap inspired by Seville's barbers and classic colognes.",
       "features": ["agrumato", "floreale", "classico_barbiere"],
       "intensity": "media",
-      "aliases": ["seville", "b&m seville"]
+      "aliases": ["seville", "b&m seville"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/barrister-mann-seville.jpg"
     },
     {
       "name": "Barrister and Mann Waves",
@@ -60,7 +64,8 @@
       "descEn": "American artisan soap with an aquatic scent, inspired by fresh 1990s fragrances.",
       "features": ["marino_acquatico", "fresco_mentolato"],
       "intensity": "leggera",
-      "aliases": ["waves", "b&m waves"]
+      "aliases": ["waves", "b&m waves"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/barrister-mann-waves.jpg"
     },
     {
       "name": "Barrister and Mann Le Grand Chypre",
@@ -72,7 +77,8 @@
       "descEn": "American artisan soap built on a chypre accord, elegant and complex.",
       "features": ["legnoso", "speziato"],
       "intensity": "intensa",
-      "aliases": ["le grand chypre", "grand chypre", "b&m chypre"]
+      "aliases": ["le grand chypre", "grand chypre", "b&m chypre"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/barrister-mann-le-grand-chypre.jpg"
     },
     {
       "name": "Sandalo indiano",
@@ -84,7 +90,8 @@
       "descEn": "Shaving soap by the historic Milanese house Bignoli, dedicated to sandalwood in a classic, elegant key.",
       "features": ["legnoso", "classico_barbiere", "speziato"],
       "intensity": "media",
-      "aliases": ["sandalo bignoli", "bignoli sandalo", "sandalo indiano bignoli"]
+      "aliases": ["sandalo bignoli", "bignoli sandalo", "sandalo indiano bignoli"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/bignoli-sandalo-indiano.jpg"
     },
     {
       "name": "Brut Original",
@@ -96,7 +103,8 @@
       "descEn": "A classic French aftershave, in barbershops around the world for decades.",
       "features": ["verde_erbaceo", "speziato"],
       "intensity": "media",
-      "aliases": ["brut"]
+      "aliases": ["brut"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/brut-original.jpg"
     },
     {
       "name": "Cella",
@@ -108,7 +116,8 @@
       "descEn": "Italian almond shaving cream, a classic of the Italian barbering tradition.",
       "features": ["dolce_gourmand"],
       "intensity": "media",
-      "aliases": ["cella mandorla", "cella almond", "cella rossa"]
+      "aliases": ["cella mandorla", "cella almond", "cella rossa"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella.jpg"
     },
     {
       "name": "Cella Bio Aloe Vera",
@@ -120,7 +129,8 @@
       "descEn": "The organic version of Cella cream, with aloe vera, made for sensitive skin.",
       "features": ["verde_erbaceo", "fresco_mentolato"],
       "intensity": "leggera",
-      "aliases": ["cella bio", "cella aloe"]
+      "aliases": ["cella bio", "cella aloe"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-bio.jpg"
     },
     {
       "name": "Denim Original",
@@ -132,7 +142,8 @@
       "descEn": "A very popular Italian aftershave with a bold, spicy character.",
       "features": ["speziato", "classico_barbiere"],
       "intensity": "media",
-      "aliases": ["denim"]
+      "aliases": ["denim"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/denim-original.jpg"
     },
     {
       "name": "Floïd The Genuine",
@@ -157,7 +168,8 @@
       "descEn": "Austrian soap with sheep milk and lanolin, small and very moisturising.",
       "features": ["talcato"],
       "intensity": "leggera",
-      "aliases": ["haslinger", "schafmilch"]
+      "aliases": ["haslinger", "schafmilch"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/haslinger-schafmilch.jpg"
     },
     {
       "name": "La Toja",
@@ -169,7 +181,8 @@
       "descEn": "Spanish soap stick with mineral salts from the La Toja springs.",
       "features": ["classico_barbiere", "marino_acquatico"],
       "intensity": "leggera",
-      "aliases": ["la toja stick", "toja"]
+      "aliases": ["la toja stick", "toja"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/la-toja.jpg"
     },
     {
       "name": "Martin de Candre Original",
@@ -181,7 +194,8 @@
       "descEn": "French artisan soap, long matured, among the most appreciated in the world.",
       "features": ["floreale", "verde_erbaceo"],
       "intensity": "media",
-      "aliases": ["martin de candre", "mdc", "mdc original"]
+      "aliases": ["martin de candre", "mdc", "mdc original"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/martin-de-candre-original.jpg"
     },
     {
       "name": "Mitchell's Wool Fat",
@@ -193,7 +207,8 @@
       "descEn": "English lanolin soap, a traditional Yorkshire recipe.",
       "features": ["talcato"],
       "intensity": "leggera",
-      "aliases": ["mitchells wool fat", "mwf", "wool fat"]
+      "aliases": ["mitchells wool fat", "mwf", "wool fat"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/mitchells-wool-fat.jpg"
     },
     {
       "name": "Noble Otter Barrbarr",
@@ -205,7 +220,8 @@
       "descEn": "American artisan soap recreating the classic barbershop scent.",
       "features": ["talcato", "classico_barbiere"],
       "intensity": "leggera",
-      "aliases": ["barrbarr"]
+      "aliases": ["barrbarr"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/noble-otter-barrbarr.jpg"
     },
     {
       "name": "Noble Otter Orbit",
@@ -217,7 +233,8 @@
       "descEn": "American artisan soap with a cooling agent, for a space-cold sensation.",
       "features": ["marino_acquatico", "fresco_mentolato"],
       "intensity": "media",
-      "aliases": ["orbit"]
+      "aliases": ["orbit"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/noble-otter-orbit.jpg"
     },
     {
       "name": "Noble Otter Lonestar",
@@ -229,7 +246,8 @@
       "descEn": "American artisan soap inspired by Texas landscapes and woods.",
       "features": ["legnoso", "dolce_gourmand"],
       "intensity": "media",
-      "aliases": ["lonestar"]
+      "aliases": ["lonestar"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/noble-otter-lonestar.jpg"
     },
     {
       "name": "Old Spice Original",
@@ -241,7 +259,8 @@
       "descEn": "A legendary American aftershave, in its historic white bottle.",
       "features": ["speziato", "classico_barbiere"],
       "intensity": "media",
-      "aliases": ["old spice"]
+      "aliases": ["old spice"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/old-spice-original.jpg"
     },
     {
       "name": "Palmolive Classic",
@@ -253,7 +272,8 @@
       "descEn": "A simple, inexpensive shaving soap stick, on European shelves for decades.",
       "features": ["verde_erbaceo"],
       "intensity": "leggera",
-      "aliases": ["palmolive"]
+      "aliases": ["palmolive"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/palmolive-classic.jpg"
     },
     {
       "name": "Marrakech",
@@ -278,7 +298,8 @@
       "descEn": "A historic Italian aftershave in its characteristic pine-cone bottle.",
       "features": ["verde_erbaceo", "legnoso"],
       "intensity": "media",
-      "aliases": ["pino silvestre vidal"]
+      "aliases": ["pino silvestre vidal"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/pino-silvestre.jpg"
     },
     {
       "name": "Prep",
@@ -290,7 +311,8 @@
       "descEn": "Italian multi-purpose cream with menthol and camphor, a pre- and post-shave classic.",
       "features": ["fresco_mentolato", "classico_barbiere"],
       "intensity": "media",
-      "aliases": ["prep crema", "prep prebarba"]
+      "aliases": ["prep crema", "prep prebarba"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/prep.jpg"
     },
     {
       "name": "Proraso Verde",
@@ -302,7 +324,8 @@
       "descEn": "The refreshing line by Proraso, the classic Florentine shaving brand.",
       "features": ["fresco_mentolato"],
       "intensity": "media",
-      "aliases": ["proraso eucalyptus", "proraso eucalipto", "proraso green"]
+      "aliases": ["proraso eucalyptus", "proraso eucalipto", "proraso green"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-verde.jpg"
     },
     {
       "name": "Proraso Bianco",
@@ -314,7 +337,8 @@
       "descEn": "Proraso's line made for sensitive skin and delicate beards.",
       "features": ["verde_erbaceo"],
       "intensity": "leggera",
-      "aliases": ["proraso white", "proraso sensitive"]
+      "aliases": ["proraso white", "proraso sensitive"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-bianco.jpg"
     },
     {
       "name": "Proraso Rosso",
@@ -326,7 +350,8 @@
       "descEn": "Proraso's line for tough, thick beards, with a warm sandalwood scent.",
       "features": ["legnoso"],
       "intensity": "media",
-      "aliases": ["proraso red", "proraso sandalwood", "proraso sandalo"]
+      "aliases": ["proraso red", "proraso sandalwood", "proraso sandalo"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-rosso.jpg"
     },
     {
       "name": "Proraso Blu",
@@ -338,7 +363,8 @@
       "descEn": "Proraso's protective, moisturising line, with aloe vera.",
       "features": ["fresco_mentolato", "talcato"],
       "intensity": "leggera",
-      "aliases": ["proraso blue"]
+      "aliases": ["proraso blue"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-blu-dopobarba.jpg"
     },
     {
       "name": "Proraso Giallo",
@@ -350,7 +376,8 @@
       "descEn": "Proraso's nourishing line, with cocoa and shea butter.",
       "features": ["dolce_gourmand"],
       "intensity": "media",
-      "aliases": ["proraso yellow"]
+      "aliases": ["proraso yellow"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-giallo.jpg"
     },
     {
       "name": "RazoRock XXX",
@@ -362,7 +389,8 @@
       "descEn": "Italian-Canadian soap inspired by classic Italian colognes.",
       "features": ["agrumato", "floreale"],
       "intensity": "leggera",
-      "aliases": ["razorock xxx", "xxx"]
+      "aliases": ["razorock xxx", "xxx"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/razorock-xxx.jpg"
     },
     {
       "name": "Saponificio Varesino Felce Aromatica",
@@ -374,7 +402,8 @@
       "descEn": "Premium Italian soap inspired by fern and green essences.",
       "features": ["verde_erbaceo", "fresco_mentolato"],
       "intensity": "media",
-      "aliases": ["felce aromatica", "sv felce"]
+      "aliases": ["felce aromatica", "sv felce"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/sv-felce-aromatica.jpg"
     },
     {
       "name": "Saponificio Varesino Mirto di Sardegna",
@@ -386,7 +415,8 @@
       "descEn": "Premium Italian soap dedicated to myrtle and Sardinian Mediterranean scrub.",
       "features": ["verde_erbaceo", "marino_acquatico"],
       "intensity": "media",
-      "aliases": ["mirto di sardegna", "sv mirto"]
+      "aliases": ["mirto di sardegna", "sv mirto"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/sv-mirto-di-sardegna.jpg"
     },
     {
       "name": "Saponificio Varesino Cubebe",
@@ -398,7 +428,8 @@
       "descEn": "Premium Italian soap named after cubeb pepper.",
       "features": ["agrumato", "speziato"],
       "intensity": "media",
-      "aliases": ["cubebe", "sv cubebe"]
+      "aliases": ["cubebe", "sv cubebe"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/sv-cubebe.jpg"
     },
     {
       "name": "Saponificio Varesino Opuntia",
@@ -410,7 +441,8 @@
       "descEn": "Premium Italian soap with prickly pear extract.",
       "features": ["fruttato", "verde_erbaceo"],
       "intensity": "leggera",
-      "aliases": ["opuntia", "sv opuntia"]
+      "aliases": ["opuntia", "sv opuntia"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/sv-opuntia.jpg"
     },
     {
       "name": "Saponificio Varesino Dolomiti",
@@ -422,7 +454,8 @@
       "descEn": "Premium Italian soap inspired by Dolomites air and woods.",
       "features": ["verde_erbaceo", "legnoso"],
       "intensity": "media",
-      "aliases": ["dolomiti", "sv dolomiti"]
+      "aliases": ["dolomiti", "sv dolomiti"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/sv-dolomiti.jpg"
     },
     {
       "name": "Speick Men",
@@ -434,7 +467,8 @@
       "descEn": "German line with alpine speick valerian extract, used for generations.",
       "features": ["verde_erbaceo", "floreale"],
       "intensity": "leggera",
-      "aliases": ["speick"]
+      "aliases": ["speick"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/speick-men.jpg"
     },
     {
       "name": "Stirling Executive Man",
@@ -446,7 +480,8 @@
       "descEn": "American artisan soap inspired by elegant modern men's fragrances.",
       "features": ["fruttato", "agrumato"],
       "intensity": "media",
-      "aliases": ["executive man"]
+      "aliases": ["executive man"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/stirling-executive-man.jpg"
     },
     {
       "name": "Stirling Sharp Dressed Man",
@@ -458,7 +493,8 @@
       "descEn": "American artisan soap with an elegant green scent, inspired by Irish colognes.",
       "features": ["verde_erbaceo", "talcato"],
       "intensity": "media",
-      "aliases": ["sharp dressed man"]
+      "aliases": ["sharp dressed man"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/stirling-sharp-dressed-man.jpg"
     },
     {
       "name": "Stirling Barbershop",
@@ -470,7 +506,8 @@
       "descEn": "American artisan soap recreating the powdery feel of the classic barbershop.",
       "features": ["talcato", "classico_barbiere"],
       "intensity": "media",
-      "aliases": ["stirling barbershop"]
+      "aliases": ["stirling barbershop"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/stirling-barbershop.jpg"
     },
     {
       "name": "Stirling Margaritas in the Arctic",
@@ -482,7 +519,8 @@
       "descEn": "American artisan lime soap with a strong dose of icy menthol.",
       "features": ["agrumato", "fresco_mentolato"],
       "intensity": "intensa",
-      "aliases": ["margaritas in the arctic", "margaritas arctic"]
+      "aliases": ["margaritas in the arctic", "margaritas arctic"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/stirling-margaritas-in-the-arctic.jpg"
     },
     {
       "name": "Stirling Orange Chill",
@@ -494,7 +532,8 @@
       "descEn": "American artisan orange soap with refreshing menthol.",
       "features": ["agrumato", "fresco_mentolato"],
       "intensity": "media",
-      "aliases": ["orange chill"]
+      "aliases": ["orange chill"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/stirling-orange-chill.jpg"
     },
     {
       "name": "Tabac Original",
@@ -506,7 +545,8 @@
       "descEn": "A historic German soap, a wet-shaving reference for decades.",
       "features": ["floreale", "speziato", "classico_barbiere"],
       "intensity": "intensa",
-      "aliases": ["tabac"]
+      "aliases": ["tabac"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original.jpg"
     },
     {
       "name": "Taylor of Old Bond Street Sandalwood",
@@ -518,7 +558,8 @@
       "descEn": "Shaving cream from the historic English house in Jermyn Street, London.",
       "features": ["legnoso", "classico_barbiere"],
       "intensity": "media",
-      "aliases": ["tobs sandalwood", "tobs sandalo", "taylor sandalwood"]
+      "aliases": ["tobs sandalwood", "tobs sandalo", "taylor sandalwood"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tobs-sandalwood.jpg"
     },
     {
       "name": "Taylor of Old Bond Street Eton College",
@@ -530,7 +571,8 @@
       "descEn": "English shaving cream dedicated to the Eton College tradition.",
       "features": ["agrumato", "fresco_mentolato"],
       "intensity": "leggera",
-      "aliases": ["eton college", "tobs eton"]
+      "aliases": ["eton college", "tobs eton"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tobs-eton-college.jpg"
     },
     {
       "name": "The Goodfellas' Smile Abysso",
@@ -542,7 +584,8 @@
       "descEn": "Italian soap inspired by sea depths and modern aquatic fragrances.",
       "features": ["marino_acquatico", "fresco_mentolato"],
       "intensity": "media",
-      "aliases": ["abysso", "goodfellas abysso"]
+      "aliases": ["abysso", "goodfellas abysso"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-abysso.jpg"
     },
     {
       "name": "Amber Fougere",
@@ -554,7 +597,8 @@
       "descEn": "Italian shaving soap giving an amber twist to the classic barbershop fougère family.",
       "features": ["floreale", "speziato", "classico_barbiere"],
       "intensity": "media",
-      "aliases": ["amber fougere goodfellas", "goodfellas amber", "fougere"]
+      "aliases": ["amber fougere goodfellas", "goodfellas amber", "fougere"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-amber-fougere.jpg"
     },
     {
       "name": "The Goodfellas' Smile Sea Citrus",
@@ -566,7 +610,8 @@
       "descEn": "Italian soap combining Mediterranean citrus and sea breeze.",
       "features": ["agrumato", "marino_acquatico"],
       "intensity": "leggera",
-      "aliases": ["sea citrus", "goodfellas sea citrus"]
+      "aliases": ["sea citrus", "goodfellas sea citrus"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-sea-citrus.jpg"
     },
     {
       "name": "The Goodfellas' Smile Re Nero",
@@ -578,7 +623,8 @@
       "descEn": "Italian soap with a dark, spicy character, among the line's most intense.",
       "features": ["speziato", "legnoso"],
       "intensity": "intensa",
-      "aliases": ["re nero", "goodfellas re nero"]
+      "aliases": ["re nero", "goodfellas re nero"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-re-nero.jpg"
     },
     {
       "name": "Truefitt & Hill 1805",
@@ -590,7 +636,8 @@
       "descEn": "Soap from the world's oldest barbershop, founded in London in 1805.",
       "features": ["marino_acquatico", "fresco_mentolato"],
       "intensity": "leggera",
-      "aliases": ["1805", "truefitt 1805"]
+      "aliases": ["1805", "truefitt 1805"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/truefitt-hill-1805.jpg"
     },
     {
       "name": "Geo F. Trumper Eucris",
@@ -1031,7 +1078,8 @@
       "descEn": "Italian artisan aftershave in the same fragrance as the soap: dedicated to Alpine wormwood: fresh, herbal and original, with no anise notes.",
       "features": ["verde_erbaceo"],
       "intensity": "media",
-      "aliases": ["absinthium dopobarba", "artemisia dopobarba", "absinthium artemisia dopobarba", "extro absinthium dopobarba"]
+      "aliases": ["absinthium dopobarba", "artemisia dopobarba", "absinthium artemisia dopobarba", "extro absinthium dopobarba"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/extro-absinthium-artemisia-dopobarba.jpg"
     },
     {
       "name": "Arancia Italiana",
@@ -1108,7 +1156,8 @@
       "descEn": "Italian artisan aftershave in the same fragrance as the soap: a refined, opulent bouquet, fruity and floral over a woody-amber base.",
       "features": ["fruttato", "floreale", "legnoso"],
       "intensity": "media",
-      "aliases": ["barocco dopobarba", "extro barocco dopobarba"]
+      "aliases": ["barocco dopobarba", "extro barocco dopobarba"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/extro-barocco-dopobarba.jpg"
     },
     {
       "name": "Bay Rum",
@@ -1263,7 +1312,8 @@
       "descEn": "Italian artisan aftershave in the same fragrance as the soap: fresh and seductive, inspired by Cologne Impériale: green citrus and a floral heart.",
       "features": ["agrumato", "verde_erbaceo", "floreale"],
       "intensity": "leggera",
-      "aliases": ["casanova dopobarba", "extro casanova dopobarba"]
+      "aliases": ["casanova dopobarba", "extro casanova dopobarba"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/extro-casanova-dopobarba.jpg"
     },
     {
       "name": "Conte di Puglia",
@@ -1790,7 +1840,8 @@
       "descEn": "Italian artisan shaving soap inspired by the Milanese aperitif: rhubarb and chinotto among spices, aromatic herbs and orange wood.",
       "features": ["agrumato", "speziato", "verde_erbaceo", "legnoso"],
       "intensity": "media",
-      "aliases": ["milano", "extro milano"]
+      "aliases": ["milano", "extro milano"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/extro-milano.jpg"
     },
     {
       "name": "Milano Dopobarba",
@@ -1841,7 +1892,8 @@
       "descEn": "Italian artisan shaving soap created with Turin's Piemont chocolate house: a gourmand of cocoa, rum, vanilla and caramel.",
       "features": ["dolce_gourmand"],
       "intensity": "intensa",
-      "aliases": ["piemont", "extro piemont"]
+      "aliases": ["piemont", "extro piemont"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/extro-piemont.jpg"
     },
     {
       "name": "Piemont Dopobarba",
@@ -2022,7 +2074,8 @@
       "descEn": "Italian artisan shaving soap, a homage to a 1927 fragrance: citrus and mint, a floral, spicy heart and a warm balsamic base with a delicate oud.",
       "features": ["agrumato", "fresco_mentolato", "floreale", "speziato"],
       "intensity": "media",
-      "aliases": ["terra degli dei", "terra degli dei 1927", "extro terra degli dei"]
+      "aliases": ["terra degli dei", "terra degli dei 1927", "extro terra degli dei"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/extro-terra-degli-dei-1927.jpg"
     },
     {
       "name": "Terra degli Dei 1927 Dopobarba",
@@ -2073,7 +2126,8 @@
       "descEn": "Italian artisan shaving soap, a homage to Sicily and the scent of freshly pressed grape must: fruit and citrus, warm spices and a vanilla finish.",
       "features": ["agrumato", "fruttato", "speziato", "dolce_gourmand"],
       "intensity": "media",
-      "aliases": ["trinakria", "extro trinakria"]
+      "aliases": ["trinakria", "extro trinakria"],
+      "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/extro-trinakria.jpg"
     },
     {
       "name": "Trinakria Dopobarba",
