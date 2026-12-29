@@ -1,6 +1,6 @@
 {
  "version": 1,
- "catalogVersion": 16,
+ "catalogVersion": 17,
  "products": [
   {
    "name": "Acqua di Parma Colonia",
@@ -10784,6 +10784,863 @@
     "cella colonia lavanda"
    ],
    "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-eau-de-lavande.jpg",
+   "discontinued": true
+  },
+  {
+   "name": "D.R. Harris Arlington Sapone",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "agrumi e felce: limone, bergamotto, arancia e neroli, con rosa e muschio",
+   "notesEn": "citrus and fern: lemon, bergamot, orange and neroli, with rose and musk",
+   "descIt": "Sapone da barba duro, lavorato a tripla macinazione: la fragranza firma della casa, un classico accordo di agrumi e felce, fresco e luminoso.",
+   "descEn": "Hard shaving soap, triple-milled: the house's signature fragrance, a classic blend of citrus and fern, fresh and bright.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "dr harris arlington sapone",
+    "harris arlington sapone",
+    "arlington sapone",
+    "dr harris arlington soap"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-arlington-sapone.jpg"
+  },
+  {
+   "name": "D.R. Harris Arlington",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "agrumi e felce: limone, bergamotto, arancia e neroli, con rosa e muschio",
+   "notesEn": "citrus and fern: lemon, bergamot, orange and neroli, with rose and musk",
+   "descIt": "Crema da barba: il classico accordo di agrumi e felce della casa, fresco, luminoso e mai invadente.",
+   "descEn": "Shaving cream: the house's classic citrus and fern blend, fresh, bright and never overpowering.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "dr harris arlington",
+    "d r harris arlington",
+    "harris arlington",
+    "arlington crema",
+    "dr harris arlington crema"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-arlington.jpg"
+  },
+  {
+   "name": "D.R. Harris Arlington Dopobarba",
+   "brand": "D.R. Harris",
+   "type": "dopobarba",
+   "notesIt": "agrumi e felce: limone, bergamotto, arancia e neroli, con rosa e muschio",
+   "notesEn": "citrus and fern: lemon, bergamot, orange and neroli, with rose and musk",
+   "descIt": "Dopobarba: agrumi e felce in una lozione fresca e stimolante, la firma classica della casa dal carattere pulito.",
+   "descEn": "Aftershave: citrus and fern in a fresh, stimulating lotion, the house's classic signature with a clean character.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "dr harris arlington dopobarba",
+    "arlington dopobarba",
+    "arlington aftershave",
+    "harris arlington dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-arlington-dopobarba.jpg"
+  },
+  {
+   "name": "D.R. Harris Arlington Latte Dopobarba",
+   "brand": "D.R. Harris",
+   "type": "dopobarba",
+   "notesIt": "agrumi e felce: limone, bergamotto, arancia e neroli, con rosa e muschio",
+   "notesEn": "citrus and fern: lemon, bergamot, orange and neroli, with rose and musk",
+   "descIt": "Latte dopobarba senza alcool: lo stesso accordo di agrumi e felce della linea, in versione morbida e delicata.",
+   "descEn": "Alcohol-free aftershave milk: the same citrus and fern blend of the range, in a soft, gentle version.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "dr harris arlington latte dopobarba",
+    "arlington latte dopobarba",
+    "arlington latte",
+    "arlington milk"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-arlington-latte-dopobarba.jpg"
+  },
+  {
+   "name": "D.R. Harris Arlington Colonia",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "agrumi e felce: limone, bergamotto, arancia e neroli, con rosa e muschio",
+   "notesEn": "citrus and fern: lemon, bergamot, orange and neroli, with rose and musk",
+   "descIt": "Colonia: agrumi e felce in versione più concentrata del dopobarba, vivace ma sempre sottile e pulita.",
+   "descEn": "Cologne: citrus and fern in a more concentrated version than the aftershave, lively yet always subtle and clean.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "dr harris arlington colonia",
+    "arlington colonia",
+    "arlington cologne",
+    "harris arlington colonia"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-arlington-colonia.jpg"
+  },
+  {
+   "name": "D.R. Harris Arlington Prebarba",
+   "brand": "D.R. Harris",
+   "type": "prebarba",
+   "notesIt": "agrumi e felce: limone, bergamotto, arancia e neroli, con rosa e muschio",
+   "notesEn": "citrus and fern: lemon, bergamot, orange and neroli, with rose and musk",
+   "descIt": "Prebarba: lozione dal profumo di agrumi e felce, lo stesso accordo classico di tutta la linea Arlington.",
+   "descEn": "Pre-shave: a lotion scented with citrus and fern, the same classic blend as the whole Arlington range.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "dr harris arlington prebarba",
+    "arlington prebarba",
+    "arlington pre shave",
+    "harris arlington prebarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-arlington-prebarba.jpg"
+  },
+  {
+   "name": "D.R. Harris Marlborough Sapone",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "legni di cedro e sandalo, con un tocco speziato",
+   "notesEn": "cedar and sandalwood, with a touch of spice",
+   "descIt": "Sapone da barba duro, lavorato a tripla macinazione: miscela calda e sottile di legni, cedro e sandalo, con un tocco speziato.",
+   "descEn": "Hard shaving soap, triple-milled: a warm, subtle blend of woods, cedar and sandalwood, with a touch of spice.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris marlborough sapone",
+    "harris marlborough sapone",
+    "marlborough sapone",
+    "dr harris marlborough soap"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-marlborough-sapone.jpg"
+  },
+  {
+   "name": "D.R. Harris Marlborough",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "legni di cedro e sandalo, con un tocco speziato",
+   "notesEn": "cedar and sandalwood, with a touch of spice",
+   "descIt": "Crema da barba: legni caldi e sottili — cedro e sandalo — con un leggero tocco speziato.",
+   "descEn": "Shaving cream: warm, subtle woods — cedar and sandalwood — with a light touch of spice.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris marlborough",
+    "d r harris marlborough",
+    "harris marlborough",
+    "marlborough crema",
+    "dr harris marlborough crema"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-marlborough.jpg"
+  },
+  {
+   "name": "D.R. Harris Marlborough Dopobarba",
+   "brand": "D.R. Harris",
+   "type": "dopobarba",
+   "notesIt": "legni di cedro e sandalo, con un tocco speziato",
+   "notesEn": "cedar and sandalwood, with a touch of spice",
+   "descIt": "Dopobarba: miscela calda di cedro e sandalo, più leggera e fresca del classico Sandalwood della casa.",
+   "descEn": "Aftershave: a warm blend of cedar and sandalwood, lighter and fresher than the house's classic Sandalwood.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris marlborough dopobarba",
+    "marlborough dopobarba",
+    "marlborough aftershave",
+    "harris marlborough dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-marlborough-dopobarba.jpg"
+  },
+  {
+   "name": "D.R. Harris Marlborough Colonia",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "legni di cedro e sandalo, con un tocco speziato",
+   "notesEn": "cedar and sandalwood, with a touch of spice",
+   "descIt": "Colonia: cedro e sandalo con note speziate, in versione più concentrata e persistente del dopobarba.",
+   "descEn": "Cologne: cedar and sandalwood with spicy notes, in a more concentrated, longer-lasting version than the aftershave.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris marlborough colonia",
+    "marlborough colonia",
+    "marlborough cologne",
+    "harris marlborough colonia"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-marlborough-colonia.jpg"
+  },
+  {
+   "name": "D.R. Harris Sandalwood Sapone",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "sandalo con eucalipto, bergamotto, canfora, chiodi di garofano e vetiver",
+   "notesEn": "sandalwood with eucalyptus, bergamot, camphor, clove and vetiver",
+   "descIt": "Sapone da barba duro, lavorato a tripla macinazione: il sandalo classico della casa, esotico e speziato, con eucalipto, canfora e vetiver.",
+   "descEn": "Hard shaving soap, triple-milled: the house's classic sandalwood, exotic and spicy, with eucalyptus, camphor and vetiver.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "dr harris sandalwood sapone",
+    "harris sandalwood sapone",
+    "dr harris sandalwood soap"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-sandalwood-sapone.jpg"
+  },
+  {
+   "name": "D.R. Harris Sandalwood",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "sandalo con eucalipto, bergamotto, canfora, chiodi di garofano e vetiver",
+   "notesEn": "sandalwood with eucalyptus, bergamot, camphor, clove and vetiver",
+   "descIt": "Crema da barba: il classico sandalo della casa, esotico e speziato, con eucalipto, bergamotto, canfora, garofano e vetiver.",
+   "descEn": "Shaving cream: the house's classic sandalwood, exotic and spicy, with eucalyptus, bergamot, camphor, clove and vetiver.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "dr harris sandalwood",
+    "d r harris sandalwood",
+    "harris sandalwood",
+    "dr harris sandalwood crema"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-sandalwood.jpg"
+  },
+  {
+   "name": "D.R. Harris Sandalwood Dopobarba",
+   "brand": "D.R. Harris",
+   "type": "dopobarba",
+   "notesIt": "sandalo con eucalipto, canfora, chiodi di garofano, bergamotto, neroli, ylang ylang, patchouli e rosmarino",
+   "notesEn": "sandalwood with eucalyptus, camphor, clove, bergamot, neroli, ylang ylang, patchouli and rosemary",
+   "descIt": "Dopobarba: fragranza maschile e decisa, costruita sull'essenza di sandalo con eucalipto, canfora, garofano e patchouli.",
+   "descEn": "Aftershave: a masculine, dramatic fragrance built on sandalwood essence with eucalyptus, camphor, clove and patchouli.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "dr harris sandalwood dopobarba",
+    "harris sandalwood dopobarba",
+    "dr harris sandalwood aftershave"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-sandalwood-dopobarba.jpg"
+  },
+  {
+   "name": "D.R. Harris Sandalwood Latte Dopobarba",
+   "brand": "D.R. Harris",
+   "type": "dopobarba",
+   "notesIt": "sandalo con eucalipto, canfora, chiodi di garofano, bergamotto, neroli, ylang ylang, patchouli e rosmarino",
+   "notesEn": "sandalwood with eucalyptus, camphor, clove, bergamot, neroli, ylang ylang, patchouli and rosemary",
+   "descIt": "Latte dopobarba senza alcool: il sandalo intenso della casa in versione morbida, con eucalipto, canfora e garofano.",
+   "descEn": "Alcohol-free aftershave milk: the house's intense sandalwood in a softer version, with eucalyptus, camphor and clove.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "dr harris sandalwood latte dopobarba",
+    "sandalwood latte dopobarba",
+    "dr harris sandalwood milk"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-sandalwood-latte-dopobarba.jpg"
+  },
+  {
+   "name": "D.R. Harris Sandalwood Colonia",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "sandalo con eucalipto, canfora, chiodi di garofano, bergamotto, neroli, ylang ylang, patchouli e rosmarino",
+   "notesEn": "sandalwood with eucalyptus, camphor, clove, bergamot, neroli, ylang ylang, patchouli and rosemary",
+   "descIt": "Colonia: la stessa essenza di sandalo del dopobarba, più concentrata: eucalipto, canfora, garofano, neroli e patchouli.",
+   "descEn": "Cologne: the same sandalwood essence as the aftershave, more concentrated: eucalyptus, camphor, clove, neroli and patchouli.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "dr harris sandalwood colonia",
+    "harris sandalwood colonia",
+    "dr harris sandalwood cologne"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-sandalwood-colonia.jpg"
+  },
+  {
+   "name": "D.R. Harris Windsor Sapone",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "arancia, bergamotto e pompelmo; pepe nero; cuoio, ambra, patchouli, cedro, vaniglia e vetiver",
+   "notesEn": "orange, bergamot and grapefruit; black pepper; leather, amber, patchouli, cedarwood, vanilla and vetiver",
+   "descIt": "Sapone da barba duro, lavorato a tripla macinazione: apertura agrumata di arancia e pompelmo che matura in pepe nero e vetiver.",
+   "descEn": "Hard shaving soap, triple-milled: a citrus opening of orange and grapefruit maturing into black pepper and vetiver.",
+   "features": [
+    "agrumato",
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris windsor sapone",
+    "harris windsor sapone",
+    "windsor sapone",
+    "dr harris windsor soap"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-windsor-sapone.jpg"
+  },
+  {
+   "name": "D.R. Harris Windsor",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "arancia, bergamotto e pompelmo; pepe nero; cuoio, ambra, patchouli, cedro, vaniglia e vetiver",
+   "notesEn": "orange, bergamot and grapefruit; black pepper; leather, amber, patchouli, cedarwood, vanilla and vetiver",
+   "descIt": "Crema da barba: fragranza fresca e complessa, agrumata in apertura e calda e cuoiata sul fondo.",
+   "descEn": "Shaving cream: a fresh, complex fragrance, citrusy at the top and warm and leathery in the base.",
+   "features": [
+    "agrumato",
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris windsor",
+    "d r harris windsor",
+    "harris windsor",
+    "windsor crema",
+    "dr harris windsor crema"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-windsor.jpg"
+  },
+  {
+   "name": "D.R. Harris Windsor Dopobarba",
+   "brand": "D.R. Harris",
+   "type": "dopobarba",
+   "notesIt": "arancia, bergamotto e pompelmo; pepe nero; cuoio, ambra, patchouli, cedro, vaniglia e vetiver",
+   "notesEn": "orange, bergamot and grapefruit; black pepper; leather, amber, patchouli, cedarwood, vanilla and vetiver",
+   "descIt": "Dopobarba: agrumi di arancia e bergamotto che maturano in un fondo caldo di cuoio, pepe nero e vetiver.",
+   "descEn": "Aftershave: orange and bergamot citrus maturing into a warm base of leather, black pepper and vetiver.",
+   "features": [
+    "agrumato",
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris windsor dopobarba",
+    "windsor dopobarba",
+    "windsor aftershave",
+    "harris windsor dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-windsor-dopobarba.jpg"
+  },
+  {
+   "name": "D.R. Harris Windsor Latte Dopobarba",
+   "brand": "D.R. Harris",
+   "type": "dopobarba",
+   "notesIt": "arancia, bergamotto e pompelmo; pepe nero; cuoio, ambra, patchouli, cedro, vaniglia e vetiver",
+   "notesEn": "orange, bergamot and grapefruit; black pepper; leather, amber, patchouli, cedarwood, vanilla and vetiver",
+   "descIt": "Latte dopobarba senza alcool: lo stesso accordo Windsor — agrumi, pepe nero e vetiver — in versione morbida.",
+   "descEn": "Alcohol-free aftershave milk: the same Windsor blend — citrus, black pepper and vetiver — in a softer version.",
+   "features": [
+    "agrumato",
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris windsor latte dopobarba",
+    "windsor latte dopobarba",
+    "windsor latte",
+    "windsor milk"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-windsor-latte-dopobarba.jpg"
+  },
+  {
+   "name": "D.R. Harris Windsor Eau de Toilette",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "arancia, bergamotto e pompelmo; pepe nero; cuoio, ambra, patchouli, cedro, vaniglia e vetiver",
+   "notesEn": "orange, bergamot and grapefruit; black pepper; leather, amber, patchouli, cedarwood, vanilla and vetiver",
+   "descIt": "Eau de toilette: agrumi luminosi che maturano in un fondo caldo e cuoiato di pepe nero, ambra, patchouli e vetiver.",
+   "descEn": "Eau de toilette: bright citrus maturing into a warm, leathery base of black pepper, amber, patchouli and vetiver.",
+   "features": [
+    "agrumato",
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris windsor eau de toilette",
+    "windsor eau de toilette",
+    "windsor edt",
+    "harris windsor edt"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-windsor-eau-de-toilette.jpg"
+  },
+  {
+   "name": "D.R. Harris Almond Sapone",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "mandorla dolce",
+   "notesEn": "sweet almond",
+   "descIt": "Sapone da barba duro, lavorato a tripla macinazione: il classico profumo di mandorla dolce della tradizione inglese da barbiere.",
+   "descEn": "Hard shaving soap, triple-milled: the classic sweet almond scent of the English barbering tradition.",
+   "features": [
+    "dolce_gourmand",
+    "classico_barbiere",
+    "talcato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris almond sapone",
+    "harris almond sapone",
+    "dr harris almond soap"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-almond-sapone.jpg"
+  },
+  {
+   "name": "D.R. Harris Almond",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "mandorla dolce",
+   "notesEn": "sweet almond",
+   "descIt": "Crema da barba: il classico profumo di mandorla dolce, morbido e pulito, della tradizione della casa.",
+   "descEn": "Shaving cream: the classic sweet almond fragrance, soft and clean, in the house's tradition.",
+   "features": [
+    "dolce_gourmand",
+    "classico_barbiere",
+    "talcato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris almond",
+    "d r harris almond",
+    "harris almond",
+    "dr harris almond crema"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-almond.jpg"
+  },
+  {
+   "name": "D.R. Harris Lavender Sapone",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "lavanda inglese",
+   "notesEn": "English lavender",
+   "descIt": "Sapone da barba duro, lavorato a tripla macinazione: il profumo calmo e pulito della lavanda inglese.",
+   "descEn": "Hard shaving soap, triple-milled: the calm, clean scent of English lavender.",
+   "features": [
+    "floreale",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris lavender sapone",
+    "harris lavender sapone",
+    "dr harris lavender soap"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-lavender-sapone.jpg"
+  },
+  {
+   "name": "D.R. Harris Lavender",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "lavanda inglese",
+   "notesEn": "English lavender",
+   "descIt": "Crema da barba: il profumo calmo della lavanda, in una crema dal caratteristico colore malva.",
+   "descEn": "Shaving cream: the calming scent of lavender, in a characteristically mauve-coloured cream.",
+   "features": [
+    "floreale",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris lavender",
+    "d r harris lavender",
+    "harris lavender",
+    "dr harris lavender crema"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-lavender.jpg"
+  },
+  {
+   "name": "D.R. Harris Lavender Water",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "lavanda inglese, acqua di rose, bergamotto e un tocco di muschio",
+   "notesEn": "English lavender, rose water, bergamot and a trace of musk",
+   "descIt": "Colonia: la storica acqua di lavanda della casa: fiori di lavanda inglese con acqua di rose, bergamotto e un filo di muschio.",
+   "descEn": "Cologne: the house's historic lavender water: English lavender blossoms with rose water, bergamot and a trace of musk.",
+   "features": [
+    "floreale",
+    "verde_erbaceo",
+    "agrumato"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "dr harris lavender water",
+    "harris lavender water",
+    "old english lavender water",
+    "dr harris lavender colonia"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-lavender-water.jpg"
+  },
+  {
+   "name": "D.R. Harris Eucalyptus",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "eucalipto e mentolo",
+   "notesEn": "eucalyptus and menthol",
+   "descIt": "Crema da barba: l'aroma rinfrescante dell'eucalipto con il mentolo, fresco e balsamico.",
+   "descEn": "Shaving cream: the refreshing aroma of eucalyptus with menthol, fresh and balsamic.",
+   "features": [
+    "fresco_mentolato",
+    "verde_erbaceo"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris eucalyptus",
+    "d r harris eucalyptus",
+    "harris eucalyptus",
+    "dr harris eucalyptus crema"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-eucalyptus.jpg"
+  },
+  {
+   "name": "D.R. Harris Rose",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "olio essenziale di rosa e geranio rosa",
+   "notesEn": "rose and rose geranium essential oils",
+   "descIt": "Crema da barba: fragranza squisita di rosa, da olio essenziale di rosa e geranio rosa, nella crema dal colore rosa.",
+   "descEn": "Shaving cream: an exquisite rose fragrance from rose and rose geranium essential oils, in the pink-coloured cream.",
+   "features": [
+    "floreale"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris rose",
+    "d r harris rose",
+    "harris rose",
+    "dr harris rose crema"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-rose.jpg"
+  },
+  {
+   "name": "D.R. Harris Twenty Nine",
+   "brand": "D.R. Harris",
+   "type": "sapone_crema",
+   "notesIt": "geranio rosa, cannella e chiodi di garofano",
+   "notesEn": "rose geranium, cinnamon and clove",
+   "descIt": "Crema da barba: miscela distintiva di geranio rosa, cannella e chiodi di garofano, calda e speziata.",
+   "descEn": "Shaving cream: a distinctive blend of rose geranium, cinnamon and clove, warm and spicy.",
+   "features": [
+    "floreale",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris twenty nine",
+    "d r harris twenty nine",
+    "harris twenty nine",
+    "twenty nine crema",
+    "dr harris 29"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-twenty-nine.jpg"
+  },
+  {
+   "name": "D.R. Harris Twenty Nine Eau de Toilette",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "geranio rosa, cannella e chiodi di garofano",
+   "notesEn": "rose geranium, cinnamon and clove",
+   "descIt": "Eau de toilette: geranio rosa, cannella e chiodi di garofano in un accordo caldo e inusuale, la prima linea unisex della casa.",
+   "descEn": "Eau de toilette: rose geranium, cinnamon and clove in a warm, unusual blend, the house's first unisex line.",
+   "features": [
+    "floreale",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris twenty nine eau de toilette",
+    "twenty nine eau de toilette",
+    "twenty nine edt",
+    "harris twenty nine edt"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-twenty-nine-eau-de-toilette.jpg"
+  },
+  {
+   "name": "D.R. Harris Bay Rum",
+   "brand": "D.R. Harris",
+   "type": "dopobarba",
+   "notesIt": "olio di bay (alloro delle Indie occidentali), limone siciliano, bergamotto, neroli e arancia dolce",
+   "notesEn": "bay oil (West Indian bay), Sicilian lemon, bergamot, neroli and sweet orange",
+   "descIt": "Dopobarba: il bay rum tradizionale della casa (un tempo American Bay Rum): olio di bay piccante e aromatico con agrumi.",
+   "descEn": "Aftershave: the house's traditional bay rum (once known as American Bay Rum): piquant, aromatic bay oil with citrus.",
+   "features": [
+    "speziato",
+    "agrumato",
+    "verde_erbaceo"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "dr harris bay rum",
+    "harris bay rum",
+    "american bay rum",
+    "dr harris bay rum dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-bay-rum.jpg"
+  },
+  {
+   "name": "D.R. Harris Pink Dopobarba",
+   "brand": "D.R. Harris",
+   "type": "dopobarba",
+   "notesIt": "acqua di rose",
+   "notesEn": "rose water",
+   "descIt": "Dopobarba: lozione rosa a bassissimo tenore alcolico, dal delicato profumo di acqua di rose.",
+   "descEn": "Aftershave: a pink lotion with a very low alcohol content, with a delicate rose water fragrance.",
+   "features": [
+    "floreale",
+    "talcato"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "dr harris pink",
+    "harris pink",
+    "pink aftershave",
+    "dr harris pink dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-pink-dopobarba.jpg"
+  },
+  {
+   "name": "D.R. Harris Albany Colonia",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "lavanda, lime e arancia, con bergamotto e muschio e un accento speziato",
+   "notesEn": "lavender, lime and orange, with bergamot and musk and a spicy hint",
+   "descIt": "Colonia: fusione morbida di essenze aromatiche: lavanda, lime e arancia con bergamotto e muschio, calda e rinfrescante.",
+   "descEn": "Cologne: a mellow fusion of aromatic essences: lavender, lime and orange with bergamot and musk, warm and refreshing.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris albany",
+    "harris albany",
+    "albany colonia",
+    "albany cologne"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-albany-colonia.jpg"
+  },
+  {
+   "name": "D.R. Harris Classic Colonia",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "lime; lemongrass, rosmarino e acqua di rose",
+   "notesEn": "lime; lemongrass, rosemary and rose water",
+   "descIt": "Colonia: formula vittoriana di agrumi con fondo erbaceo: lime in testa, lemongrass, rosmarino e acqua di rose.",
+   "descEn": "Cologne: a Victorian citrus formula with herbaceous undertones: lime on top, lemongrass, rosemary and rose water.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "floreale"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "dr harris classic colonia",
+    "harris classic colonia",
+    "classic colonia",
+    "classic cologne",
+    "dr harris classic cologne"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-classic-colonia.jpg"
+  },
+  {
+   "name": "D.R. Harris Freshening Colonia",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "limone siciliano, bergamotto e neroli",
+   "notesEn": "Sicilian lemon, bergamot and neroli",
+   "descIt": "Colonia: agrumata estremamente fresca e tonificante, formula vittoriana a base di limone siciliano, bergamotto e neroli.",
+   "descEn": "Cologne: an extremely fresh, invigorating citrus, a Victorian formula of Sicilian lemon, bergamot and neroli.",
+   "features": [
+    "agrumato",
+    "floreale"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "dr harris freshening",
+    "harris freshening",
+    "freshening colonia",
+    "freshening cologne",
+    "dr harris freshening cologne"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-freshening-colonia.jpg"
+  },
+  {
+   "name": "D.R. Harris Traditional Colonia",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "limone siciliano, bergamotto, neroli e olio d'arancia",
+   "notesEn": "Sicilian lemon, bergamot, neroli and orange oil",
+   "descIt": "Colonia: agrumata sottile di formula vittoriana: limone, bergamotto e neroli, con il calore dell'olio d'arancia.",
+   "descEn": "Cologne: a subtle Victorian citrus: lemon, bergamot and neroli, with the warmth of orange oil.",
+   "features": [
+    "agrumato",
+    "floreale"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "dr harris traditional",
+    "harris traditional",
+    "traditional colonia",
+    "traditional cologne",
+    "dr harris traditional cologne"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-traditional-colonia.jpg"
+  },
+  {
+   "name": "D.R. Harris No. 14 Vetiver with Lemon",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "limone e vetiver",
+   "notesEn": "lemon and vetiver",
+   "descIt": "Colonia: miscela fresca di limone e vetiver, nata dalla collaborazione con Hackett: agrumi vibranti e una nota verde e sapida di vetiver.",
+   "descEn": "Cologne: a fresh blend of lemon and vetiver, created in collaboration with Hackett: vibrant citrus and a green, savoury vetiver note.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris no 14",
+    "dr harris no. 14",
+    "harris no 14",
+    "no 14 vetiver",
+    "vetiver with lemon",
+    "dr harris vetiver"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-no14-vetiver-lemon.jpg"
+  },
+  {
+   "name": "D.R. Harris English Flannel Eau de Portugal",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "arancia dolce, arancia amara, mandarino, limone, neroli, verbena e bergamotto",
+   "notesEn": "sweet orange, bitter orange, mandarin, lemon, neroli, verbena and bergamot",
+   "descIt": "Colonia: una classica Eau de Portugal, agrumata e calda: oli di arancia dolce e amara, mandarino, limone, neroli e verbena.",
+   "descEn": "Cologne: a classic Eau de Portugal, warm and citrusy: sweet and bitter orange oils, mandarin, lemon, neroli and verbena.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "verde_erbaceo"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris english flannel",
+    "harris english flannel",
+    "english flannel",
+    "eau de portugal",
+    "dr harris eau de portugal"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-english-flannel.jpg"
+  },
+  {
+   "name": "D.R. Harris St James's 1684",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "pera Williams, mela e pepe rosa; fresia, rosa e gelsomino; muschio, sandalo, vetiver e akigalawood",
+   "notesEn": "Williams pear, apple and pink peppercorn; freesia, rose and jasmine; musk, sandalwood, vetiver and akigalawood",
+   "descIt": "Eau de toilette: pera e mela con pepe rosa, un cuore di fresia, rosa e gelsomino e un fondo di muschio, sandalo e vetiver.",
+   "descEn": "Eau de toilette: pear and apple with pink peppercorn, a heart of freesia, rose and jasmine and a base of musk, sandalwood and vetiver.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris 1684",
+    "harris 1684",
+    "st james 1684",
+    "st jamess 1684",
+    "dr harris st james"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-st-jamess-1684.jpg"
+  },
+  {
+   "name": "D.R. Harris Mayfair",
+   "brand": "D.R. Harris",
+   "type": "colonia",
+   "notesIt": "acqua di rose, gelsomino e fiori d'arancio; garofano e geranio; muschio, sandalo e vaniglia",
+   "notesEn": "rose water, jasmine and orange blossom; carnation and geranium; musk, sandalwood and vanilla",
+   "descIt": "Colonia (fuori produzione): bouquet floreale inglese classico: rosa, gelsomino e fiori d'arancio su muschio, sandalo e vaniglia.",
+   "descEn": "Cologne (discontinued): a classic English floral bouquet: rose, jasmine and orange blossom over musk, sandalwood and vanilla.",
+   "features": [
+    "floreale",
+    "talcato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "dr harris mayfair",
+    "harris mayfair",
+    "mayfair colonia",
+    "mayfair water",
+    "dr harris mayfair water"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/drharris-mayfair.jpg",
    "discontinued": true
   }
  ]
