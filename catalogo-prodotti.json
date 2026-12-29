@@ -1,6 +1,6 @@
 {
  "version": 1,
- "catalogVersion": 14,
+ "catalogVersion": 15,
  "products": [
   {
    "name": "Acqua di Parma Colonia",
@@ -1492,6 +1492,1067 @@
     "goodfellas re nero"
    ],
    "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-re-nero.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Abysso Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, limone e note marine, fiori bianchi, con un fondo di muschio, ambra e patchouli",
+   "notesEn": "bergamot, lemon and marine notes, white flowers, with a base of musk, amber and patchouli",
+   "descIt": "Profumo dopobarba: fragranza marina e luminosa: agrumi e fiori bianchi su un fondo muschiato e ambrato.",
+   "descEn": "Aftershave parfum: a bright marine fragrance: citrus and white flowers over a musky, amber base.",
+   "features": [
+    "marino_acquatico",
+    "agrumato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "abysso dopobarba",
+    "goodfellas abysso dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-abysso-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Abysso Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, limone e note marine, fiori bianchi, con un fondo di muschio, ambra e patchouli",
+   "notesEn": "bergamot, lemon and marine notes, white flowers, with a base of musk, amber and patchouli",
+   "descIt": "Fluido dopobarba zero alcool: fragranza marina e luminosa: agrumi e fiori bianchi su un fondo muschiato e ambrato.",
+   "descEn": "Alcohol-free aftershave fluid: a bright marine fragrance: citrus and white flowers over a musky, amber base.",
+   "features": [
+    "marino_acquatico",
+    "agrumato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "abysso fluido",
+    "abysso zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-abysso-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Amber Fougere Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "arancia, eucalipto e basilico, lavanda e fiori speziati, con un fondo di vaniglia, fava tonka, ambra e patchouli",
+   "notesEn": "orange, eucalyptus and basil, lavender and spicy flowers, with a base of vanilla, tonka bean, amber and patchouli",
+   "descIt": "Profumo dopobarba: fougère classica da barbiere in chiave ambrata: lavanda e fiori su un fondo caldo di vaniglia, fieno e patchouli.",
+   "descEn": "Aftershave parfum: a classic barbershop fougère with an amber twist: lavender and flowers over a warm base of vanilla, hay and patchouli.",
+   "features": [
+    "classico_barbiere",
+    "floreale",
+    "dolce_gourmand",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "amber fougere dopobarba",
+    "goodfellas amber fougere dopobarba",
+    "loop"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-amber-fougere-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Amber Fougere Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "arancia, eucalipto e basilico, lavanda e fiori speziati, con un fondo di vaniglia, fava tonka, ambra e patchouli",
+   "notesEn": "orange, eucalyptus and basil, lavender and spicy flowers, with a base of vanilla, tonka bean, amber and patchouli",
+   "descIt": "Fluido dopobarba zero alcool: fougère classica da barbiere in chiave ambrata: lavanda e fiori su un fondo caldo di vaniglia, fieno e patchouli.",
+   "descEn": "Alcohol-free aftershave fluid: a classic barbershop fougère with an amber twist: lavender and flowers over a warm base of vanilla, hay and patchouli.",
+   "features": [
+    "classico_barbiere",
+    "floreale",
+    "dolce_gourmand",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "amber fougere fluido",
+    "amber fougere zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-amber-fougere-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Chronos",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "arancia dolce, limone e timo, iris e fiori, con un fondo di cedro, sandalo e ambra grigia",
+   "notesEn": "sweet orange, lemon and thyme, iris and flowers, with a base of cedar, sandalwood and grey amber",
+   "descIt": "Sapone da barba italiano: fragranza agrumata e floreale con un fondo legnoso e muschiato, pulita e luminosa.",
+   "descEn": "Italian shaving soap: a citrus and floral fragrance with a woody, musky base, clean and bright.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso",
+    "talcato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "chronos",
+    "goodfellas chronos"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-chronos.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Chronos Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "arancia dolce, limone e timo, iris e fiori, con un fondo di cedro, sandalo e ambra grigia",
+   "notesEn": "sweet orange, lemon and thyme, iris and flowers, with a base of cedar, sandalwood and grey amber",
+   "descIt": "Profumo dopobarba: fragranza agrumata e floreale con un fondo legnoso e muschiato, pulita e luminosa.",
+   "descEn": "Aftershave parfum: a citrus and floral fragrance with a woody, musky base, clean and bright.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso",
+    "talcato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "chronos dopobarba",
+    "goodfellas chronos dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-chronos-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Chronos Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "arancia dolce, limone e timo, iris e fiori, con un fondo di cedro, sandalo e ambra grigia",
+   "notesEn": "sweet orange, lemon and thyme, iris and flowers, with a base of cedar, sandalwood and grey amber",
+   "descIt": "Fluido dopobarba zero alcool: fragranza agrumata e floreale con un fondo legnoso e muschiato, pulita e luminosa.",
+   "descEn": "Alcohol-free aftershave fluid: a citrus and floral fragrance with a woody, musky base, clean and bright.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso",
+    "talcato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "chronos fluido",
+    "chronos zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-chronos-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Furiah",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "note verdi e legnose, iris, cedro, cuoio e patchouli, con un fondo di ambra, vaniglia e fava tonka",
+   "notesEn": "green and woody notes, iris, cedar, leather and patchouli, with a base of amber, vanilla and tonka bean",
+   "descIt": "Sapone da barba italiano: fragranza scura e intensa, tra cuoio, iris e legni, con un fondo ambrato e vanigliato.",
+   "descEn": "Italian shaving soap: a dark, intense fragrance of leather, iris and woods, with an amber and vanilla base.",
+   "features": [
+    "legnoso",
+    "verde_erbaceo",
+    "talcato",
+    "dolce_gourmand"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "furiah",
+    "goodfellas furiah"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-furiah.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Furiah Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "note verdi e legnose, iris, cedro, cuoio e patchouli, con un fondo di ambra, vaniglia e fava tonka",
+   "notesEn": "green and woody notes, iris, cedar, leather and patchouli, with a base of amber, vanilla and tonka bean",
+   "descIt": "Profumo dopobarba: fragranza scura e intensa, tra cuoio, iris e legni, con un fondo ambrato e vanigliato.",
+   "descEn": "Aftershave parfum: a dark, intense fragrance of leather, iris and woods, with an amber and vanilla base.",
+   "features": [
+    "legnoso",
+    "verde_erbaceo",
+    "talcato",
+    "dolce_gourmand"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "furiah dopobarba",
+    "goodfellas furiah dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-furiah-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Furiah Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "note verdi e legnose, iris, cedro, cuoio e patchouli, con un fondo di ambra, vaniglia e fava tonka",
+   "notesEn": "green and woody notes, iris, cedar, leather and patchouli, with a base of amber, vanilla and tonka bean",
+   "descIt": "Fluido dopobarba zero alcool: fragranza scura e intensa, tra cuoio, iris e legni, con un fondo ambrato e vanigliato.",
+   "descEn": "Alcohol-free aftershave fluid: a dark, intense fragrance of leather, iris and woods, with an amber and vanilla base.",
+   "features": [
+    "legnoso",
+    "verde_erbaceo",
+    "talcato",
+    "dolce_gourmand"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "furiah fluido",
+    "furiah zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-furiah-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Henigma",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "pino, anice e frutta, gelsomino, lavanda e caramello, con un fondo di vaniglia, ambra e talco",
+   "notesEn": "pine, anise and fruit, jasmine, lavender and caramel, with a base of vanilla, amber and talc",
+   "descIt": "Sapone da barba italiano: fragranza fruttata e floreale con un cuore dolce di caramello e un fondo talcato e vanigliato.",
+   "descEn": "Italian shaving soap: a fruity, floral fragrance with a sweet caramel heart and a powdery, vanilla base.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "dolce_gourmand",
+    "talcato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "henigma",
+    "goodfellas henigma"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-henigma.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Henigma Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "pino, anice e frutta, gelsomino, lavanda e caramello, con un fondo di vaniglia, ambra e talco",
+   "notesEn": "pine, anise and fruit, jasmine, lavender and caramel, with a base of vanilla, amber and talc",
+   "descIt": "Profumo dopobarba: fragranza fruttata e floreale con un cuore dolce di caramello e un fondo talcato e vanigliato.",
+   "descEn": "Aftershave parfum: a fruity, floral fragrance with a sweet caramel heart and a powdery, vanilla base.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "dolce_gourmand",
+    "talcato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "henigma dopobarba",
+    "goodfellas henigma dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-henigma-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Henigma Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "pino, anice e frutta, gelsomino, lavanda e caramello, con un fondo di vaniglia, ambra e talco",
+   "notesEn": "pine, anise and fruit, jasmine, lavender and caramel, with a base of vanilla, amber and talc",
+   "descIt": "Fluido dopobarba zero alcool: fragranza fruttata e floreale con un cuore dolce di caramello e un fondo talcato e vanigliato.",
+   "descEn": "Alcohol-free aftershave fluid: a fruity, floral fragrance with a sweet caramel heart and a powdery, vanilla base.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "dolce_gourmand",
+    "talcato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "henigma fluido",
+    "henigma zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-henigma-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Inferno",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "cuoio e legni, legno di cedro, con un fondo di patchouli, ambra e benzoino",
+   "notesEn": "leather and woods, cedar wood, with a base of patchouli, amber and benzoin",
+   "descIt": "Sapone da barba italiano: fragranza scura e calda, tutta legni, cuoio e resine ambrate.",
+   "descEn": "Italian shaving soap: a dark, warm fragrance of woods, leather and amber resins.",
+   "features": [
+    "legnoso",
+    "dolce_gourmand",
+    "speziato"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "inferno",
+    "goodfellas inferno"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-inferno.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Inferno Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "cuoio e legni, legno di cedro, con un fondo di patchouli, ambra e benzoino",
+   "notesEn": "leather and woods, cedar wood, with a base of patchouli, amber and benzoin",
+   "descIt": "Profumo dopobarba: fragranza scura e calda, tutta legni, cuoio e resine ambrate.",
+   "descEn": "Aftershave parfum: a dark, warm fragrance of woods, leather and amber resins.",
+   "features": [
+    "legnoso",
+    "dolce_gourmand",
+    "speziato"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "inferno dopobarba",
+    "goodfellas inferno dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-inferno-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Inferno Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, limone e mandarino, lavanda, iris e rosa, con un fondo di patchouli, vaniglia e ambra",
+   "notesEn": "bergamot, lemon and mandarin, lavender, iris and rose, with a base of patchouli, vanilla and amber",
+   "descIt": "Fluido dopobarba zero alcool: fragranza agrumata e floreale che scende verso un fondo legnoso, ambrato e vanigliato.",
+   "descEn": "Alcohol-free aftershave fluid: a citrus and floral fragrance settling into a woody, amber and vanilla base.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso",
+    "dolce_gourmand"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "inferno fluido",
+    "inferno zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-inferno-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Justice",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "pepe rosa, mandarino e bergamotto, fiori e pesca, con un fondo di patchouli, ambra e vaniglia",
+   "notesEn": "pink pepper, mandarin and bergamot, flowers and peach, with a base of patchouli, amber and vanilla",
+   "descIt": "Sapone da barba italiano: fragranza agrumata e speziata con un cuore floreale e fruttato e un fondo ambrato e vanigliato.",
+   "descEn": "Italian shaving soap: a citrus and spicy fragrance with a floral, fruity heart and an amber, vanilla base.",
+   "features": [
+    "agrumato",
+    "speziato",
+    "floreale",
+    "fruttato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "justice",
+    "goodfellas justice"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-justice.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Justice Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "pepe rosa, mandarino e bergamotto, fiori e pesca, con un fondo di patchouli, ambra e vaniglia",
+   "notesEn": "pink pepper, mandarin and bergamot, flowers and peach, with a base of patchouli, amber and vanilla",
+   "descIt": "Profumo dopobarba: fragranza agrumata e speziata con un cuore floreale e fruttato e un fondo ambrato e vanigliato.",
+   "descEn": "Aftershave parfum: a citrus and spicy fragrance with a floral, fruity heart and an amber, vanilla base.",
+   "features": [
+    "agrumato",
+    "speziato",
+    "floreale",
+    "fruttato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "justice dopobarba",
+    "goodfellas justice dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-justice-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Justice Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "pepe rosa, mandarino e bergamotto, fiori e pesca, con un fondo di patchouli, ambra e vaniglia",
+   "notesEn": "pink pepper, mandarin and bergamot, flowers and peach, with a base of patchouli, amber and vanilla",
+   "descIt": "Fluido dopobarba zero alcool: fragranza agrumata e speziata con un cuore floreale e fruttato e un fondo ambrato e vanigliato.",
+   "descEn": "Alcohol-free aftershave fluid: a citrus and spicy fragrance with a floral, fruity heart and an amber, vanilla base.",
+   "features": [
+    "agrumato",
+    "speziato",
+    "floreale",
+    "fruttato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "justice fluido",
+    "justice zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-justice-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Orange Empire",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "arancia, mandarino, bergamotto e limone, petit grain, con un fondo di patchouli, ambra e muschio",
+   "notesEn": "orange, mandarin, bergamot and lemon, petitgrain, with a base of patchouli, amber and musk",
+   "descIt": "Sapone da barba italiano: fragranza agrumata e solare, tutta arancia e agrumi mediterranei, con un fondo morbido di ambra e muschio.",
+   "descEn": "Italian shaving soap: a sunny citrus fragrance of orange and Mediterranean citrus, with a soft base of amber and musk.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "orange empire",
+    "goodfellas orange empire"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-orange-empire.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Orange Empire Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "arancia, mandarino, bergamotto e limone, petit grain, con un fondo di patchouli, ambra e muschio",
+   "notesEn": "orange, mandarin, bergamot and lemon, petitgrain, with a base of patchouli, amber and musk",
+   "descIt": "Profumo dopobarba: fragranza agrumata e solare, tutta arancia e agrumi mediterranei, con un fondo morbido di ambra e muschio.",
+   "descEn": "Aftershave parfum: a sunny citrus fragrance of orange and Mediterranean citrus, with a soft base of amber and musk.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "orange empire dopobarba",
+    "goodfellas orange empire dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-orange-empire-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Orange Empire Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "arancia, mandarino, bergamotto e limone, petit grain, con un fondo di patchouli, ambra e muschio",
+   "notesEn": "orange, mandarin, bergamot and lemon, petitgrain, with a base of patchouli, amber and musk",
+   "descIt": "Fluido dopobarba zero alcool: fragranza agrumata e solare, tutta arancia e agrumi mediterranei, con un fondo morbido di ambra e muschio.",
+   "descEn": "Alcohol-free aftershave fluid: a sunny citrus fragrance of orange and Mediterranean citrus, with a soft base of amber and musk.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "orange empire fluido",
+    "orange empire zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-orange-empire-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Panama",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "fragola, pesca, mango e frutti tropicali, fiori bianchi e rosa, con un fondo di muschio e caramello",
+   "notesEn": "strawberry, peach, mango and tropical fruits, white flowers and rose, with a base of musk and caramel",
+   "descIt": "Sapone da barba italiano: fragranza fruttata e floreale, dolce e luminosa, tra frutti tropicali e un fondo di muschio e caramello.",
+   "descEn": "Italian shaving soap: a sweet, bright fruity and floral fragrance of tropical fruits over a base of musk and caramel.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "panama",
+    "goodfellas panama"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-panama.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Panama Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "fragola, pesca, mango e frutti tropicali, fiori bianchi e rosa, con un fondo di muschio e caramello",
+   "notesEn": "strawberry, peach, mango and tropical fruits, white flowers and rose, with a base of musk and caramel",
+   "descIt": "Profumo dopobarba: fragranza fruttata e floreale, dolce e luminosa, tra frutti tropicali e un fondo di muschio e caramello.",
+   "descEn": "Aftershave parfum: a sweet, bright fruity and floral fragrance of tropical fruits over a base of musk and caramel.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "panama dopobarba",
+    "goodfellas panama dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-panama-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Panama Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "fragola, pesca, mango e frutti tropicali, fiori bianchi e rosa, con un fondo di muschio e caramello",
+   "notesEn": "strawberry, peach, mango and tropical fruits, white flowers and rose, with a base of musk and caramel",
+   "descIt": "Fluido dopobarba zero alcool: fragranza fruttata e floreale, dolce e luminosa, tra frutti tropicali e un fondo di muschio e caramello.",
+   "descEn": "Alcohol-free aftershave fluid: a sweet, bright fruity and floral fragrance of tropical fruits over a base of musk and caramel.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "panama fluido",
+    "panama zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-panama-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Pino Alpestre",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "limone e mentolo, lavanda, erbe alpine, ginepro e pino, con un fondo di cedro, vetiver e muschio",
+   "notesEn": "lemon and menthol, lavender, alpine herbs, juniper and pine, with a base of cedar, vetiver and musk",
+   "descIt": "Sapone da barba italiano: fragranza verde e balsamica di pino ed erbe alpine, fresca e legnosa, con un fondo muschiato e ambrato.",
+   "descEn": "Italian shaving soap: a green, balsamic fragrance of pine and alpine herbs, fresh and woody, with a musky, amber base.",
+   "features": [
+    "verde_erbaceo",
+    "legnoso",
+    "fresco_mentolato",
+    "agrumato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "pino alpestre",
+    "goodfellas pino alpestre",
+    "pino alpestre iced",
+    "alpine pine"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-pino-alpestre.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Pino Alpestre Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "limone e mentolo, lavanda, erbe alpine, ginepro e pino, con un fondo di cedro, vetiver e muschio",
+   "notesEn": "lemon and menthol, lavender, alpine herbs, juniper and pine, with a base of cedar, vetiver and musk",
+   "descIt": "Profumo dopobarba: fragranza verde e balsamica di pino ed erbe alpine, fresca e legnosa, con un fondo muschiato e ambrato.",
+   "descEn": "Aftershave parfum: a green, balsamic fragrance of pine and alpine herbs, fresh and woody, with a musky, amber base.",
+   "features": [
+    "verde_erbaceo",
+    "legnoso",
+    "fresco_mentolato",
+    "agrumato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "pino alpestre dopobarba",
+    "goodfellas pino alpestre dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-pino-alpestre-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Pino Alpestre Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "limone e mentolo, lavanda, erbe alpine, ginepro e pino, con un fondo di cedro, vetiver e muschio",
+   "notesEn": "lemon and menthol, lavender, alpine herbs, juniper and pine, with a base of cedar, vetiver and musk",
+   "descIt": "Fluido dopobarba zero alcool: fragranza verde e balsamica di pino ed erbe alpine, fresca e legnosa, con un fondo muschiato e ambrato.",
+   "descEn": "Alcohol-free aftershave fluid: a green, balsamic fragrance of pine and alpine herbs, fresh and woody, with a musky, amber base.",
+   "features": [
+    "verde_erbaceo",
+    "legnoso",
+    "fresco_mentolato",
+    "agrumato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "pino alpestre fluido",
+    "pino alpestre zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-pino-alpestre-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Re Nero Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "lampone, uva e ananas, gelsomino e rosa talcata, con un fondo di tonka, vaniglia e patchouli",
+   "notesEn": "raspberry, grape and pineapple, jasmine and powdery rose, with a base of tonka, vanilla and patchouli",
+   "descIt": "Profumo dopobarba: fragranza fruttata e scura, tra frutti rossi, fiori talcati e un fondo caldo di tonka, vaniglia e patchouli.",
+   "descEn": "Aftershave parfum: a dark, fruity fragrance of red fruits and powdery flowers over a warm base of tonka, vanilla and patchouli.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "talcato",
+    "dolce_gourmand"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "re nero dopobarba",
+    "goodfellas re nero dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-re-nero-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Re Nero Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "lampone, uva e ananas, gelsomino e rosa talcata, con un fondo di tonka, vaniglia e patchouli",
+   "notesEn": "raspberry, grape and pineapple, jasmine and powdery rose, with a base of tonka, vanilla and patchouli",
+   "descIt": "Fluido dopobarba zero alcool: fragranza fruttata e scura, tra frutti rossi, fiori talcati e un fondo caldo di tonka, vaniglia e patchouli.",
+   "descEn": "Alcohol-free aftershave fluid: a dark, fruity fragrance of red fruits and powdery flowers over a warm base of tonka, vanilla and patchouli.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "talcato",
+    "dolce_gourmand"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "re nero fluido",
+    "re nero zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-re-nero-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Royal Lime",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "lime, neroli, con un fondo di ambra, fava tonka, vaniglia e muschio bianco",
+   "notesEn": "lime, neroli, with a base of amber, tonka bean, vanilla and white musk",
+   "descIt": "Sapone da barba italiano: fragranza agrumata e frizzante di lime, con un cuore di neroli e un fondo dolce e muschiato.",
+   "descEn": "Italian shaving soap: a sparkling citrus fragrance of lime, with a neroli heart and a sweet, musky base.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "royal lime",
+    "goodfellas royal lime"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-royal-lime.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Royal Lime Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "lime, neroli, con un fondo di ambra, fava tonka, vaniglia e muschio bianco",
+   "notesEn": "lime, neroli, with a base of amber, tonka bean, vanilla and white musk",
+   "descIt": "Profumo dopobarba: fragranza agrumata e frizzante di lime, con un cuore di neroli e un fondo dolce e muschiato.",
+   "descEn": "Aftershave parfum: a sparkling citrus fragrance of lime, with a neroli heart and a sweet, musky base.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "royal lime dopobarba",
+    "goodfellas royal lime dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-royal-lime-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Royal Lime Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "lime, neroli, con un fondo di ambra, fava tonka, vaniglia e muschio bianco",
+   "notesEn": "lime, neroli, with a base of amber, tonka bean, vanilla and white musk",
+   "descIt": "Fluido dopobarba zero alcool: fragranza agrumata e frizzante di lime, con un cuore di neroli e un fondo dolce e muschiato.",
+   "descEn": "Alcohol-free aftershave fluid: a sparkling citrus fragrance of lime, with a neroli heart and a sweet, musky base.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "royal lime fluido",
+    "royal lime zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-royal-lime-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Savage",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto e limone, cedro, sandalo e cipresso, con un fondo di ambra, patchouli e vaniglia",
+   "notesEn": "bergamot and lemon, cedar, sandalwood and cypress, with a base of amber, patchouli and vanilla",
+   "descIt": "Sapone da barba italiano: fragranza agrumata e legnosa, fresca e pulita, con un fondo ambrato e vanigliato.",
+   "descEn": "Italian shaving soap: a fresh, clean citrus and woody fragrance, with an amber and vanilla base.",
+   "features": [
+    "agrumato",
+    "legnoso",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "savage",
+    "goodfellas savage"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-savage.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Savage Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "bergamotto e limone, cedro, sandalo e cipresso, con un fondo di ambra, patchouli e vaniglia",
+   "notesEn": "bergamot and lemon, cedar, sandalwood and cypress, with a base of amber, patchouli and vanilla",
+   "descIt": "Profumo dopobarba: fragranza agrumata e legnosa, fresca e pulita, con un fondo ambrato e vanigliato.",
+   "descEn": "Aftershave parfum: a fresh, clean citrus and woody fragrance, with an amber and vanilla base.",
+   "features": [
+    "agrumato",
+    "legnoso",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "savage dopobarba",
+    "goodfellas savage dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-savage-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Savage Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "bergamotto e limone, cedro, sandalo e cipresso, con un fondo di ambra, patchouli e vaniglia",
+   "notesEn": "bergamot and lemon, cedar, sandalwood and cypress, with a base of amber, patchouli and vanilla",
+   "descIt": "Fluido dopobarba zero alcool: fragranza agrumata e legnosa, fresca e pulita, con un fondo ambrato e vanigliato.",
+   "descEn": "Alcohol-free aftershave fluid: a fresh, clean citrus and woody fragrance, with an amber and vanilla base.",
+   "features": [
+    "agrumato",
+    "legnoso",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "savage fluido",
+    "savage zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-savage-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Sea Citrus Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "limone, mela e salvia, bambù e fiori bianchi, con un fondo di cedro, vetiver e muschio",
+   "notesEn": "lemon, apple and sage, bamboo and white flowers, with a base of cedar, vetiver and musk",
+   "descIt": "Profumo dopobarba: fragranza agrumata e marina, fresca e verde, con un fondo legnoso e muschiato.",
+   "descEn": "Aftershave parfum: a fresh, green citrus and marine fragrance, with a woody, musky base.",
+   "features": [
+    "marino_acquatico",
+    "agrumato",
+    "verde_erbaceo",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "sea citrus dopobarba",
+    "goodfellas sea citrus dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-sea-citrus-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Sea Citrus Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "limone, mela e salvia, bambù e fiori bianchi, con un fondo di cedro, vetiver e muschio",
+   "notesEn": "lemon, apple and sage, bamboo and white flowers, with a base of cedar, vetiver and musk",
+   "descIt": "Fluido dopobarba zero alcool: fragranza agrumata e marina, fresca e verde, con un fondo legnoso e muschiato.",
+   "descEn": "Alcohol-free aftershave fluid: a fresh, green citrus and marine fragrance, with a woody, musky base.",
+   "features": [
+    "marino_acquatico",
+    "agrumato",
+    "verde_erbaceo",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "sea citrus fluido",
+    "sea citrus zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-sea-citrus-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Shibusa 2",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "mandorla, anice stellato e agrumi, pesca, gelsomino e ylang ylang, con un fondo di vaniglia e muschio bianco",
+   "notesEn": "almond, star anise and citrus, peach, jasmine and ylang ylang, with a base of vanilla and white musk",
+   "descIt": "Sapone da barba italiano: fragranza dolce e avvolgente di mandorla e vaniglia, con frutta, fiori e un fondo muschiato e legnoso.",
+   "descEn": "Italian shaving soap: a sweet, enveloping fragrance of almond and vanilla, with fruit, flowers and a musky, woody base.",
+   "features": [
+    "dolce_gourmand",
+    "floreale",
+    "fruttato",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "shibusa 2",
+    "goodfellas shibusa 2",
+    "shibusa"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-shibusa-2.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Shibusa 2 Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "mandorla, anice stellato e agrumi, pesca, gelsomino e ylang ylang, con un fondo di vaniglia e muschio bianco",
+   "notesEn": "almond, star anise and citrus, peach, jasmine and ylang ylang, with a base of vanilla and white musk",
+   "descIt": "Profumo dopobarba: fragranza dolce e avvolgente di mandorla e vaniglia, con frutta, fiori e un fondo muschiato e legnoso.",
+   "descEn": "Aftershave parfum: a sweet, enveloping fragrance of almond and vanilla, with fruit, flowers and a musky, woody base.",
+   "features": [
+    "dolce_gourmand",
+    "floreale",
+    "fruttato",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "shibusa 2 dopobarba",
+    "goodfellas shibusa 2 dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-shibusa-2-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Shibusa 2 Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "mandorla, anice stellato e agrumi, pesca, gelsomino e ylang ylang, con un fondo di vaniglia e muschio bianco",
+   "notesEn": "almond, star anise and citrus, peach, jasmine and ylang ylang, with a base of vanilla and white musk",
+   "descIt": "Fluido dopobarba zero alcool: fragranza dolce e avvolgente di mandorla e vaniglia, con frutta, fiori e un fondo muschiato e legnoso.",
+   "descEn": "Alcohol-free aftershave fluid: a sweet, enveloping fragrance of almond and vanilla, with fruit, flowers and a musky, woody base.",
+   "features": [
+    "dolce_gourmand",
+    "floreale",
+    "fruttato",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "shibusa 2 fluido",
+    "shibusa 2 zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-shibusa-2-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Solo",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto, mandorla amara e lavanda, cuoio e ambra, con un fondo di tonka, patchouli e muschio",
+   "notesEn": "bergamot, bitter almond and lavender, leather and amber, with a base of tonka, patchouli and musk",
+   "descIt": "Sapone da barba italiano: fragranza speziata e legnosa in stile fougère moderno, con lavanda, cuoio e un fondo caldo di tonka e patchouli.",
+   "descEn": "Italian shaving soap: a spicy, woody fragrance in a modern fougère style, with lavender, leather and a warm base of tonka and patchouli.",
+   "features": [
+    "classico_barbiere",
+    "legnoso",
+    "speziato",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "solo",
+    "goodfellas solo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-solo.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Solo Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, mandorla amara e lavanda, cuoio e ambra, con un fondo di tonka, patchouli e muschio",
+   "notesEn": "bergamot, bitter almond and lavender, leather and amber, with a base of tonka, patchouli and musk",
+   "descIt": "Profumo dopobarba: fragranza speziata e legnosa in stile fougère moderno, con lavanda, cuoio e un fondo caldo di tonka e patchouli.",
+   "descEn": "Aftershave parfum: a spicy, woody fragrance in a modern fougère style, with lavender, leather and a warm base of tonka and patchouli.",
+   "features": [
+    "classico_barbiere",
+    "legnoso",
+    "speziato",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "solo dopobarba",
+    "goodfellas solo dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-solo-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Solo Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, mandorla amara e lavanda, cuoio e ambra, con un fondo di tonka, patchouli e muschio",
+   "notesEn": "bergamot, bitter almond and lavender, leather and amber, with a base of tonka, patchouli and musk",
+   "descIt": "Fluido dopobarba zero alcool: fragranza speziata e legnosa in stile fougère moderno, con lavanda, cuoio e un fondo caldo di tonka e patchouli.",
+   "descEn": "Alcohol-free aftershave fluid: a spicy, woody fragrance in a modern fougère style, with lavender, leather and a warm base of tonka and patchouli.",
+   "features": [
+    "classico_barbiere",
+    "legnoso",
+    "speziato",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "solo fluido",
+    "solo zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-solo-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Tallow N.1",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto, neroli e petitgrain, rosa, gelsomino e ylang ylang, con un fondo di vaniglia, tonka e benzoino",
+   "notesEn": "bergamot, neroli and petitgrain, rose, jasmine and ylang ylang, with a base of vanilla, tonka and benzoin",
+   "descIt": "Sapone da barba italiano: fragranza floreale e agrumata in stile classico da barbiere, con un fondo caldo di vaniglia, tonka e benzoino.",
+   "descEn": "Italian shaving soap: a floral, citrus fragrance in a classic barbershop style, with a warm base of vanilla, tonka and benzoin.",
+   "features": [
+    "classico_barbiere",
+    "floreale",
+    "agrumato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tallow n.1",
+    "goodfellas tallow n.1",
+    "tallow n1",
+    "tallow"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-tallow-n1.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Tallow N.1 Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, neroli e petitgrain, rosa, gelsomino e ylang ylang, con un fondo di vaniglia, tonka e benzoino",
+   "notesEn": "bergamot, neroli and petitgrain, rose, jasmine and ylang ylang, with a base of vanilla, tonka and benzoin",
+   "descIt": "Profumo dopobarba: fragranza floreale e agrumata in stile classico da barbiere, con un fondo caldo di vaniglia, tonka e benzoino.",
+   "descEn": "Aftershave parfum: a floral, citrus fragrance in a classic barbershop style, with a warm base of vanilla, tonka and benzoin.",
+   "features": [
+    "classico_barbiere",
+    "floreale",
+    "agrumato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tallow n.1 dopobarba",
+    "goodfellas tallow n.1 dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-tallow-n1-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Tallow N.1 Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, neroli e petitgrain, rosa, gelsomino e ylang ylang, con un fondo di vaniglia, tonka e benzoino",
+   "notesEn": "bergamot, neroli and petitgrain, rose, jasmine and ylang ylang, with a base of vanilla, tonka and benzoin",
+   "descIt": "Fluido dopobarba zero alcool: fragranza floreale e agrumata in stile classico da barbiere, con un fondo caldo di vaniglia, tonka e benzoino.",
+   "descEn": "Alcohol-free aftershave fluid: a floral, citrus fragrance in a classic barbershop style, with a warm base of vanilla, tonka and benzoin.",
+   "features": [
+    "classico_barbiere",
+    "floreale",
+    "agrumato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tallow n.1 fluido",
+    "tallow n.1 zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-tallow-n1-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Tyrannus",
+   "brand": "The Goodfellas' Smile",
+   "type": "sapone_crema",
+   "notesIt": "agrumi, basilico e lavanda, fiori, erbe e cardamomo, con un fondo di vetiver, patchouli e ambra",
+   "notesEn": "citrus, basil and lavender, flowers, herbs and cardamom, with a base of vetiver, patchouli and amber",
+   "descIt": "Sapone da barba italiano: fragranza agrumata e verde, speziata e legnosa, con un fondo muschiato e ambrato.",
+   "descEn": "Italian shaving soap: a citrus and green fragrance, spicy and woody, with a musky, amber base.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tyrannus",
+    "goodfellas tyrannus"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-tyrannus.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Tyrannus Profumo Dopobarba",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "agrumi, basilico e lavanda, fiori, erbe e cardamomo, con un fondo di vetiver, patchouli e ambra",
+   "notesEn": "citrus, basil and lavender, flowers, herbs and cardamom, with a base of vetiver, patchouli and amber",
+   "descIt": "Profumo dopobarba: fragranza agrumata e verde, speziata e legnosa, con un fondo muschiato e ambrato.",
+   "descEn": "Aftershave parfum: a citrus and green fragrance, spicy and woody, with a musky, amber base.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tyrannus dopobarba",
+    "goodfellas tyrannus dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-tyrannus-dopobarba.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Tyrannus Fluido Dopobarba Zero Alcool",
+   "brand": "The Goodfellas' Smile",
+   "type": "dopobarba",
+   "notesIt": "agrumi, basilico e lavanda, fiori, erbe e cardamomo, con un fondo di vetiver, patchouli e ambra",
+   "notesEn": "citrus, basil and lavender, flowers, herbs and cardamom, with a base of vetiver, patchouli and amber",
+   "descIt": "Fluido dopobarba zero alcool: fragranza agrumata e verde, speziata e legnosa, con un fondo muschiato e ambrato.",
+   "descEn": "Alcohol-free aftershave fluid: a citrus and green fragrance, spicy and woody, with a musky, amber base.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tyrannus fluido",
+    "tyrannus zero alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-tyrannus-fluido.jpg"
+  },
+  {
+   "name": "The Goodfellas' Smile Dawn of Glory",
+   "brand": "The Goodfellas' Smile",
+   "type": "prebarba",
+   "notesIt": "nessuna nota olfattiva: prodotto totalmente inodore",
+   "notesEn": "no fragrance notes: a completely unscented product",
+   "descIt": "Gel prebarba totalmente inodore: nessuna fragranza aggiunta.",
+   "descEn": "Completely unscented pre-shave gel: no added fragrance.",
+   "features": [
+    "talcato"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "dawn of glory",
+    "goodfellas dawn of glory",
+    "prebarba goodfellas"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/goodfellas-dawn-of-glory.jpg"
   },
   {
    "name": "Truefitt & Hill 1805",
