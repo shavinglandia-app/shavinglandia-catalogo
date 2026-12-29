@@ -1,6 +1,6 @@
 {
  "version": 1,
- "catalogVersion": 13,
+ "catalogVersion": 14,
  "products": [
   {
    "name": "Acqua di Parma Colonia",
@@ -1373,7 +1373,8 @@
     "tabac fire power",
     "tabac man fire power edt"
    ],
-   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-man-fire-power.jpg"
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-man-fire-power.jpg",
+   "discontinued": true
   },
   {
    "name": "Taylor of Old Bond Street Sandalwood",
@@ -1618,7 +1619,8 @@
     "floid black",
     "floid nero"
    ],
-   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/floid-black.jpg"
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/floid-black.jpg",
+   "discontinued": true
   },
   {
    "name": "Floïd Blue",
@@ -1639,7 +1641,8 @@
     "floid blue",
     "floid blu"
    ],
-   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/floid-blue.jpg"
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/floid-blue.jpg",
+   "discontinued": true
   },
   {
    "name": "Geo F. Trumper Eucris Skin Food",
@@ -7144,7 +7147,8 @@
     "noxzema argan",
     "noxzema argan oil"
    ],
-   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/noxzema-argan-oil.jpg"
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/noxzema-argan-oil.jpg",
+   "discontinued": true
   },
   {
    "name": "Noxzema Shave Cream Regular",
@@ -7164,7 +7168,8 @@
     "noxzema shave cream",
     "noxzema bomboletta bianca"
    ],
-   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/noxzema-shave-cream-regular.jpg"
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/noxzema-shave-cream-regular.jpg",
+   "discontinued": true
   },
   {
    "name": "Noxzema Shave Cream Aloe & Lanolin",
@@ -7184,7 +7189,8 @@
     "noxzema verde",
     "noxzema aloe"
    ],
-   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/noxzema-shave-cream-aloe-lanolin.jpg"
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/noxzema-shave-cream-aloe-lanolin.jpg",
+   "discontinued": true
   },
   {
    "name": "Noxzema Shave Cream Sensitive Skin",
@@ -7203,7 +7209,8 @@
     "noxzema rossa",
     "noxzema extra sensitive"
    ],
-   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/noxzema-shave-cream-sensitive.jpg"
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/noxzema-shave-cream-sensitive.jpg",
+   "discontinued": true
   },
   {
    "name": "Proraso Azur Lime Prebarba",
@@ -8578,7 +8585,8 @@
     "cella colonia 1897",
     "cella classica"
    ],
-   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-colonia-classica.jpg"
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-colonia-classica.jpg",
+   "discontinued": true
   },
   {
    "name": "Cella Eau de Lavande",
@@ -8598,7 +8606,8 @@
     "cella lavanda",
     "cella colonia lavanda"
    ],
-   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-eau-de-lavande.jpg"
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-eau-de-lavande.jpg",
+   "discontinued": true
   }
  ]
 }
