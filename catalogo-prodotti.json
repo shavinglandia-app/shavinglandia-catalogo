@@ -1,6 +1,6 @@
 {
  "version": 1,
- "catalogVersion": 12,
+ "catalogVersion": 13,
  "products": [
   {
    "name": "Acqua di Parma Colonia",
@@ -786,6 +786,594 @@
     "tabac"
    ],
    "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original.jpg"
+  },
+  {
+   "name": "Tabac Original Crema da Barba",
+   "brand": "Tabac",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto, neroli, pepe nero, lavanda, camomilla, geranio, muschio, ambra, fiore di tabacco",
+   "notesEn": "bergamot, neroli, black pepper, lavender, chamomile, geranium, musk, amber, tobacco blossom",
+   "descIt": "Crema da barba in tubetto della linea Original: la fragranza storica del 1959, agrumata e speziata in apertura, floreale di lavanda e geranio nel cuore, calda di muschio, ambra e fiore di tabacco nel fondo.",
+   "descEn": "Shaving cream in a tube from the Original line: the historic 1959 fragrance, citrus and spice at the opening, lavender and geranium florals at the heart, musk, amber and tobacco blossom warmth at the base.",
+   "features": [
+    "floreale",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac crema da barba",
+    "tabac shaving cream",
+    "tabac original crema"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-crema.jpg"
+  },
+  {
+   "name": "Tabac Original Schiuma da Barba",
+   "brand": "Tabac",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto, neroli, pepe nero, lavanda, camomilla, geranio, muschio, ambra, fiore di tabacco",
+   "notesEn": "bergamot, neroli, black pepper, lavender, chamomile, geranium, musk, amber, tobacco blossom",
+   "descIt": "Schiuma da barba pronta in bomboletta della linea Original: porta la fragranza storica del 1959, agrumata e speziata, con cuore floreale di lavanda e fondo caldo di muschio, ambra e fiore di tabacco.",
+   "descEn": "Ready shaving foam in a can from the Original line: it carries the historic 1959 fragrance, citrus and spice, with a lavender floral heart over a warm base of musk, amber and tobacco blossom.",
+   "features": [
+    "floreale",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac schiuma da barba",
+    "tabac shaving foam",
+    "tabac original schiuma"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-schiuma.jpg"
+  },
+  {
+   "name": "Tabac Original Dopobarba",
+   "brand": "Tabac",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, neroli, pepe nero, lavanda, camomilla, geranio, muschio, ambra, fiore di tabacco",
+   "notesEn": "bergamot, neroli, black pepper, lavender, chamomile, geranium, musk, amber, tobacco blossom",
+   "descIt": "La lozione dopobarba classica del 1959: apertura agrumata e speziata di bergamotto e pepe nero, cuore floreale di lavanda e geranio, fondo caldo e persistente di muschio, ambra e fiore di tabacco.",
+   "descEn": "The classic 1959 aftershave lotion: a citrus-spicy opening of bergamot and black pepper, a floral heart of lavender and geranium, and a warm, lasting base of musk, amber and tobacco blossom.",
+   "features": [
+    "floreale",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tabac dopobarba",
+    "tabac after shave lotion",
+    "tabac original dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-dopobarba.jpg"
+  },
+  {
+   "name": "Tabac Original Balsamo Dopobarba",
+   "brand": "Tabac",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, neroli, pepe nero, lavanda, camomilla, geranio, muschio, ambra, fiore di tabacco",
+   "notesEn": "bergamot, neroli, black pepper, lavender, chamomile, geranium, musk, amber, tobacco blossom",
+   "descIt": "Balsamo dopobarba della linea Original: la fragranza storica del 1959 in versione più morbida e discreta, floreale di lavanda e geranio con fondo caldo di muschio, ambra e fiore di tabacco.",
+   "descEn": "Aftershave balm from the Original line: the historic 1959 fragrance in a softer, more discreet form, floral with lavender and geranium over a warm base of musk, amber and tobacco blossom.",
+   "features": [
+    "floreale",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac balsamo dopobarba",
+    "tabac after shave balm",
+    "tabac original balsamo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-balsamo.jpg"
+  },
+  {
+   "name": "Tabac Original Eau de Toilette",
+   "brand": "Tabac",
+   "type": "colonia",
+   "notesIt": "bergamotto, neroli, pepe nero, lavanda, camomilla, geranio, muschio, ambra, fiore di tabacco",
+   "notesEn": "bergamot, neroli, black pepper, lavender, chamomile, geranium, musk, amber, tobacco blossom",
+   "descIt": "La fragranza storica del 1959: apertura agrumata e speziata di bergamotto e pepe nero, cuore floreale di lavanda e geranio, fondo caldo di muschio, ambra e fiore di tabacco. Carattere classico da barbiere, caldo e avvolgente.",
+   "descEn": "The historic 1959 fragrance: a citrus-spicy opening of bergamot and black pepper, a floral heart of lavender and geranium, and a warm base of musk, amber and tobacco blossom. A classic barbershop character, warm and enveloping.",
+   "features": [
+    "floreale",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac eau de toilette",
+    "tabac edt",
+    "tabac original edt"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-edt.jpg"
+  },
+  {
+   "name": "Tabac Original Eau de Cologne",
+   "brand": "Tabac",
+   "type": "colonia",
+   "notesIt": "bergamotto, neroli, pepe nero, lavanda, camomilla, geranio, muschio, ambra, fiore di tabacco",
+   "notesEn": "bergamot, neroli, black pepper, lavender, chamomile, geranium, musk, amber, tobacco blossom",
+   "descIt": "La versione Eau de Cologne della fragranza del 1959, nel grande flacone da frizioni: carattere agrumato-speziato e floreale, con fondo caldo di muschio, ambra e fiore di tabacco, intenso e persistente.",
+   "descEn": "The Eau de Cologne version of the 1959 fragrance, in the large splash bottle: a citrus-spicy, floral character with a warm base of musk, amber and tobacco blossom, intense and long-lasting.",
+   "features": [
+    "floreale",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tabac eau de cologne",
+    "tabac edc",
+    "tabac original colonia"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-edc.jpg"
+  },
+  {
+   "name": "Tabac Original Mild",
+   "brand": "Tabac",
+   "type": "dopobarba",
+   "notesIt": "pepe nero, bergamotto, petitgrain, garofano, lavanda, geranio, sandalo, muschio, vetiver",
+   "notesEn": "black pepper, bergamot, petitgrain, clove, lavender, geranium, sandalwood, musk, vetiver",
+   "descIt": "Fluido dopobarba a ridotto contenuto di alcool con hamamelis: la piramide aromatico-agrumata dell'Original in forma attenuata e leggera, floreale di lavanda con fondo morbido di sandalo, muschio e vetiver.",
+   "descEn": "A reduced-alcohol aftershave fluid with witch hazel: the Original's aromatic-citrus pyramid in a softened, lighter form, floral with lavender over a soft base of sandalwood, musk and vetiver.",
+   "features": [
+    "floreale",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tabac mild",
+    "tabac original mild",
+    "tabac mild after shave fluid"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-mild.jpg"
+  },
+  {
+   "name": "Tabac Original Extra Strong Dopobarba",
+   "brand": "Tabac",
+   "type": "dopobarba",
+   "notesIt": "artemisia, rosmarino, agrumi speziati, cisto, legni, ambra",
+   "notesEn": "artemisia, rosemary, spicy citrus, cistus, woods, amber",
+   "descIt": "Edizione limitata del dopobarba Original in versione rafforzata: agrumi speziati più intensi, note verdi di artemisia e rosmarino, fondo legnoso-ambrato di cisto. Carattere deciso e più verde dell'Original classico.",
+   "descEn": "A limited edition of the Original aftershave in a strengthened form: more intense spicy citrus, green notes of artemisia and rosemary, and a woody-amber cistus base. A bolder, greener character than the classic Original.",
+   "features": [
+    "speziato",
+    "verde_erbaceo",
+    "legnoso",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tabac extra strong",
+    "tabac original extra strong"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-extra-strong.jpg"
+  },
+  {
+   "name": "Tabac Original Black Edition Dopobarba",
+   "brand": "Tabac",
+   "type": "dopobarba",
+   "notesIt": "accordo agrumato, pepe nero, cedro, lavanda, Clearwood, olibanum, Iso E Super, cypriol, ambra, sandalo",
+   "notesEn": "citrus accord, black pepper, cedar, lavender, Clearwood, olibanum, Iso E Super, cypriol, amber, sandalwood",
+   "descIt": "Dopobarba dell'edizione Black del 2024: apertura agrumata e speziata di pepe nero e cedro, cuore di lavanda e olibanum, fondo legnoso e ambrato di cedro, sandalo e Iso E Super. Versione moderna e scura dell'Original.",
+   "descEn": "Aftershave from the 2024 Black Edition: a citrus-spicy opening of black pepper and cedar, a heart of lavender and olibanum, and a woody, ambery base of cedar, sandalwood and Iso E Super. A modern, darker take on the Original.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "floreale"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tabac black edition dopobarba",
+    "tabac black edition after shave"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-black-edition-dopobarba.jpg"
+  },
+  {
+   "name": "Tabac Original Black Edition Eau de Toilette",
+   "brand": "Tabac",
+   "type": "colonia",
+   "notesIt": "accordo agrumato, pepe nero, cedro, lavanda, Clearwood, olibanum, Iso E Super, cypriol, ambra, sandalo",
+   "notesEn": "citrus accord, black pepper, cedar, lavender, Clearwood, olibanum, Iso E Super, cypriol, amber, sandalwood",
+   "descIt": "Eau de toilette dell'edizione Black del 2026, esclusiva Müller: apertura agrumata e speziata, cuore di lavanda e olibanum, fondo legnoso-ambrato di cedro e sandalo. L'Original in chiave moderna e scura.",
+   "descEn": "Eau de toilette from the 2026 Black Edition, a Müller exclusive: a citrus-spicy opening, a heart of lavender and olibanum, and a woody-amber base of cedar and sandalwood. The Original in a modern, darker key.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "floreale"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac black edition",
+    "tabac black edition edt",
+    "tabac original black edition"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-black-edition-edt.jpg"
+  },
+  {
+   "name": "Tabac Original Pre Electric",
+   "brand": "Tabac",
+   "type": "prebarba",
+   "notesIt": "bergamotto, neroli, pepe nero, lavanda, camomilla, geranio, muschio, ambra, fiore di tabacco",
+   "notesEn": "bergamot, neroli, black pepper, lavender, chamomile, geranium, musk, amber, tobacco blossom",
+   "descIt": "Lozione pre-rasatura elettrica in produzione dal 1959: porta la fragranza storica dell'Original, agrumata e speziata in apertura, floreale di lavanda, calda di muschio e fiore di tabacco nel fondo.",
+   "descEn": "Pre-electric shave lotion in production since 1959: it carries the Original's historic fragrance, citrus and spice at the opening, lavender florals, and a warm musk and tobacco blossom base.",
+   "features": [
+    "floreale",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac pre electric",
+    "tabac pre electric shave lotion"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-pre-electric.jpg"
+  },
+  {
+   "name": "Tabac Original Shampoo Barba & Conditioner",
+   "brand": "Tabac",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto, neroli, pepe nero, lavanda, camomilla, geranio, muschio, ambra, fiore di tabacco",
+   "notesEn": "bergamot, neroli, black pepper, lavender, chamomile, geranium, musk, amber, tobacco blossom",
+   "descIt": "Shampoo e balsamo per la barba della linea Original: profumato con la fragranza storica del 1959 in forma leggera, floreale di lavanda e geranio con fondo morbido di muschio, ambra e fiore di tabacco.",
+   "descEn": "Beard shampoo and conditioner from the Original line: scented with the historic 1959 fragrance in a light form, floral with lavender and geranium over a soft base of musk, amber and tobacco blossom.",
+   "features": [
+    "floreale",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tabac shampoo barba",
+    "tabac beard shampoo",
+    "tabac original shampoo barba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-shampoo-barba.jpg"
+  },
+  {
+   "name": "Tabac Original Olio Barba e Rasatura",
+   "brand": "Tabac",
+   "type": "prebarba",
+   "notesIt": "bergamotto, neroli, pepe nero, lavanda, camomilla, geranio, muschio, ambra, fiore di tabacco",
+   "notesEn": "bergamot, neroli, black pepper, lavender, chamomile, geranium, musk, amber, tobacco blossom",
+   "descIt": "Olio per barba e rasatura della linea Original: profumato con la fragranza storica del 1959, agrumata e speziata in apertura, floreale di lavanda, calda di muschio, ambra e fiore di tabacco nel fondo.",
+   "descEn": "Beard and shaving oil from the Original line: scented with the historic 1959 fragrance, citrus and spice at the opening, lavender florals, and a warm base of musk, amber and tobacco blossom.",
+   "features": [
+    "floreale",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac olio barba",
+    "tabac beard oil",
+    "tabac olio rasatura",
+    "tabac beard and shaving oil"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-olio-barba.jpg"
+  },
+  {
+   "name": "Tabac Original Cera Barba",
+   "brand": "Tabac",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, neroli, pepe nero, lavanda, camomilla, geranio, muschio, ambra, fiore di tabacco",
+   "notesEn": "bergamot, neroli, black pepper, lavender, chamomile, geranium, musk, amber, tobacco blossom",
+   "descIt": "Cera per la barba della linea Original: profumata con la fragranza storica del 1959 in forma leggera e discreta, floreale di lavanda con fondo morbido di muschio, ambra e fiore di tabacco.",
+   "descEn": "Beard wax from the Original line: scented with the historic 1959 fragrance in a light, discreet form, floral with lavender over a soft base of musk, amber and tobacco blossom.",
+   "features": [
+    "floreale",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tabac cera barba",
+    "tabac beard wax"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-original-cera-barba.jpg"
+  },
+  {
+   "name": "Tabac Man",
+   "brand": "Tabac",
+   "type": "colonia",
+   "notesIt": "lavanda, arancia, bergamotto, menta, coriandolo, cardamomo, geranio, vetiver, sandalo, noce moscata, vaniglia, patchouli",
+   "notesEn": "lavender, orange, bergamot, mint, coriander, cardamom, geranium, vetiver, sandalwood, nutmeg, vanilla, patchouli",
+   "descIt": "Eau de toilette della linea Man del 2000: apertura agrumata e fresca di arancia, bergamotto e menta, cuore speziato di cardamomo e coriandolo, fondo legnoso e morbido di sandalo, vaniglia e patchouli.",
+   "descEn": "Eau de toilette from the Man line of 2000: a fresh citrus opening of orange, bergamot and mint, a spicy heart of cardamom and coriander, and a soft woody base of sandalwood, vanilla and patchouli.",
+   "features": [
+    "agrumato",
+    "speziato",
+    "fresco_mentolato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac man eau de toilette",
+    "tabac man edt"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-man.jpg"
+  },
+  {
+   "name": "Tabac Man Dopobarba",
+   "brand": "Tabac",
+   "type": "dopobarba",
+   "notesIt": "lavanda, arancia, bergamotto, menta, coriandolo, cardamomo, geranio, vetiver, sandalo, noce moscata, vaniglia, patchouli",
+   "notesEn": "lavender, orange, bergamot, mint, coriander, cardamom, geranium, vetiver, sandalwood, nutmeg, vanilla, patchouli",
+   "descIt": "Lozione dopobarba della linea Man: la fragranza del 2000 in forma da dopobarba, agrumata e fresca di bergamotto e menta, speziata di cardamomo, con fondo legnoso e morbido di sandalo e vaniglia.",
+   "descEn": "Aftershave lotion from the Man line: the 2000 fragrance in aftershave form, fresh and citrusy with bergamot and mint, spiced with cardamom, over a soft woody base of sandalwood and vanilla.",
+   "features": [
+    "agrumato",
+    "speziato",
+    "fresco_mentolato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac man dopobarba",
+    "tabac man after shave"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-man-dopobarba.jpg"
+  },
+  {
+   "name": "Tabac Man Gravity",
+   "brand": "Tabac",
+   "type": "colonia",
+   "notesIt": "olio di lavanda, pompelmo, accordo stardust, geranio, semi di coriandolo, oud, patchouli, muschio, fava tonka",
+   "notesEn": "lavender oil, grapefruit, stardust accord, geranium, coriander seeds, oud, patchouli, musk, tonka bean",
+   "descIt": "Eau de toilette del 2021: apertura agrumata e luminosa di pompelmo e lavanda con accordo aldeidico, cuore di geranio e coriandolo con tocchi di oud, fondo di patchouli, muschio e fava tonka.",
+   "descEn": "Eau de toilette from 2021: a bright citrus opening of grapefruit and lavender with an aldehydic accord, a heart of geranium and coriander with touches of oud, and a base of patchouli, musk and tonka bean.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac gravity",
+    "tabac man gravity edt"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-man-gravity.jpg"
+  },
+  {
+   "name": "Tabac Man Gravity Dopobarba",
+   "brand": "Tabac",
+   "type": "dopobarba",
+   "notesIt": "olio di lavanda, pompelmo, accordo stardust, geranio, semi di coriandolo, oud, patchouli, muschio, fava tonka",
+   "notesEn": "lavender oil, grapefruit, stardust accord, geranium, coriander seeds, oud, patchouli, musk, tonka bean",
+   "descIt": "Lozione dopobarba della linea Gravity: la fragranza del 2021 in forma da dopobarba, agrumata di pompelmo e lavanda, con cuore di geranio e coriandolo e fondo legnoso di patchouli e fava tonka.",
+   "descEn": "Aftershave lotion from the Gravity line: the 2021 fragrance in aftershave form, citrusy with grapefruit and lavender, a heart of geranium and coriander, and a woody base of patchouli and tonka bean.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac gravity dopobarba",
+    "tabac man gravity after shave"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-man-gravity-dopobarba.jpg"
+  },
+  {
+   "name": "Tabac Craftsman",
+   "brand": "Tabac",
+   "type": "colonia",
+   "notesIt": "pompelmo, bergamotto, pepe nero, lavanda, olio di geranio, fava tonka, vetiver, patchouli, cuoio",
+   "notesEn": "grapefruit, bergamot, black pepper, lavender, geranium oil, tonka bean, vetiver, patchouli, leather",
+   "descIt": "Eau de toilette Craftsman del 2019: apertura agrumata e speziata di pompelmo, bergamotto e pepe nero, cuore floreale di lavanda e geranio con fava tonka, fondo legnoso di vetiver, patchouli e cuoio.",
+   "descEn": "Craftsman eau de toilette from 2019: a citrus-spicy opening of grapefruit, bergamot and black pepper, a floral heart of lavender and geranium with tonka bean, and a woody base of vetiver, patchouli and leather.",
+   "features": [
+    "agrumato",
+    "speziato",
+    "legnoso",
+    "floreale"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac craftsman",
+    "tabac original craftsman",
+    "tabac craftsman edt"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-craftsman.jpg"
+  },
+  {
+   "name": "Tabac Craftsman Dopobarba",
+   "brand": "Tabac",
+   "type": "dopobarba",
+   "notesIt": "pompelmo, bergamotto, pepe nero, lavanda, olio di geranio, fava tonka, vetiver, patchouli, cuoio",
+   "notesEn": "grapefruit, bergamot, black pepper, lavender, geranium oil, tonka bean, vetiver, patchouli, leather",
+   "descIt": "Lozione dopobarba Craftsman da 150 ml: la fragranza del 2019 in forma da dopobarba, agrumata e speziata di pompelmo e pepe nero, floreale di lavanda, con fondo legnoso di vetiver e patchouli.",
+   "descEn": "Craftsman aftershave lotion, 150 ml: the 2019 fragrance in aftershave form, citrusy and spicy with grapefruit and black pepper, floral with lavender, over a woody base of vetiver and patchouli.",
+   "features": [
+    "agrumato",
+    "speziato",
+    "legnoso",
+    "floreale"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac craftsman dopobarba",
+    "tabac craftsman after shave"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-craftsman-dopobarba.jpg"
+  },
+  {
+   "name": "Tabac Wild Ride",
+   "brand": "Tabac",
+   "type": "colonia",
+   "notesIt": "mela, cardamomo, geranio, elemi, muschio, ambra, incenso, vetiver, patchouli",
+   "notesEn": "apple, cardamom, geranium, elemi, moss, amber, incense, vetiver, patchouli",
+   "descIt": "Eau de toilette vegana del 2022, in flacone di alluminio: apertura fruttata e speziata di mela e cardamomo, cuore di geranio ed elemi, fondo legnoso e ambrato di incenso, vetiver e patchouli.",
+   "descEn": "Vegan eau de toilette from 2022, in an aluminium bottle: a fruity, spicy opening of apple and cardamom, a heart of geranium and elemi, and a woody, ambery base of incense, vetiver and patchouli.",
+   "features": [
+    "fruttato",
+    "speziato",
+    "legnoso",
+    "verde_erbaceo"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac wild ride",
+    "tabac wild ride edt"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-wild-ride.jpg"
+  },
+  {
+   "name": "Tabac Wild Ride Dopobarba",
+   "brand": "Tabac",
+   "type": "dopobarba",
+   "notesIt": "mela, cardamomo, geranio, elemi, muschio, ambra, incenso, vetiver, patchouli",
+   "notesEn": "apple, cardamom, geranium, elemi, moss, amber, incense, vetiver, patchouli",
+   "descIt": "Dopobarba spray da 125 ml della linea Wild Ride: la fragranza del 2022 in forma da dopobarba, fruttata e speziata di mela e cardamomo, con fondo legnoso e ambrato di incenso e patchouli.",
+   "descEn": "Aftershave spray, 125 ml, from the Wild Ride line: the 2022 fragrance in aftershave form, fruity and spicy with apple and cardamom, over a woody, ambery base of incense and patchouli.",
+   "features": [
+    "fruttato",
+    "speziato",
+    "legnoso",
+    "verde_erbaceo"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac wild ride dopobarba",
+    "tabac wild ride after shave"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-wild-ride-dopobarba.jpg"
+  },
+  {
+   "name": "Tabac Wild Beat",
+   "brand": "Tabac",
+   "type": "colonia",
+   "notesIt": "ananas, pompelmo, pepe rosa, garofano, fiori d'arancio, lavanda, cedro, legno di guaiaco, fava tonka",
+   "notesEn": "pineapple, grapefruit, pink pepper, carnation, orange blossom, lavender, cedar, guaiac wood, tonka bean",
+   "descIt": "Eau de toilette del 2023 della sotto-linea Wild: apertura fruttata e agrumata di ananas e pompelmo con pepe rosa, cuore floreale di garofano, fiori d'arancio e lavanda, fondo legnoso di cedro e guaiaco.",
+   "descEn": "Eau de toilette from 2023 in the Wild sub-line: a fruity citrus opening of pineapple and grapefruit with pink pepper, a floral heart of carnation, orange blossom and lavender, and a woody base of cedar and guaiac wood.",
+   "features": [
+    "fruttato",
+    "agrumato",
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac wild beat",
+    "tabac wild beat edt"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-wild-beat.jpg"
+  },
+  {
+   "name": "Tabac Gentle Men's Care",
+   "brand": "Tabac",
+   "type": "colonia",
+   "notesIt": "arancia, pera, lavanda, foglia di violetta, cardamomo, sandalo, ambra grigia, legno cashmere",
+   "notesEn": "orange, pear, lavender, violet leaf, cardamom, sandalwood, grey amber, cashmere wood",
+   "descIt": "Eau de toilette della linea Gentle Men's Care del 2015: apertura agrumata e fruttata di arancia e pera, cuore delicato di lavanda, foglia di violetta e cardamomo, fondo morbido di sandalo e ambra grigia.",
+   "descEn": "Eau de toilette from the Gentle Men's Care line of 2015: a citrus-fruity opening of orange and pear, a delicate heart of lavender, violet leaf and cardamom, and a soft base of sandalwood and grey amber.",
+   "features": [
+    "agrumato",
+    "fruttato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tabac gentle men's care",
+    "tabac gentle mens care",
+    "tabac gentleman's care"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-gentle-mens-care.jpg"
+  },
+  {
+   "name": "Tabac Gentle Men's Care Dopobarba",
+   "brand": "Tabac",
+   "type": "dopobarba",
+   "notesIt": "arancia, pera, lavanda, foglia di violetta, cardamomo, sandalo, ambra grigia, legno cashmere",
+   "notesEn": "orange, pear, lavender, violet leaf, cardamom, sandalwood, grey amber, cashmere wood",
+   "descIt": "Lozione dopobarba della linea Gentle Men's Care: la fragranza del 2015 in forma leggera da dopobarba, agrumata e fruttata di arancia e pera, floreale di lavanda, con fondo morbido di sandalo e ambra grigia.",
+   "descEn": "Aftershave lotion from the Gentle Men's Care line: the 2015 fragrance in a light aftershave form, citrusy and fruity with orange and pear, floral with lavender, over a soft base of sandalwood and grey amber.",
+   "features": [
+    "agrumato",
+    "fruttato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tabac gentle men's care dopobarba",
+    "tabac gentle mens care after shave"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-gentle-mens-care-dopobarba.jpg"
+  },
+  {
+   "name": "Tabac Gentle Men's Care Balsamo Dopobarba",
+   "brand": "Tabac",
+   "type": "dopobarba",
+   "notesIt": "arancia, pera, lavanda, foglia di violetta, cardamomo, sandalo, ambra grigia, legno cashmere",
+   "notesEn": "orange, pear, lavender, violet leaf, cardamom, sandalwood, grey amber, cashmere wood",
+   "descIt": "Balsamo dopobarba della linea Gentle Men's Care: la fragranza del 2015 in forma di balsamo leggero, agrumata e fruttata di arancia e pera, floreale di lavanda, con fondo morbido di sandalo e ambra grigia.",
+   "descEn": "Aftershave balm from the Gentle Men's Care line: the 2015 fragrance in a light balm form, citrusy and fruity with orange and pear, floral with lavender, over a soft base of sandalwood and grey amber.",
+   "features": [
+    "agrumato",
+    "fruttato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tabac gentle men's care balsamo",
+    "tabac gentle mens care balm"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-gentle-mens-care-balsamo.jpg"
+  },
+  {
+   "name": "Tabac Gentle Men's Care Gel da Barba",
+   "brand": "Tabac",
+   "type": "sapone_crema",
+   "notesIt": "arancia, pera, lavanda, foglia di violetta, cardamomo, sandalo, ambra grigia, legno cashmere",
+   "notesEn": "orange, pear, lavender, violet leaf, cardamom, sandalwood, grey amber, cashmere wood",
+   "descIt": "Gel da barba Sensitive della linea Gentle Men's Care: profumato con la fragranza leggera del 2015, agrumata e fruttata di arancia e pera, floreale di lavanda, con fondo morbido di sandalo e ambra grigia.",
+   "descEn": "Sensitive shaving gel from the Gentle Men's Care line: scented with the light 2015 fragrance, citrusy and fruity with orange and pear, floral with lavender, over a soft base of sandalwood and grey amber.",
+   "features": [
+    "agrumato",
+    "fruttato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tabac gentle men's care gel",
+    "tabac gentle mens care shaving gel"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-gentle-mens-care-gel.jpg"
+  },
+  {
+   "name": "Tabac Man Fire Power",
+   "brand": "Tabac",
+   "type": "colonia",
+   "notesIt": "chiodi di garofano, cardamomo, bergamotto, tabacco, lavanda, vaniglia, benzoino, patchouli",
+   "notesEn": "cloves, cardamom, bergamot, tobacco, lavender, vanilla, benzoin, patchouli",
+   "descIt": "Eau de toilette del 2017, fuori produzione: apertura calda e speziata di chiodi di garofano e cardamomo, cuore di tabacco e lavanda, fondo dolce e legnoso di vaniglia, benzoino e patchouli.",
+   "descEn": "Eau de toilette from 2017, discontinued: a warm, spicy opening of cloves and cardamom, a heart of tobacco and lavender, and a sweet, woody base of vanilla, benzoin and patchouli.",
+   "features": [
+    "speziato",
+    "dolce_gourmand",
+    "legnoso",
+    "floreale"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tabac fire power",
+    "tabac man fire power edt"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tabac-man-fire-power.jpg"
   },
   {
    "name": "Taylor of Old Bond Street Sandalwood",
