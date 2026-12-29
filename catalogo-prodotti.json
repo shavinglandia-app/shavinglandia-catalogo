@@ -1,6 +1,6 @@
 {
  "version": 1,
- "catalogVersion": 19,
+ "catalogVersion": 20,
  "products": [
   {
    "name": "Acqua di Parma Colonia",
@@ -24608,6 +24608,857 @@
     "padre leone splash"
    ],
    "discontinued": true
+  },
+  {
+   "name": "TFS 5/11",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "arancia dolce, anice, pesca, mela, banana, balsamiche; gelsomino, menta, bergamotto, caramello, verdi, erba tagliata, violetta, rosa; cannella, ambra, cedro, muschio, zafferano, vaniglia, patchouli",
+   "notesEn": "sweet orange, anise, peach, apple, banana, balsamic notes; jasmine, mint, bergamot, caramel, green notes, cut grass, violet and rose; cinnamon, amber, cedarwood, musk, saffron, vanilla and patchouli",
+   "descIt": "Fragranza fruttata e speziata, ricchissima: frutta dolce e caramello su un fondo caldo di ambra, vaniglia e patchouli.",
+   "descEn": "A rich fruity, spicy fragrance: sweet fruit and caramel over a warm base of amber, vanilla and patchouli.",
+   "features": [
+    "fruttato",
+    "speziato",
+    "floreale",
+    "dolce_gourmand"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tfs 5/11",
+    "tcheon fung sing 5/11",
+    "tcheonfungsing 5/11",
+    "5/11",
+    "tfs 5.11",
+    "5.11"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-5-11.jpg"
+  },
+  {
+   "name": "TFS 5/11 Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "arancia dolce, anice, pesca, mela, banana, balsamiche; gelsomino, menta, bergamotto, caramello, verdi, erba tagliata, violetta, rosa; cannella, ambra, cedro, muschio, zafferano, vaniglia, patchouli",
+   "notesEn": "sweet orange, anise, peach, apple, banana, balsamic notes; jasmine, mint, bergamot, caramel, green notes, cut grass, violet and rose; cinnamon, amber, cedarwood, musk, saffron, vanilla and patchouli",
+   "descIt": "Dopobarba: fragranza fruttata e speziata, ricchissima: frutta dolce e caramello su un fondo caldo di ambra, vaniglia e patchouli.",
+   "descEn": "Aftershave: a rich fruity, spicy fragrance: sweet fruit and caramel over a warm base of amber, vanilla and patchouli.",
+   "features": [
+    "fruttato",
+    "speziato",
+    "floreale",
+    "dolce_gourmand"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tfs 5/11 dopobarba",
+    "tcheon fung sing 5/11 dopobarba",
+    "tcheonfungsing 5/11 dopobarba",
+    "5/11 dopobarba",
+    "tfs 5.11 dopobarba",
+    "5/11 dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-5-11-dopobarba.jpg"
+  },
+  {
+   "name": "TFS Calypso",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto, agrumi, limone, note verdi e melone; cocco e melone; legni, ambra, cocco, fragola, pesca, muschio, fava tonka, zucchero filato e vaniglia",
+   "notesEn": "bergamot, citrus, lemon, green notes and melon; coconut and melon; woods, amber, coconut, strawberry, peach, musk, tonka bean, candy floss and vanilla",
+   "descIt": "Fragranza fruttata e solare: agrumi e melone, cocco cremoso e un fondo dolce di vaniglia e zucchero filato.",
+   "descEn": "A sunny, fruity fragrance: citrus and melon, creamy coconut and a sweet base of vanilla and candy floss.",
+   "features": [
+    "agrumato",
+    "fruttato",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs calypso",
+    "tcheon fung sing calypso",
+    "tcheonfungsing calypso",
+    "calypso"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-calypso.jpg"
+  },
+  {
+   "name": "TFS Calypso Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, agrumi, limone, note verdi e melone; cocco e melone; legni, ambra, cocco, fragola, pesca, muschio, fava tonka, zucchero filato e vaniglia",
+   "notesEn": "bergamot, citrus, lemon, green notes and melon; coconut and melon; woods, amber, coconut, strawberry, peach, musk, tonka bean, candy floss and vanilla",
+   "descIt": "Dopobarba: fragranza fruttata e solare: agrumi e melone, cocco cremoso e un fondo dolce di vaniglia e zucchero filato.",
+   "descEn": "Aftershave: a sunny, fruity fragrance: citrus and melon, creamy coconut and a sweet base of vanilla and candy floss.",
+   "features": [
+    "agrumato",
+    "fruttato",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs calypso dopobarba",
+    "tcheon fung sing calypso dopobarba",
+    "tcheonfungsing calypso dopobarba",
+    "calypso dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-calypso-dopobarba.jpg"
+  },
+  {
+   "name": "TFS Yolo",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "tè nero; tabacco Kentucky e chiodi di garofano; fava tonka, patchouli e legni aromatici",
+   "notesEn": "black tea; Kentucky tobacco and cloves; tonka bean, patchouli and aromatic woods",
+   "descIt": "Fragranza fumosa e speziata: tè nero e tabacco Kentucky con chiodi di garofano, su un fondo di patchouli e legni.",
+   "descEn": "A smoky, spicy fragrance: black tea and Kentucky tobacco with cloves, over patchouli and woods.",
+   "features": [
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tfs yolo",
+    "tcheon fung sing yolo",
+    "tcheonfungsing yolo",
+    "yolo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-yolo.jpg"
+  },
+  {
+   "name": "TFS Yolo Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "tè nero; tabacco Kentucky e chiodi di garofano; fava tonka, patchouli e legni aromatici",
+   "notesEn": "black tea; Kentucky tobacco and cloves; tonka bean, patchouli and aromatic woods",
+   "descIt": "Dopobarba: fragranza fumosa e speziata: tè nero e tabacco Kentucky con chiodi di garofano, su un fondo di patchouli e legni.",
+   "descEn": "Aftershave: a smoky, spicy fragrance: black tea and Kentucky tobacco with cloves, over patchouli and woods.",
+   "features": [
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tfs yolo dopobarba",
+    "tcheon fung sing yolo dopobarba",
+    "tcheonfungsing yolo dopobarba",
+    "yolo dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-yolo-dopobarba.jpg"
+  },
+  {
+   "name": "TFS Stupefacente",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "limone di Sicilia, mughetto e timo; cannabis, eliotropio, lavanda ed eucalipto; pino e cumarina",
+   "notesEn": "Sicilian lemon, lily of the valley and thyme; cannabis, heliotrope, lavender and eucalyptus; pine and coumarin",
+   "descIt": "Fragranza verde e agreste: limone ed erbe aromatiche, un cuore insolito di cannabis e lavanda, fondo di pino.",
+   "descEn": "A green, rustic fragrance: lemon and aromatic herbs, an unusual heart of cannabis and lavender, a pine base.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "floreale"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs stupefacente",
+    "tcheon fung sing stupefacente",
+    "tcheonfungsing stupefacente",
+    "stupefacente"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-stupefacente.jpg"
+  },
+  {
+   "name": "TFS Stupefacente Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "limone di Sicilia, mughetto e timo; cannabis, eliotropio, lavanda ed eucalipto; pino e cumarina",
+   "notesEn": "Sicilian lemon, lily of the valley and thyme; cannabis, heliotrope, lavender and eucalyptus; pine and coumarin",
+   "descIt": "Dopobarba: fragranza verde e agreste: limone ed erbe aromatiche, un cuore insolito di cannabis e lavanda, fondo di pino.",
+   "descEn": "Aftershave: a green, rustic fragrance: lemon and aromatic herbs, an unusual heart of cannabis and lavender, a pine base.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "floreale"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs stupefacente dopobarba",
+    "tcheon fung sing stupefacente dopobarba",
+    "tcheonfungsing stupefacente dopobarba",
+    "stupefacente dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-stupefacente-dopobarba.jpg"
+  },
+  {
+   "name": "TFS Kathmandu",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto, galbano e chiodi di garofano; fiori d'arancio, biancospino, eliotropio, cumino e pepe; legni, ambra, muschio e chiodi di garofano",
+   "notesEn": "bergamot, galbanum and cloves; orange blossom, hawthorn, heliotrope, cumin and pepper; woods, amber, musk and cloves",
+   "descIt": "Fragranza speziata e intensa: bergamotto e chiodi di garofano, cuore floreale speziato e fondo legnoso ambrato.",
+   "descEn": "An intense, spicy fragrance: bergamot and cloves, a spicy floral heart and an ambery, woody base.",
+   "features": [
+    "speziato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tfs kathmandu",
+    "tcheon fung sing kathmandu",
+    "tcheonfungsing kathmandu",
+    "kathmandu"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-kathmandu.jpg"
+  },
+  {
+   "name": "TFS Kathmandu Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, galbano e chiodi di garofano; fiori d'arancio, biancospino, eliotropio, cumino e pepe; legni, ambra, muschio e chiodi di garofano",
+   "notesEn": "bergamot, galbanum and cloves; orange blossom, hawthorn, heliotrope, cumin and pepper; woods, amber, musk and cloves",
+   "descIt": "Dopobarba: fragranza speziata e intensa: bergamotto e chiodi di garofano, cuore floreale speziato e fondo legnoso ambrato.",
+   "descEn": "Aftershave: an intense, spicy fragrance: bergamot and cloves, a spicy floral heart and an ambery, woody base.",
+   "features": [
+    "speziato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tfs kathmandu dopobarba",
+    "tcheon fung sing kathmandu dopobarba",
+    "tcheonfungsing kathmandu dopobarba",
+    "kathmandu dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-kathmandu-dopobarba.jpg"
+  },
+  {
+   "name": "TFS Domino P-671",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "osmanto e bergamotto verde; patchouli; ambra e legni pregiati",
+   "notesEn": "osmanthus and green bergamot; patchouli; amber and precious woods",
+   "descIt": "Fragranza elegante: osmanto e bergamotto verde, cuore di patchouli e un fondo caldo di ambra e legni pregiati.",
+   "descEn": "An elegant fragrance: osmanthus and green bergamot, a patchouli heart and a warm base of amber and precious woods.",
+   "features": [
+    "agrumato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs domino p-671",
+    "tcheon fung sing domino p-671",
+    "tcheonfungsing domino p-671",
+    "domino p-671",
+    "tfs domino",
+    "domino"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-domino-p-671.jpg"
+  },
+  {
+   "name": "TFS Domino P-671 Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "osmanto e bergamotto verde; patchouli; ambra e legni pregiati",
+   "notesEn": "osmanthus and green bergamot; patchouli; amber and precious woods",
+   "descIt": "Dopobarba: fragranza elegante: osmanto e bergamotto verde, cuore di patchouli e un fondo caldo di ambra e legni pregiati.",
+   "descEn": "Aftershave: an elegant fragrance: osmanthus and green bergamot, a patchouli heart and a warm base of amber and precious woods.",
+   "features": [
+    "agrumato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs domino p-671 dopobarba",
+    "tcheon fung sing domino p-671 dopobarba",
+    "tcheonfungsing domino p-671 dopobarba",
+    "domino p-671 dopobarba",
+    "tfs domino dopobarba",
+    "domino dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-domino-p-671-dopobarba.jpg"
+  },
+  {
+   "name": "TFS Barbosè Mattino",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "note marine e cassis; sandalo, rosa e limone; legno di cedro e muschio",
+   "notesEn": "marine notes and blackcurrant; sandalwood, rose and lemon; cedarwood and musk",
+   "descIt": "Fragranza fresca e marina: note acquatiche e cassis, rosa e sandalo, fondo pulito di cedro e muschio.",
+   "descEn": "A fresh, marine fragrance: aquatic notes and blackcurrant, rose and sandalwood, a clean base of cedar and musk.",
+   "features": [
+    "marino_acquatico",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tfs barbosè mattino",
+    "tcheon fung sing barbosè mattino",
+    "tcheonfungsing barbosè mattino",
+    "barbosè mattino",
+    "tfs barbose mattino",
+    "barbose mattino"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-barbose-mattino.jpg"
+  },
+  {
+   "name": "TFS Barbosè Mattino Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "note marine e cassis; sandalo, rosa e limone; legno di cedro e muschio",
+   "notesEn": "marine notes and blackcurrant; sandalwood, rose and lemon; cedarwood and musk",
+   "descIt": "Dopobarba: fragranza fresca e marina: note acquatiche e cassis, rosa e sandalo, fondo pulito di cedro e muschio.",
+   "descEn": "Aftershave: a fresh, marine fragrance: aquatic notes and blackcurrant, rose and sandalwood, a clean base of cedar and musk.",
+   "features": [
+    "marino_acquatico",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tfs barbosè mattino dopobarba",
+    "tcheon fung sing barbosè mattino dopobarba",
+    "tcheonfungsing barbosè mattino dopobarba",
+    "barbosè mattino dopobarba",
+    "tfs barbose mattino dopobarba",
+    "barbose mattino dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-barbose-mattino-dopobarba.jpg"
+  },
+  {
+   "name": "TFS Barbosè Pomeriggio",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "note verdi; gelsomino, eliotropio, lillà, rosa, violetta, geranio, mughetto e ylang ylang; legni, ambra, muschio, vaniglia, fava tonka e patchouli",
+   "notesEn": "green notes; jasmine, heliotrope, lilac, rose, violet, geranium, lily of the valley and ylang ylang; woods, amber, musk, vanilla, tonka bean and patchouli",
+   "descIt": "Fragranza verde e floreale: un grande bouquet di fiori bianchi e rosa su un fondo muschiato e legnoso.",
+   "descEn": "A green, floral fragrance: a large bouquet of white flowers and rose over a musky, woody base.",
+   "features": [
+    "verde_erbaceo",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs barbosè pomeriggio",
+    "tcheon fung sing barbosè pomeriggio",
+    "tcheonfungsing barbosè pomeriggio",
+    "barbosè pomeriggio",
+    "tfs barbose pomeriggio",
+    "barbose pomeriggio"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-barbose-pomeriggio.jpg"
+  },
+  {
+   "name": "TFS Barbosè Pomeriggio Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "note verdi; gelsomino, eliotropio, lillà, rosa, violetta, geranio, mughetto e ylang ylang; legni, ambra, muschio, vaniglia, fava tonka e patchouli",
+   "notesEn": "green notes; jasmine, heliotrope, lilac, rose, violet, geranium, lily of the valley and ylang ylang; woods, amber, musk, vanilla, tonka bean and patchouli",
+   "descIt": "Dopobarba: fragranza verde e floreale: un grande bouquet di fiori bianchi e rosa su un fondo muschiato e legnoso.",
+   "descEn": "Aftershave: a green, floral fragrance: a large bouquet of white flowers and rose over a musky, woody base.",
+   "features": [
+    "verde_erbaceo",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs barbosè pomeriggio dopobarba",
+    "tcheon fung sing barbosè pomeriggio dopobarba",
+    "tcheonfungsing barbosè pomeriggio dopobarba",
+    "barbosè pomeriggio dopobarba",
+    "tfs barbose pomeriggio dopobarba",
+    "barbose pomeriggio dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-barbose-pomeriggio-dopobarba.jpg"
+  },
+  {
+   "name": "TFS Barbosè Sera",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "mela, note erbacee, pesca, note anisate e arancio; violetta, rosa, mughetto, gelsomino, pino, thuja e artemisia; muschio, legni, patchouli e fava tonka",
+   "notesEn": "apple, herbaceous notes, peach, aniseed notes and orange; violet, rose, lily of the valley, jasmine, pine, thuja and artemisia; musk, woods, patchouli and tonka bean",
+   "descIt": "Fragranza fruttata e floreale: mela e pesca in apertura, fiori e note verdi, fondo muschiato e legnoso.",
+   "descEn": "A fruity, floral fragrance: apple and peach at the opening, flowers and green notes, a musky, woody base.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs barbosè sera",
+    "tcheon fung sing barbosè sera",
+    "tcheonfungsing barbosè sera",
+    "barbosè sera",
+    "tfs barbose sera",
+    "barbose sera"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-barbose-sera.jpg"
+  },
+  {
+   "name": "TFS Barbosè Sera Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "mela, note erbacee, pesca, note anisate e arancio; violetta, rosa, mughetto, gelsomino, pino, thuja e artemisia; muschio, legni, patchouli e fava tonka",
+   "notesEn": "apple, herbaceous notes, peach, aniseed notes and orange; violet, rose, lily of the valley, jasmine, pine, thuja and artemisia; musk, woods, patchouli and tonka bean",
+   "descIt": "Dopobarba: fragranza fruttata e floreale: mela e pesca in apertura, fiori e note verdi, fondo muschiato e legnoso.",
+   "descEn": "Aftershave: a fruity, floral fragrance: apple and peach at the opening, flowers and green notes, a musky, woody base.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs barbosè sera dopobarba",
+    "tcheon fung sing barbosè sera dopobarba",
+    "tcheonfungsing barbosè sera dopobarba",
+    "barbosè sera dopobarba",
+    "tfs barbose sera dopobarba",
+    "barbose sera dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-barbose-sera-dopobarba.jpg"
+  },
+  {
+   "name": "TFS 80 Anniversario",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "arancio e bergamotto; vaniglia, iris, anice, ylang ylang e rosa; muschio di quercia e legno di cedro",
+   "notesEn": "orange and bergamot; vanilla, iris, anise, ylang ylang and rose; oakmoss and cedarwood",
+   "descIt": "Fragranza celebrativa degli ottant'anni della casa: agrumi luminosi, un cuore cipriato di iris e vaniglia e un fondo di quercia e cedro.",
+   "descEn": "A fragrance celebrating the house's eightieth anniversary: bright citrus, a powdery heart of iris and vanilla and a base of oak and cedar.",
+   "features": [
+    "agrumato",
+    "talcato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs 80 anniversario",
+    "tcheon fung sing 80 anniversario",
+    "tcheonfungsing 80 anniversario",
+    "80 anniversario",
+    "tfs 80° anniversario"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-80-anniversario.jpg"
+  },
+  {
+   "name": "TFS 80 Anniversario Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "arancio e bergamotto; vaniglia, iris, anice, ylang ylang e rosa; muschio di quercia e legno di cedro",
+   "notesEn": "orange and bergamot; vanilla, iris, anise, ylang ylang and rose; oakmoss and cedarwood",
+   "descIt": "Dopobarba: fragranza celebrativa degli ottant'anni della casa: agrumi luminosi, un cuore cipriato di iris e vaniglia e un fondo di quercia e cedro.",
+   "descEn": "Aftershave: a fragrance celebrating the house's eightieth anniversary: bright citrus, a powdery heart of iris and vanilla and a base of oak and cedar.",
+   "features": [
+    "agrumato",
+    "talcato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs 80 anniversario dopobarba",
+    "tcheon fung sing 80 anniversario dopobarba",
+    "tcheonfungsing 80 anniversario dopobarba",
+    "80 anniversario dopobarba",
+    "tfs 80° anniversario dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-80-anniversario-dopobarba.jpg"
+  },
+  {
+   "name": "TFS Vecchia Torino",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "agrumi, spezie e radice di galbano dalle sfumature verdi e balsamiche; note floreali viola, bianche e rosse; note ambrate e legnose",
+   "notesEn": "citrus, spices and galbanum root with green, balsamic nuances; violet, white and red floral notes; amber and woody notes",
+   "descIt": "Fragranza da gentiluomo d'altri tempi: galbano verde, spezie e agrumi, fiori classici e un fondo ambrato e legnoso.",
+   "descEn": "An old-time gentleman's fragrance: green galbanum, spices and citrus, classic flowers and an ambery, woody base.",
+   "features": [
+    "speziato",
+    "floreale",
+    "legnoso",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs vecchia torino",
+    "tcheon fung sing vecchia torino",
+    "tcheonfungsing vecchia torino",
+    "vecchia torino"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-vecchia-torino.jpg"
+  },
+  {
+   "name": "TFS Vecchia Torino Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "agrumi, spezie e radice di galbano dalle sfumature verdi e balsamiche; note floreali viola, bianche e rosse; note ambrate e legnose",
+   "notesEn": "citrus, spices and galbanum root with green, balsamic nuances; violet, white and red floral notes; amber and woody notes",
+   "descIt": "Dopobarba: fragranza da gentiluomo d'altri tempi: galbano verde, spezie e agrumi, fiori classici e un fondo ambrato e legnoso.",
+   "descEn": "Aftershave: an old-time gentleman's fragrance: green galbanum, spices and citrus, classic flowers and an ambery, woody base.",
+   "features": [
+    "speziato",
+    "floreale",
+    "legnoso",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs vecchia torino dopobarba",
+    "tcheon fung sing vecchia torino dopobarba",
+    "tcheonfungsing vecchia torino dopobarba",
+    "vecchia torino dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-vecchia-torino-dopobarba.jpg"
+  },
+  {
+   "name": "TFS Vecchia Torino Eau de Parfum",
+   "brand": "Tcheon Fung Sing",
+   "type": "colonia",
+   "notesIt": "agrumi, spezie e radice di galbano dalle sfumature verdi e balsamiche; note floreali viola, bianche e rosse; note ambrate e legnose",
+   "notesEn": "citrus, spices and galbanum root with green, balsamic nuances; violet, white and red floral notes; amber and woody notes",
+   "descIt": "Eau de parfum: fragranza da gentiluomo d'altri tempi: galbano verde, spezie e agrumi, fiori classici e un fondo ambrato e legnoso.",
+   "descEn": "Eau de parfum: an old-time gentleman's fragrance: green galbanum, spices and citrus, classic flowers and an ambery, woody base.",
+   "features": [
+    "speziato",
+    "floreale",
+    "legnoso",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs vecchia torino eau de parfum",
+    "tcheon fung sing vecchia torino eau de parfum",
+    "tcheonfungsing vecchia torino eau de parfum",
+    "vecchia torino eau de parfum",
+    "tfs vecchia torino profumo",
+    "vecchia torino edp"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-vecchia-torino-edp.jpg"
+  },
+  {
+   "name": "TFS Vecchia Torino Acqua di Colonia",
+   "brand": "Tcheon Fung Sing",
+   "type": "colonia",
+   "notesIt": "agrumi, spezie e radice di galbano dalle sfumature verdi e balsamiche; note floreali viola, bianche e rosse; note ambrate e legnose",
+   "notesEn": "citrus, spices and galbanum root with green, balsamic nuances; violet, white and red floral notes; amber and woody notes",
+   "descIt": "Acqua di colonia: fragranza da gentiluomo d'altri tempi: galbano verde, spezie e agrumi, fiori classici e un fondo ambrato e legnoso.",
+   "descEn": "Eau de cologne: an old-time gentleman's fragrance: green galbanum, spices and citrus, classic flowers and an ambery, woody base.",
+   "features": [
+    "speziato",
+    "floreale",
+    "legnoso",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs vecchia torino acqua di colonia",
+    "tcheon fung sing vecchia torino acqua di colonia",
+    "tcheonfungsing vecchia torino acqua di colonia",
+    "vecchia torino acqua di colonia",
+    "tfs vecchia torino colonia"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-vecchia-torino-colonia.jpg"
+  },
+  {
+   "name": "TFS Soap Opera Credental",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "ambra, legno di sandalo, bacche di ginepro, zenzero, petit grain e rosmarino",
+   "notesEn": "amber, sandalwood, juniper berries, ginger, petitgrain and rosemary",
+   "descIt": "Fragranza ambrata e avvolgente: sandalo e ginepro, zenzero fresco, petit grain e rosmarino.",
+   "descEn": "An ambery, enveloping fragrance: sandalwood and juniper, fresh ginger, petitgrain and rosemary.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "verde_erbaceo"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs soap opera credental",
+    "tcheon fung sing soap opera credental",
+    "tcheonfungsing soap opera credental",
+    "soap opera credental",
+    "tfs credental",
+    "credental"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-soap-opera-credental.jpg"
+  },
+  {
+   "name": "TFS Soap Opera Credental Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "ambra, legno di sandalo, bacche di ginepro, zenzero, petit grain e rosmarino",
+   "notesEn": "amber, sandalwood, juniper berries, ginger, petitgrain and rosemary",
+   "descIt": "Dopobarba: fragranza ambrata e avvolgente: sandalo e ginepro, zenzero fresco, petit grain e rosmarino.",
+   "descEn": "Aftershave: an ambery, enveloping fragrance: sandalwood and juniper, fresh ginger, petitgrain and rosemary.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "verde_erbaceo"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs soap opera credental dopobarba",
+    "tcheon fung sing soap opera credental dopobarba",
+    "tcheonfungsing soap opera credental dopobarba",
+    "soap opera credental dopobarba",
+    "tfs credental dopobarba",
+    "credental dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-soap-opera-credental-dopobarba.jpg"
+  },
+  {
+   "name": "TFS Torino Forti Sensazioni",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "galbano, bergamotto e gelsomino; note ozoniche e orchidea; legni e ambra",
+   "notesEn": "galbanum, bergamot and jasmine; ozonic notes and orchid; woods and amber",
+   "descIt": "Fragranza verde e ozonica: galbano e bergamotto, orchidea e un fondo di legni e ambra.",
+   "descEn": "A green, ozonic fragrance: galbanum and bergamot, orchid and a base of woods and amber.",
+   "features": [
+    "verde_erbaceo",
+    "marino_acquatico",
+    "floreale"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs torino forti sensazioni",
+    "tcheon fung sing torino forti sensazioni",
+    "tcheonfungsing torino forti sensazioni",
+    "torino forti sensazioni",
+    "tfs forti sensazioni",
+    "forti sensazioni"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-forti-sensazioni.jpg"
+  },
+  {
+   "name": "TFS Torino Forti Sensazioni Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "galbano, bergamotto e gelsomino; note ozoniche e orchidea; legni e ambra",
+   "notesEn": "galbanum, bergamot and jasmine; ozonic notes and orchid; woods and amber",
+   "descIt": "Dopobarba: fragranza verde e ozonica: galbano e bergamotto, orchidea e un fondo di legni e ambra.",
+   "descEn": "Aftershave: a green, ozonic fragrance: galbanum and bergamot, orchid and a base of woods and amber.",
+   "features": [
+    "verde_erbaceo",
+    "marino_acquatico",
+    "floreale"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs torino forti sensazioni dopobarba",
+    "tcheon fung sing torino forti sensazioni dopobarba",
+    "tcheonfungsing torino forti sensazioni dopobarba",
+    "torino forti sensazioni dopobarba",
+    "tfs forti sensazioni dopobarba",
+    "forti sensazioni dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-forti-sensazioni-dopobarba.jpg"
+  },
+  {
+   "name": "TFS Mandorla",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "mandorla, con lievi sfumature fruttate",
+   "notesEn": "almond, with light fruity nuances",
+   "descIt": "Crema da barba alla mandorla, il classico della tradizione TFS dal 1945, con lievi sfumature fruttate.",
+   "descEn": "Almond shaving cream, the classic of the TFS tradition since 1945, with light fruity nuances.",
+   "features": [
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tfs mandorla",
+    "tcheon fung sing mandorla",
+    "tcheonfungsing mandorla",
+    "mandorla",
+    "tfs mandorla 125",
+    "crema purissima"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-mandorla.jpg"
+  },
+  {
+   "name": "TFS Annuendo",
+   "brand": "Tcheon Fung Sing",
+   "type": "sapone_crema",
+   "notesIt": "cassis, legno orientale, fava tonka e orchidea nera",
+   "notesEn": "blackcurrant, oriental wood, tonka bean and black orchid",
+   "descIt": "Fragranza intensa e avvolgente, da edizione limitata: cassis e orchidea nera su legni orientali e fava tonka.",
+   "descEn": "An intense, enveloping limited-edition fragrance: blackcurrant and black orchid over oriental woods and tonka bean.",
+   "features": [
+    "fruttato",
+    "legnoso",
+    "floreale"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tfs annuendo",
+    "tcheon fung sing annuendo",
+    "tcheonfungsing annuendo",
+    "annuendo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-annuendo.jpg"
+  },
+  {
+   "name": "TFS N.A.S.A. Saturno Dopobarba",
+   "brand": "Tcheon Fung Sing",
+   "type": "dopobarba",
+   "notesIt": "note erbacee, ozoniche e anisate; rosa, gelsomino e timo; muschio",
+   "notesEn": "herbaceous, ozonic and aniseed notes; rose, jasmine and thyme; musk",
+   "descIt": "Dopobarba: fragranza erbacea e ozonica, con rosa, gelsomino e timo su un fondo di muschio.",
+   "descEn": "Aftershave: an herbaceous, ozonic fragrance, with rose, jasmine and thyme over a musk base.",
+   "features": [
+    "verde_erbaceo",
+    "marino_acquatico",
+    "floreale"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tfs n.a.s.a. saturno dopobarba",
+    "tcheon fung sing n.a.s.a. saturno dopobarba",
+    "tcheonfungsing n.a.s.a. saturno dopobarba",
+    "n.a.s.a. saturno dopobarba",
+    "tfs saturno dopobarba",
+    "saturno dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tfs-saturno-dopobarba.jpg"
+  },
+  {
+   "name": "Rasozero Protettivo",
+   "brand": "Rasozero",
+   "type": "sapone_crema",
+   "notesIt": "menta ed eucalipto; liquirizia e anice; vaniglia",
+   "notesEn": "mint and eucalyptus; liquorice and anise; vanilla",
+   "descIt": "Fragranza fresca e balsamica: menta ed eucalipto, un cuore di liquirizia e anice e un fondo di vaniglia.",
+   "descEn": "A fresh, balsamic fragrance: mint and eucalyptus, a heart of liquorice and anise and a vanilla base.",
+   "features": [
+    "fresco_mentolato",
+    "speziato",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "rasozero protettivo",
+    "protettivo",
+    "tfs rasozero protettivo",
+    "tcheon fung sing rasozero protettivo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/rasozero-protettivo.jpg"
+  },
+  {
+   "name": "Rasozero Protettivo Dopobarba",
+   "brand": "Rasozero",
+   "type": "dopobarba",
+   "notesIt": "menta ed eucalipto; liquirizia e anice; vaniglia",
+   "notesEn": "mint and eucalyptus; liquorice and anise; vanilla",
+   "descIt": "Dopobarba: fragranza fresca e balsamica: menta ed eucalipto, un cuore di liquirizia e anice e un fondo di vaniglia.",
+   "descEn": "Aftershave: a fresh, balsamic fragrance: mint and eucalyptus, a heart of liquorice and anise and a vanilla base.",
+   "features": [
+    "fresco_mentolato",
+    "speziato",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "rasozero protettivo dopobarba",
+    "protettivo dopobarba",
+    "tfs rasozero protettivo dopobarba",
+    "tcheon fung sing rasozero protettivo dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/rasozero-protettivo-dopobarba.jpg"
+  },
+  {
+   "name": "Rasozero Rinfrescante",
+   "brand": "Rasozero",
+   "type": "sapone_crema",
+   "notesIt": "cedro, limone e bergamotto; rosa e gardenia; agrumi",
+   "notesEn": "cedar, lemon and bergamot; rose and gardenia; citrus",
+   "descIt": "Fragranza agrumata e rinfrescante, con mentolo: cedro, limone e bergamotto con un cuore di rosa e gardenia.",
+   "descEn": "A citrus, refreshing fragrance with menthol: cedar, lemon and bergamot with a heart of rose and gardenia.",
+   "features": [
+    "agrumato",
+    "fresco_mentolato",
+    "floreale"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "rasozero rinfrescante",
+    "rinfrescante",
+    "tfs rasozero rinfrescante",
+    "tcheon fung sing rasozero rinfrescante"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/rasozero-rinfrescante.jpg"
+  },
+  {
+   "name": "Rasozero Rinfrescante Dopobarba",
+   "brand": "Rasozero",
+   "type": "dopobarba",
+   "notesIt": "cedro, limone e bergamotto; rosa e gardenia; agrumi",
+   "notesEn": "cedar, lemon and bergamot; rose and gardenia; citrus",
+   "descIt": "Dopobarba: fragranza agrumata e rinfrescante: cedro, limone e bergamotto con un cuore di rosa e gardenia.",
+   "descEn": "Aftershave: a citrus, refreshing fragrance: cedar, lemon and bergamot with a heart of rose and gardenia.",
+   "features": [
+    "agrumato",
+    "fresco_mentolato",
+    "floreale"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "rasozero rinfrescante dopobarba",
+    "rinfrescante dopobarba",
+    "tfs rasozero rinfrescante dopobarba",
+    "tcheon fung sing rasozero rinfrescante dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/rasozero-rinfrescante-dopobarba.jpg"
+  },
+  {
+   "name": "Rasozero Pelli Delicate",
+   "brand": "Rasozero",
+   "type": "sapone_crema",
+   "notesIt": "salvia; gelsomino, ciclamino, violetta e ylang ylang; tabacco, legni, muschio, vaniglia, fieno, fava tonka, resine e catrame di betulla",
+   "notesEn": "sage; jasmine, cyclamen, violet and ylang ylang; tobacco, woods, musk, vanilla, hay, tonka bean, resins and birch tar",
+   "descIt": "Fragranza floreale e tabaccosa: salvia e fiori delicati su un fondo di tabacco, legni e resine.",
+   "descEn": "A floral, tobacco fragrance: sage and delicate flowers over a base of tobacco, woods and resins.",
+   "features": [
+    "floreale",
+    "legnoso",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "rasozero pelli delicate",
+    "pelli delicate",
+    "tfs rasozero pelli delicate",
+    "tcheon fung sing rasozero pelli delicate"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/rasozero-pelli-delicate.jpg"
+  },
+  {
+   "name": "Rasozero Pelli Delicate Dopobarba",
+   "brand": "Rasozero",
+   "type": "dopobarba",
+   "notesIt": "salvia; gelsomino, ciclamino, violetta e ylang ylang; tabacco, legni, muschio, vaniglia, fieno, fava tonka, resine e catrame di betulla",
+   "notesEn": "sage; jasmine, cyclamen, violet and ylang ylang; tobacco, woods, musk, vanilla, hay, tonka bean, resins and birch tar",
+   "descIt": "Dopobarba: fragranza floreale e tabaccosa: salvia e fiori delicati su un fondo di tabacco, legni e resine.",
+   "descEn": "Aftershave: a floral, tobacco fragrance: sage and delicate flowers over a base of tobacco, woods and resins.",
+   "features": [
+    "floreale",
+    "legnoso",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "rasozero pelli delicate dopobarba",
+    "pelli delicate dopobarba",
+    "tfs rasozero pelli delicate dopobarba",
+    "tcheon fung sing rasozero pelli delicate dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/rasozero-pelli-delicate-dopobarba.jpg"
   }
  ]
 }
