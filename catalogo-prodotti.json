@@ -1,6 +1,6 @@
 {
  "version": 1,
- "catalogVersion": 15,
+ "catalogVersion": 16,
  "products": [
   {
    "name": "Acqua di Parma Colonia",
@@ -1414,6 +1414,1122 @@
     "tobs eton"
    ],
    "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/tobs-eton-college.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Spicy Sandalwood",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "pepe rosa, geranio, lavanda e rosmarino; garofano, felce e fiori d'arancio; sandalo, patchouli, vetiver, muschio e cisto",
+   "notesEn": "pink pepper, geranium, lavender and rosemary; carnation, fern and orange blossom; sandalwood, patchouli, vetiver, musk and rock rose",
+   "descIt": "Crema da barba: il classico sandalo della casa in chiave speziata, con il pepe rosa che accende un bouquet legnoso e muschiato.",
+   "descEn": "Shaving cream: the house's classic sandalwood with a spicy twist, pink pepper lighting up a woody, musky bouquet.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs spicy sandalwood",
+    "spicy sandalwood",
+    "taylor spicy sandalwood"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-spicy-sandalwood.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Cedarwood",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "pompelmo e pepe croccante; cedro e patchouli; muschio, ambra e vetiver",
+   "notesEn": "grapefruit and crisp pepper; cedarwood and patchouli; musk, amber and vetiver",
+   "descIt": "Crema da barba: fragranza legnosa e armoniosa, agrumata e pepata in apertura, calda e muschiata sul fondo.",
+   "descEn": "Shaving cream: a harmonious woody fragrance, citrusy and peppery at the top, warm and musky in the base.",
+   "features": [
+    "legnoso",
+    "agrumato",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs cedarwood",
+    "taylor cedarwood",
+    "tobs cedro"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-cedarwood.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Oud",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "mela cotogna; rosa e zafferano; oud e ambra secca",
+   "notesEn": "quince; rose and saffron; oud and dry amber",
+   "descIt": "Crema da barba: fragranza orientale intensa: mela cotogna, rosa e zafferano su un fondo profondo di oud e ambra secca.",
+   "descEn": "Shaving cream: an intense oriental fragrance: quince, rose and saffron over a deep base of oud and dry amber.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "floreale"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tobs oud",
+    "taylor oud"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-oud.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Tobacco Leaf",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto e pompelmo; foglia di tabacco; caffè e cuoio",
+   "notesEn": "bergamot and grapefruit; tobacco leaf; coffee and leather",
+   "descIt": "Crema da barba: fragranza calda e persistente: foglia di tabacco sostenuta dagli agrumi, con caffè e cuoio sul fondo.",
+   "descEn": "Shaving cream: a warm, lingering fragrance: tobacco leaf lifted by citrus, with coffee and leather in the base.",
+   "features": [
+    "speziato",
+    "legnoso",
+    "agrumato"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tobs tobacco leaf",
+    "taylor tobacco leaf",
+    "tobs tabacco"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-tobacco-leaf.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Lime Zest",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "lime e arancia; lavanda e dragoncello; patchouli e cedro",
+   "notesEn": "lime and orange; lavender and tarragon; patchouli and cedarwood",
+   "descIt": "Crema da barba: fragranza agrumata e frizzante: lime e arancia con un cuore erbaceo e un fondo legnoso.",
+   "descEn": "Shaving cream: a sparkling citrus fragrance: lime and orange with a herbal heart and a woody base.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tobs lime zest",
+    "taylor lime zest",
+    "tobs lime"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-lime-zest.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Royal Forest",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto, mela, ribes nero e ananas; gelsomino, rosa, betulla e pepe nero; muschio di quercia, ambra grigia, muschio e vaniglia",
+   "notesEn": "bergamot, apple, blackcurrant and pineapple; jasmine, rose, birch and black pepper; oakmoss, ambergris, musk and vanilla",
+   "descIt": "Crema da barba: fragranza fruttata e legnosa: frutti luminosi e fiori su un fondo muschiato e vanigliato.",
+   "descEn": "Shaving cream: a fruity, woody fragrance: bright fruits and flowers over a musky, vanilla base.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "legnoso",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs royal forest",
+    "taylor royal forest"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-royal-forest.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Jermyn Street",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto, limone, lime e lavanda; geranio, neroli e ambra; muschio, patchouli e vaniglia",
+   "notesEn": "bergamot, lemon, lime and lavender; geranium, neroli and amber; musk, patchouli and vanilla",
+   "descIt": "Crema da barba: fougère fresca e moderna, agrumata e floreale, con un fondo morbido di muschio e vaniglia. Formula senza allergeni.",
+   "descEn": "Shaving cream: a fresh, modern fougère, citrusy and floral, with a soft base of musk and vanilla. Allergen-free formula.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tobs jermyn street",
+    "taylor jermyn street",
+    "jermyn street"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-jermyn-street.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Natural",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "nessuna nota olfattiva: prodotto totalmente inodore",
+   "notesEn": "no fragrance notes: a completely unscented product",
+   "descIt": "Crema da barba senza profumo: nessuna fragranza aggiunta, solo il carattere neutro della crema.",
+   "descEn": "Unscented shaving cream: no added fragrance, just the neutral character of the cream.",
+   "features": [
+    "talcato"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tobs natural",
+    "taylor natural",
+    "tobs senza profumo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-natural.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Mr Taylor",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "lavanda, bergamotto e note verdi; geranio e felce; ambra, cedro, cuoio e muschio",
+   "notesEn": "lavender, bergamot and green notes; geranium and fern; amber, cedar, leather and musk",
+   "descIt": "Crema da barba: la fragranza di casa dal 1957, fougère erbacea e classica con un fondo caldo di cedro, cuoio e muschio.",
+   "descEn": "Shaving cream: the house fragrance since 1957, a classic herbal fougère with a warm base of cedar, leather and musk.",
+   "features": [
+    "classico_barbiere",
+    "verde_erbaceo",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs mr taylor",
+    "taylor mr taylor",
+    "mr taylor",
+    "mr taylors"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-mr-taylor.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street St James",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto, mandarino e agrumi; cuore fruttato e floreale; ambra legnosa",
+   "notesEn": "bergamot, mandarin and citrus; a fruity floral heart; woody amber",
+   "descIt": "Crema da barba: fougère elegante e luminosa: agrumi e fiori su un fondo di ambra legnosa.",
+   "descEn": "Shaving cream: an elegant, bright fougère: citrus and flowers over a woody amber base.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "classico_barbiere",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs st james",
+    "taylor st james",
+    "st james"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-st-james.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Lavender",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "lavanda, con cenni di arancia, note floreali e cedro",
+   "notesEn": "lavender, with hints of orange, floral notes and cedarwood",
+   "descIt": "Crema da barba: fragranza floreale classica costruita sull'olio essenziale di lavanda, con cenni agrumati e di cedro.",
+   "descEn": "Shaving cream: a classic floral fragrance built on lavender essential oil, with hints of citrus and cedarwood.",
+   "features": [
+    "floreale",
+    "verde_erbaceo",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs lavender",
+    "taylor lavender",
+    "tobs lavanda"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-lavender.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Rose",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "rosa delicata in stile antico",
+   "notesEn": "delicate old-style rose",
+   "descIt": "Crema da barba: fragranza alla rosa, delicata e classica, dal carattere floreale pulito.",
+   "descEn": "Shaving cream: a rose fragrance, delicate and classic, with a clean floral character.",
+   "features": [
+    "floreale"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs rose",
+    "taylor rose",
+    "tobs rosa"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-rose.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Almond",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "mandorla dolce",
+   "notesEn": "sweet almond",
+   "descIt": "Crema da barba: fragranza dolce e morbida di mandorla, calda e avvolgente.",
+   "descEn": "Shaving cream: a sweet, soft almond fragrance, warm and enveloping.",
+   "features": [
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs almond",
+    "taylor almond",
+    "tobs mandorla"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-almond.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Grapefruit",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "pompelmo fresco e succoso",
+   "notesEn": "fresh, juicy grapefruit",
+   "descIt": "Crema da barba: fragranza agrumata e luminosa, tutta costruita sul pompelmo fresco.",
+   "descEn": "Shaving cream: a bright citrus fragrance built entirely on fresh grapefruit.",
+   "features": [
+    "agrumato",
+    "fruttato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs grapefruit",
+    "taylor grapefruit",
+    "tobs pompelmo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-grapefruit.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Peppermint",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "menta piperita fresca",
+   "notesEn": "fresh peppermint",
+   "descIt": "Crema da barba: fragranza fresca e pulita di menta piperita, vivace e balsamica.",
+   "descEn": "Shaving cream: a fresh, clean peppermint fragrance, lively and balsamic.",
+   "features": [
+    "fresco_mentolato",
+    "verde_erbaceo"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs peppermint",
+    "taylor peppermint",
+    "tobs menta"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-peppermint.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Coconut",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "cocco con fiori cremosi di eliotropio, cenni di fico maturo, caramello e vaniglia",
+   "notesEn": "coconut with creamy heliotrope flowers, hints of ripe fig, caramel and vanilla",
+   "descIt": "Crema da barba: fragranza dolce e cremosa: cocco ed eliotropio con un fondo di caramello e vaniglia.",
+   "descEn": "Shaving cream: a sweet, creamy fragrance: coconut and heliotrope over a base of caramel and vanilla.",
+   "features": [
+    "dolce_gourmand",
+    "fruttato"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tobs coconut",
+    "taylor coconut",
+    "tobs cocco"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-coconut.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Sandalwood Sapone",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "sandalo e cedro; lavanda e rosmarino; gelsomino, rosa e muschio",
+   "notesEn": "sandalwood and cedar; lavender and rosemary; jasmine, rose and musk",
+   "descIt": "Sapone da barba duro: il classico bouquet legnoso al sandalo della casa, ricco e maschile.",
+   "descEn": "Hard shaving soap: the house's classic woody sandalwood bouquet, rich and masculine.",
+   "features": [
+    "legnoso",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs sandalwood sapone",
+    "sandalwood sapone",
+    "tobs sandalwood soap"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-sandalwood-sapone.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Traditional",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "agrumi freschi; cedro e quercia; muschio, salvia, rosmarino e petitgrain",
+   "notesEn": "fresh citrus; cedar and oak; musk, sage, rosemary and petitgrain",
+   "descIt": "Sapone da barba duro: fragranza fresca e legnosa, agrumata con un cuore erbaceo di salvia e rosmarino.",
+   "descEn": "Hard shaving soap: a fresh, woody fragrance, citrusy with a herbal heart of sage and rosemary.",
+   "features": [
+    "agrumato",
+    "legnoso",
+    "verde_erbaceo"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs traditional",
+    "taylor traditional",
+    "traditional sapone"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-traditional.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Sandalwood Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "geranio, lavanda, rosmarino e ambra; garofano, felce e fiori d'arancio; patchouli, sandalo, vetiver e muschio",
+   "notesEn": "geranium, lavender, rosemary and amber; carnation, fern and orange blossom; patchouli, sandalwood, vetiver and musk",
+   "descIt": "Dopobarba: il classico bouquet legnoso al sandalo della casa, caldo, ricco e muschiato.",
+   "descEn": "Aftershave lotion: the house's classic woody sandalwood bouquet, warm, rich and musky.",
+   "features": [
+    "legnoso",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs sandalwood dopobarba",
+    "taylor sandalwood dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-sandalwood-dopobarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Sandalwood Dopobarba Senza Alcool",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "geranio, lavanda, rosmarino e ambra; garofano, felce e fiori d'arancio; patchouli, sandalo, vetiver e muschio",
+   "notesEn": "geranium, lavender, rosemary and amber; carnation, fern and orange blossom; patchouli, sandalwood, vetiver and musk",
+   "descIt": "Dopobarba senza alcool: il classico bouquet legnoso al sandalo della casa, caldo, ricco e muschiato.",
+   "descEn": "Alcohol-free aftershave lotion: the house's classic woody sandalwood bouquet, warm, rich and musky.",
+   "features": [
+    "legnoso",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs sandalwood senza alcool",
+    "sandalwood dopobarba senza alcool"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-sandalwood-dopobarba-senza-alcool.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Sandalwood Gel Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "geranio, lavanda, rosmarino e ambra; garofano, felce e fiori d'arancio; patchouli, sandalo, vetiver e muschio",
+   "notesEn": "geranium, lavender, rosemary and amber; carnation, fern and orange blossom; patchouli, sandalwood, vetiver and musk",
+   "descIt": "Gel dopobarba: il classico bouquet legnoso al sandalo della casa, caldo, ricco e muschiato.",
+   "descEn": "Aftershave gel: the house's classic woody sandalwood bouquet, warm, rich and musky.",
+   "features": [
+    "legnoso",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs sandalwood gel",
+    "sandalwood gel dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-sandalwood-gel-dopobarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Mr Taylor Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "lavanda, bergamotto e note verdi; geranio e felce; ambra, cedro, cuoio e muschio",
+   "notesEn": "lavender, bergamot and green notes; geranium and fern; amber, cedar, leather and musk",
+   "descIt": "Dopobarba: la fragranza di casa dal 1957, fougère erbacea e classica con un fondo caldo di cedro, cuoio e muschio.",
+   "descEn": "Aftershave lotion: the house fragrance since 1957, a classic herbal fougère with a warm base of cedar, leather and musk.",
+   "features": [
+    "classico_barbiere",
+    "verde_erbaceo",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs mr taylor dopobarba",
+    "mr taylor dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-mr-taylor-dopobarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Mr Taylor Balsamo Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "lavanda, bergamotto e note verdi; geranio e felce; ambra, cedro, cuoio e muschio",
+   "notesEn": "lavender, bergamot and green notes; geranium and fern; amber, cedar, leather and musk",
+   "descIt": "Balsamo dopobarba: la fragranza di casa dal 1957, fougère erbacea e classica con un fondo caldo di cedro, cuoio e muschio.",
+   "descEn": "Aftershave balm: the house fragrance since 1957, a classic herbal fougère with a warm base of cedar, leather and musk.",
+   "features": [
+    "classico_barbiere",
+    "verde_erbaceo",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs mr taylor balsamo",
+    "mr taylor balsamo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-mr-taylor-balsamo.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Eton College Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "limone, arancia e mandarino; cuore floreale; patchouli",
+   "notesEn": "lemon, orange and mandarin; a floral heart; patchouli",
+   "descIt": "Dopobarba: fragranza agrumata ed elegante, discreta per scelta, con un fondo di patchouli.",
+   "descEn": "Aftershave lotion: an elegant citrus fragrance, discreet by design, with a patchouli base.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "eton college dopobarba",
+    "tobs eton dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-eton-college-dopobarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Jermyn Street Dopobarba Senza Alcool",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, limone, lime e lavanda; geranio, neroli e ambra; muschio, patchouli e vaniglia",
+   "notesEn": "bergamot, lemon, lime and lavender; geranium, neroli and amber; musk, patchouli and vanilla",
+   "descIt": "Dopobarba senza alcool: fougère fresca e moderna, agrumata e floreale, con un fondo morbido di muschio e vaniglia.",
+   "descEn": "Alcohol-free aftershave lotion: a fresh, modern fougère, citrusy and floral, with a soft base of musk and vanilla.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tobs jermyn dopobarba",
+    "jermyn street dopobarba",
+    "jermyn dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-jermyn-street-dopobarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Jermyn Street Crema Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, limone, lime e lavanda; geranio, neroli e ambra; muschio, patchouli e vaniglia",
+   "notesEn": "bergamot, lemon, lime and lavender; geranium, neroli and amber; musk, patchouli and vanilla",
+   "descIt": "Crema dopobarba: fougère fresca e moderna, agrumata e floreale, con un fondo morbido di muschio e vaniglia.",
+   "descEn": "Aftershave cream: a fresh, modern fougère, citrusy and floral, with a soft base of musk and vanilla.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tobs jermyn crema dopobarba",
+    "jermyn street crema dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-jermyn-street-crema-dopobarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Royal Forest Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, mela, ribes nero e ananas; gelsomino, rosa, betulla e pepe nero; muschio di quercia, ambra grigia, muschio e vaniglia",
+   "notesEn": "bergamot, apple, blackcurrant and pineapple; jasmine, rose, birch and black pepper; oakmoss, ambergris, musk and vanilla",
+   "descIt": "Dopobarba senza alcool: fragranza fruttata e legnosa: frutti luminosi e fiori su un fondo muschiato e vanigliato.",
+   "descEn": "Alcohol-free aftershave lotion: a fruity, woody fragrance: bright fruits and flowers over a musky, vanilla base.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "legnoso",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs royal forest dopobarba",
+    "royal forest dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-royal-forest-dopobarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Royal Forest Crema Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, mela, ribes nero e ananas; gelsomino, rosa, betulla e pepe nero; muschio di quercia, ambra grigia, muschio e vaniglia",
+   "notesEn": "bergamot, apple, blackcurrant and pineapple; jasmine, rose, birch and black pepper; oakmoss, ambergris, musk and vanilla",
+   "descIt": "Crema dopobarba: fragranza fruttata e legnosa: frutti luminosi e fiori su un fondo muschiato e vanigliato.",
+   "descEn": "Aftershave cream: a fruity, woody fragrance: bright fruits and flowers over a musky, vanilla base.",
+   "features": [
+    "fruttato",
+    "floreale",
+    "legnoso",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs royal forest crema dopobarba",
+    "royal forest crema dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-royal-forest-crema-dopobarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Tobacco Leaf Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "bergamotto e pompelmo; foglia di tabacco; caffè e cuoio",
+   "notesEn": "bergamot and grapefruit; tobacco leaf; coffee and leather",
+   "descIt": "Dopobarba senza alcool: fragranza calda e persistente: foglia di tabacco sostenuta dagli agrumi, con caffè e cuoio sul fondo.",
+   "descEn": "Alcohol-free aftershave lotion: a warm, lingering fragrance: tobacco leaf lifted by citrus, with coffee and leather in the base.",
+   "features": [
+    "speziato",
+    "legnoso",
+    "agrumato"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tobs tobacco leaf dopobarba",
+    "tobacco leaf dopobarba",
+    "tobs tabacco dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-tobacco-leaf-dopobarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Tobacco Leaf Crema Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "bergamotto e pompelmo; foglia di tabacco; caffè e cuoio",
+   "notesEn": "bergamot and grapefruit; tobacco leaf; coffee and leather",
+   "descIt": "Crema dopobarba: fragranza calda e persistente: foglia di tabacco sostenuta dagli agrumi, con caffè e cuoio sul fondo.",
+   "descEn": "Aftershave cream: a warm, lingering fragrance: tobacco leaf lifted by citrus, with coffee and leather in the base.",
+   "features": [
+    "speziato",
+    "legnoso",
+    "agrumato"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tobs tobacco leaf crema dopobarba",
+    "tobacco leaf crema dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-tobacco-leaf-crema-dopobarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Oud Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "mela cotogna; rosa e zafferano; oud e ambra secca",
+   "notesEn": "quince; rose and saffron; oud and dry amber",
+   "descIt": "Dopobarba senza alcool: fragranza orientale intensa: mela cotogna, rosa e zafferano su un fondo profondo di oud e ambra secca.",
+   "descEn": "Alcohol-free aftershave lotion: an intense oriental fragrance: quince, rose and saffron over a deep base of oud and dry amber.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "floreale"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tobs oud dopobarba",
+    "oud dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-oud-dopobarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Oud Crema Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "mela cotogna; rosa e zafferano; oud e ambra secca",
+   "notesEn": "quince; rose and saffron; oud and dry amber",
+   "descIt": "Crema dopobarba: fragranza orientale intensa: mela cotogna, rosa e zafferano su un fondo profondo di oud e ambra secca.",
+   "descEn": "Aftershave cream: an intense oriental fragrance: quince, rose and saffron over a deep base of oud and dry amber.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "floreale"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tobs oud crema dopobarba",
+    "oud crema dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-oud-crema-dopobarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Cedarwood Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "pompelmo e pepe croccante; cedro e patchouli; muschio, ambra e vetiver",
+   "notesEn": "grapefruit and crisp pepper; cedarwood and patchouli; musk, amber and vetiver",
+   "descIt": "Dopobarba senza alcool: fragranza legnosa e armoniosa, agrumata e pepata in apertura, calda e muschiata sul fondo.",
+   "descEn": "Alcohol-free aftershave lotion: a harmonious woody fragrance, citrusy and peppery at the top, warm and musky in the base.",
+   "features": [
+    "legnoso",
+    "agrumato",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs cedarwood dopobarba",
+    "cedarwood dopobarba",
+    "tobs cedro dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-cedarwood-dopobarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Bay Rum",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "foglia di alloro, rum e spezie calde (chiodi di garofano e cannella)",
+   "notesEn": "bay leaf, rum and warm spices (clove and cinnamon)",
+   "descIt": "Dopobarba: il classico bay rum in stile caraibico: alloro e rum con spezie calde, intenso e speziato.",
+   "descEn": "Aftershave: the classic Caribbean-style bay rum: bay leaf and rum with warm spices, intense and spicy.",
+   "features": [
+    "speziato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "tobs bay rum",
+    "taylor bay rum",
+    "bay rum taylor"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-bay-rum.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Sandalwood Colonia",
+   "brand": "Taylor of Old Bond Street",
+   "type": "colonia",
+   "notesIt": "geranio, lavanda, rosmarino e ambra; garofano, felce e fiori d'arancio; patchouli, sandalo, vetiver e muschio",
+   "notesEn": "geranium, lavender, rosemary and amber; carnation, fern and orange blossom; patchouli, sandalwood, vetiver and musk",
+   "descIt": "Colonia: il classico bouquet legnoso al sandalo della casa, caldo, ricco e muschiato.",
+   "descEn": "Cologne: the house's classic woody sandalwood bouquet, warm, rich and musky.",
+   "features": [
+    "legnoso",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs sandalwood colonia",
+    "sandalwood colonia",
+    "taylor sandalwood colonia"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-sandalwood-colonia.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Mr Taylor Colonia",
+   "brand": "Taylor of Old Bond Street",
+   "type": "colonia",
+   "notesIt": "dragoncello, lavanda e incenso, con galbano verde e agrumi; cedro e sandalo",
+   "notesEn": "tarragon, lavender and incense, with green galbanum and citrus; cedar and sandalwood",
+   "descIt": "Colonia: fragranza frizzante e speziata, erbacea e incensata, con un fondo legnoso caldo di cedro e sandalo.",
+   "descEn": "Cologne: a crisp, spicy fragrance, herbal and incense-like, with a warm woody dry-down of cedar and sandalwood.",
+   "features": [
+    "verde_erbaceo",
+    "legnoso",
+    "speziato",
+    "agrumato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs mr taylor colonia",
+    "mr taylor colonia"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-mr-taylor-colonia.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Eton College Colonia",
+   "brand": "Taylor of Old Bond Street",
+   "type": "colonia",
+   "notesIt": "limone, arancia e mandarino; cuore floreale; patchouli",
+   "notesEn": "lemon, orange and mandarin; a floral heart; patchouli",
+   "descIt": "Colonia: fragranza agrumata ed elegante, discreta per scelta, con un fondo di patchouli.",
+   "descEn": "Cologne: an elegant citrus fragrance, discreet by design, with a patchouli base.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "eton college colonia",
+    "tobs eton colonia"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-eton-college-colonia.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street St James Colonia",
+   "brand": "Taylor of Old Bond Street",
+   "type": "colonia",
+   "notesIt": "bergamotto, mandarino e agrumi; cuore fruttato e floreale; ambra legnosa",
+   "notesEn": "bergamot, mandarin and citrus; a fruity floral heart; woody amber",
+   "descIt": "Colonia: fougère elegante e luminosa: agrumi e fiori su un fondo di ambra legnosa.",
+   "descEn": "Cologne: an elegant, bright fougère: citrus and flowers over a woody amber base.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "classico_barbiere",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs st james colonia",
+    "st james colonia"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-st-james-colonia.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Jermyn Street Colonia Senza Alcool",
+   "brand": "Taylor of Old Bond Street",
+   "type": "colonia",
+   "notesIt": "bergamotto, limone, lime e lavanda; geranio, neroli e ambra; muschio, patchouli e vaniglia",
+   "notesEn": "bergamot, lemon, lime and lavender; geranium, neroli and amber; musk, patchouli and vanilla",
+   "descIt": "Colonia senza alcool: fougère fresca e moderna, agrumata e floreale, con un fondo morbido di muschio e vaniglia.",
+   "descEn": "Alcohol-free cologne: a fresh, modern fougère, citrusy and floral, with a soft base of musk and vanilla.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tobs jermyn colonia",
+    "jermyn street colonia",
+    "jermyn colonia"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-jermyn-street-colonia.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street No. 74 Original",
+   "brand": "Taylor of Old Bond Street",
+   "type": "colonia",
+   "notesIt": "arancia e bergamotto; limone; lillà, gelsomino, rosa e muschio dolce",
+   "notesEn": "orange and bergamot; lemon; lilac, jasmine, rose and sweet musk",
+   "descIt": "Colonia: fragranza classica e floreale: agrumi luminosi e un cuore di lillà, gelsomino e rosa su muschio dolce.",
+   "descEn": "Cologne: a classic floral fragrance: bright citrus and a heart of lilac, jasmine and rose over sweet musk.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "talcato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs no 74 original",
+    "no 74 original",
+    "tobs 74"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-no74-original.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street No. 74 Victorian Lime",
+   "brand": "Taylor of Old Bond Street",
+   "type": "colonia",
+   "notesIt": "lime e agrumi; fucsia e rosa; muschio e note legnose, con cedro",
+   "notesEn": "lime and citrus; fuchsia and rose; musk and woody notes, with cedarwood",
+   "descIt": "Colonia: fragranza agrumata e floreale: lime vivace con un cuore di fucsia e rosa e un fondo muschiato e legnoso.",
+   "descEn": "Cologne: a citrus floral fragrance: lively lime with a heart of fuchsia and rose and a musky, woody base.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs victorian lime",
+    "no 74 victorian lime",
+    "victorian lime"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-no74-victorian-lime.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Sandalwood Olio Prebarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "prebarba",
+   "notesIt": "profumo caldo e legnoso di sandalo",
+   "notesEn": "a warm, woody sandalwood scent",
+   "descIt": "Olio prebarba: profumo caldo di sandalo, in linea con la classica fragranza della casa.",
+   "descEn": "Pre-shave oil: a warm sandalwood scent, in line with the house's classic fragrance.",
+   "features": [
+    "legnoso",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs sandalwood prebarba",
+    "sandalwood olio prebarba",
+    "tobs sandalwood oil"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-sandalwood-prebarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Jermyn Street Gel Prebarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "prebarba",
+   "notesIt": "bergamotto, limone, lime e lavanda; geranio, neroli e ambra; muschio, patchouli e vaniglia",
+   "notesEn": "bergamot, lemon, lime and lavender; geranium, neroli and amber; musk, patchouli and vanilla",
+   "descIt": "Gel prebarba: fougère fresca e moderna, agrumata e floreale, con un fondo morbido di muschio e vaniglia.",
+   "descEn": "Pre-shave gel: a fresh, modern fougère, citrusy and floral, with a soft base of musk and vanilla.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tobs jermyn prebarba",
+    "jermyn street gel prebarba",
+    "jermyn prebarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-jermyn-street-prebarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Aromatherapy Olio Prebarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "prebarba",
+   "notesIt": "lavanda ed erbe aromatiche, profumo leggero e pulito",
+   "notesEn": "lavender and herbs, a light and clean scent",
+   "descIt": "Olio prebarba: fragranza leggera e pulita di lavanda ed erbe aromatiche.",
+   "descEn": "Pre-shave oil: a light, clean fragrance of lavender and herbs.",
+   "features": [
+    "verde_erbaceo",
+    "floreale"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tobs aromatherapy",
+    "aromatherapy prebarba",
+    "tobs aromaterapia"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-aromatherapy-prebarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Camomilla Olio Prebarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "prebarba",
+   "notesIt": "camomilla, profumo sottile e pulito",
+   "notesEn": "chamomile, a subtle and clean scent",
+   "descIt": "Olio prebarba alla camomilla: fragranza sottile, pulita e delicata.",
+   "descEn": "Chamomile pre-shave oil: a subtle, clean and delicate fragrance.",
+   "features": [
+    "floreale",
+    "verde_erbaceo"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tobs chamomile",
+    "tobs camomilla",
+    "camomilla prebarba",
+    "chamomile oil taylor"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-camomilla-prebarba.jpg"
+  },
+  {
+   "name": "Taylor of Old Bond Street Avocado",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "note verdi acquose e fruttate; giglio e cetriolo; legni morbidi e muschio",
+   "notesEn": "watery green and fruity notes; lily and cucumber; soft woods and musk",
+   "descIt": "Crema da barba (fuori produzione): fragranza verde e floreale, acquosa e fruttata, con giglio e cetriolo su legni morbidi e muschio.",
+   "descEn": "Shaving cream (discontinued): a green floral fragrance, watery and fruity, with lily and cucumber over soft woods and musk.",
+   "features": [
+    "verde_erbaceo",
+    "floreale",
+    "fruttato"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tobs avocado",
+    "taylor avocado"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-avocado.jpg",
+   "discontinued": true
+  },
+  {
+   "name": "Taylor of Old Bond Street Aloe Vera",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "aloe vera: fragranza leggera, naturale e fresca",
+   "notesEn": "aloe vera: a light, natural and fresh fragrance",
+   "descIt": "Crema da barba (fuori produzione): fragranza leggera, naturale e fresca all'aloe vera.",
+   "descEn": "Shaving cream (discontinued): a light, natural and fresh aloe vera fragrance.",
+   "features": [
+    "verde_erbaceo"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "tobs aloe vera",
+    "taylor aloe vera",
+    "tobs aloe"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-aloe-vera.jpg",
+   "discontinued": true
+  },
+  {
+   "name": "Taylor of Old Bond Street Lemon & Lime",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "limone, lime e arancia; note floreali leggere e un tocco di spezia; base legnosa con patchouli e noce moscata",
+   "notesEn": "lemon, lime and orange; light floral notes and a touch of spice; a woody base with patchouli and nutmeg",
+   "descIt": "Crema da barba (fuori produzione): fragranza agrumata e fresca: limone, lime e arancia con note floreali, un tocco di spezia e una base legnosa.",
+   "descEn": "Shaving cream (discontinued): a fresh citrus fragrance: lemon, lime and orange with floral notes, a touch of spice and a woody base.",
+   "features": [
+    "agrumato",
+    "floreale",
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs lemon lime",
+    "taylor lemon lime",
+    "lemon and lime tobs"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-lemon-lime.jpg",
+   "discontinued": true
+  },
+  {
+   "name": "Taylor of Old Bond Street No.50",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto, mandarino e cipresso; fiori d'arancio, lavanda e note oceaniche; vetiver e ambra legnosa",
+   "notesEn": "bergamot, mandarin and cypress; orange blossom, lavender and oceanic notes; vetiver and woody amber",
+   "descIt": "Crema da barba (fuori produzione): fragranza agrumata e marina: agrumi e fiori d'arancio con note oceaniche su vetiver e ambra.",
+   "descEn": "Shaving cream (discontinued): a citrus marine fragrance: citrus and orange blossom with oceanic notes over vetiver and amber.",
+   "features": [
+    "agrumato",
+    "marino_acquatico",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs no 50",
+    "taylor no 50",
+    "no50 tobs"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-no50.jpg",
+   "discontinued": true
+  },
+  {
+   "name": "Taylor of Old Bond Street Platinum Collection",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto e pera bianca; note floreali; sandalo, benzoino, fava tonka, ambra e muschio",
+   "notesEn": "bergamot and white pear; floral notes; sandalwood, benzoin, tonka bean, amber and musk",
+   "descIt": "Crema da barba (fuori produzione): fragranza luminosa e muschiata: bergamotto e pera bianca su un fondo dolce di benzoino, tonka e ambra.",
+   "descEn": "Shaving cream (discontinued): a bright, musky fragrance: bergamot and white pear over a sweet base of benzoin, tonka and amber.",
+   "features": [
+    "agrumato",
+    "fruttato",
+    "floreale",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs platinum",
+    "taylor platinum",
+    "platinum collection tobs"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-platinum.jpg",
+   "discontinued": true
+  },
+  {
+   "name": "Taylor of Old Bond Street Platinum Collection Sapone",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto e pera bianca; note floreali; sandalo, benzoino, fava tonka, ambra e muschio",
+   "notesEn": "bergamot and white pear; floral notes; sandalwood, benzoin, tonka bean, amber and musk",
+   "descIt": "Sapone da barba duro in ciotola di legno (fuori produzione): fragranza luminosa e muschiata: bergamotto e pera bianca su un fondo dolce di benzoino, tonka e ambra.",
+   "descEn": "Hard shaving soap in a wooden bowl (discontinued): a bright, musky fragrance: bergamot and white pear over a sweet base of benzoin, tonka and amber.",
+   "features": [
+    "agrumato",
+    "fruttato",
+    "floreale",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs platinum sapone",
+    "platinum sapone"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-platinum-sapone.jpg",
+   "discontinued": true
+  },
+  {
+   "name": "Taylor of Old Bond Street Platinum Collection Dopobarba",
+   "brand": "Taylor of Old Bond Street",
+   "type": "dopobarba",
+   "notesIt": "bergamotto e pera bianca; note floreali; sandalo, benzoino, fava tonka, ambra e muschio",
+   "notesEn": "bergamot and white pear; floral notes; sandalwood, benzoin, tonka bean, amber and musk",
+   "descIt": "Dopobarba (fuori produzione): fragranza luminosa e muschiata: bergamotto e pera bianca su un fondo dolce di benzoino, tonka e ambra.",
+   "descEn": "Aftershave lotion (discontinued): a bright, musky fragrance: bergamot and white pear over a sweet base of benzoin, tonka and amber.",
+   "features": [
+    "agrumato",
+    "fruttato",
+    "floreale",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs platinum dopobarba",
+    "platinum dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-platinum-dopobarba.jpg",
+   "discontinued": true
+  },
+  {
+   "name": "Taylor of Old Bond Street Shaving Shop",
+   "brand": "Taylor of Old Bond Street",
+   "type": "sapone_crema",
+   "notesIt": "limone, lavanda, rosmarino e timo; ciclamino bianco, gelsomino, spezie e galbano; muschio, legni pregiati, patchouli e ambra",
+   "notesEn": "lemon, lavender, rosemary and thyme; white cyclamen, jasmine, spices and galbanum; musk, precious woods, patchouli and amber",
+   "descIt": "Crema da barba (fuori produzione): fougère erbacea classica: erbe e lavanda su un fondo muschiato e legnoso.",
+   "descEn": "Shaving cream (discontinued): a classic herbal fougère: herbs and lavender over a musky, woody base.",
+   "features": [
+    "verde_erbaceo",
+    "agrumato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs shaving shop",
+    "taylor shaving shop"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/taylor-shaving-shop.jpg",
+   "discontinued": true
+  },
+  {
+   "name": "Taylor of Old Bond Street Shaving Shop Colonia",
+   "brand": "Taylor of Old Bond Street",
+   "type": "colonia",
+   "notesIt": "limone, lavanda, rosmarino e timo; ciclamino bianco, gelsomino e spezie; cedro, quercia, salvia, petitgrain, muschio e ambra",
+   "notesEn": "lemon, lavender, rosemary and thyme; white cyclamen, jasmine and spices; cedar, oak, sage, petitgrain, musk and amber",
+   "descIt": "Colonia (fuori produzione): fougère erbacea classica: erbe e lavanda su un fondo muschiato e legnoso.",
+   "descEn": "Cologne (discontinued): a classic herbal fougère: herbs and lavender over a musky, woody base.",
+   "features": [
+    "verde_erbaceo",
+    "agrumato",
+    "floreale",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "tobs shaving shop colonia",
+    "shaving shop colonia"
+   ],
+   "discontinued": true
   },
   {
    "name": "The Goodfellas' Smile Abysso",
