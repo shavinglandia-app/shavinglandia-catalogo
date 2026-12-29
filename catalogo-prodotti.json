@@ -1,6 +1,6 @@
 {
  "version": 1,
- "catalogVersion": 11,
+ "catalogVersion": 12,
  "products": [
   {
    "name": "Acqua di Parma Colonia",
@@ -6616,6 +6616,1401 @@
     "noxzema extra sensitive"
    ],
    "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/noxzema-shave-cream-sensitive.jpg"
+  },
+  {
+   "name": "Proraso Azur Lime Prebarba",
+   "brand": "Proraso",
+   "type": "prebarba",
+   "notesIt": "limone, arancia, menta, bacche di ginepro, muschio, legni, patchouli",
+   "notesEn": "lemon, orange, mint, juniper berries, moss, woods, patchouli",
+   "descIt": "Fragranza agrumata e fresca: limone e arancia si intrecciano a menta e bacche di ginepro, con fondo di muschio, legni e patchouli. Carattere luminoso, prevalentemente estivo.",
+   "descEn": "A fresh citrus fragrance: lemon and orange interwoven with mint and juniper berries, over a base of moss, woods and patchouli. A bright character, predominantly for summer.",
+   "features": [
+    "agrumato",
+    "fresco_mentolato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso azur lime prebarba",
+    "single blade azur lime prebarba",
+    "proraso azur lime pre shave",
+    "proraso azur lime crema prebarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-azur-lime-prebarba.jpg"
+  },
+  {
+   "name": "Proraso Azur Lime Crema",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "limone, arancia, menta, bacche di ginepro, muschio, legni, patchouli",
+   "notesEn": "lemon, orange, mint, juniper berries, moss, woods, patchouli",
+   "descIt": "Fragranza agrumata e fresca: limone e arancia si intrecciano a menta e bacche di ginepro, con fondo di muschio, legni e patchouli. Carattere luminoso, prevalentemente estivo.",
+   "descEn": "A fresh citrus fragrance: lemon and orange interwoven with mint and juniper berries, over a base of moss, woods and patchouli. A bright character, predominantly for summer.",
+   "features": [
+    "agrumato",
+    "fresco_mentolato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso azur lime",
+    "single blade azur lime",
+    "proraso azur lime crema",
+    "proraso azur lime crema da barba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-azur-lime-crema.jpg"
+  },
+  {
+   "name": "Proraso Azur Lime Dopobarba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "limone, arancia, menta, bacche di ginepro, muschio, legni, patchouli",
+   "notesEn": "lemon, orange, mint, juniper berries, moss, woods, patchouli",
+   "descIt": "Fragranza agrumata e fresca: limone e arancia si intrecciano a menta e bacche di ginepro, con fondo di muschio, legni e patchouli. Carattere luminoso, prevalentemente estivo.",
+   "descEn": "A fresh citrus fragrance: lemon and orange interwoven with mint and juniper berries, over a base of moss, woods and patchouli. A bright character, predominantly for summer.",
+   "features": [
+    "agrumato",
+    "fresco_mentolato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso azur lime dopobarba",
+    "single blade azur lime dopobarba",
+    "proraso azur lime balsamo dopobarba",
+    "proraso azur lime after shave balm"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-azur-lime-dopobarba.jpg"
+  },
+  {
+   "name": "Proraso Azur Lime Colonia",
+   "brand": "Proraso",
+   "type": "colonia",
+   "notesIt": "limone, arancia, menta, bacche di ginepro, muschio, legni, patchouli",
+   "notesEn": "lemon, orange, mint, juniper berries, moss, woods, patchouli",
+   "descIt": "Fragranza agrumata e fresca: limone e arancia si intrecciano a menta e bacche di ginepro, con fondo di muschio, legni e patchouli. Carattere luminoso, prevalentemente estivo.",
+   "descEn": "A fresh citrus fragrance: lemon and orange interwoven with mint and juniper berries, over a base of moss, woods and patchouli. A bright character, predominantly for summer.",
+   "features": [
+    "agrumato",
+    "fresco_mentolato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso azur lime colonia",
+    "single blade azur lime colonia",
+    "proraso azur lime eau de cologne",
+    "proraso azur lime profumo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-azur-lime-colonia.jpg"
+  },
+  {
+   "name": "Proraso Azur Lime Shampoo Barba",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "limone, arancia, menta, bacche di ginepro, muschio, legni, patchouli",
+   "notesEn": "lemon, orange, mint, juniper berries, moss, woods, patchouli",
+   "descIt": "Fragranza agrumata e fresca: limone e arancia si intrecciano a menta e bacche di ginepro, con fondo di muschio, legni e patchouli. Carattere luminoso, prevalentemente estivo.",
+   "descEn": "A fresh citrus fragrance: lemon and orange interwoven with mint and juniper berries, over a base of moss, woods and patchouli. A bright character, predominantly for summer.",
+   "features": [
+    "agrumato",
+    "fresco_mentolato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso azur lime shampoo barba",
+    "single blade azur lime shampoo barba",
+    "proraso azur lime detergente barba",
+    "proraso azur lime beard wash"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-azur-lime-shampoo-barba.jpg"
+  },
+  {
+   "name": "Proraso Azur Lime Balsamo Barba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "limone, arancia, menta, bacche di ginepro, muschio, legni, patchouli",
+   "notesEn": "lemon, orange, mint, juniper berries, moss, woods, patchouli",
+   "descIt": "Fragranza agrumata e fresca: limone e arancia si intrecciano a menta e bacche di ginepro, con fondo di muschio, legni e patchouli. Carattere luminoso, prevalentemente estivo.",
+   "descEn": "A fresh citrus fragrance: lemon and orange interwoven with mint and juniper berries, over a base of moss, woods and patchouli. A bright character, predominantly for summer.",
+   "features": [
+    "agrumato",
+    "fresco_mentolato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso azur lime balsamo barba",
+    "single blade azur lime balsamo barba",
+    "proraso azur lime beard balm"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-azur-lime-balsamo-barba.jpg"
+  },
+  {
+   "name": "Proraso Azur Lime Olio Barba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "limone, arancia, menta, bacche di ginepro, muschio, legni, patchouli",
+   "notesEn": "lemon, orange, mint, juniper berries, moss, woods, patchouli",
+   "descIt": "Fragranza agrumata e fresca: limone e arancia si intrecciano a menta e bacche di ginepro, con fondo di muschio, legni e patchouli. Carattere luminoso, prevalentemente estivo.",
+   "descEn": "A fresh citrus fragrance: lemon and orange interwoven with mint and juniper berries, over a base of moss, woods and patchouli. A bright character, predominantly for summer.",
+   "features": [
+    "agrumato",
+    "fresco_mentolato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso azur lime olio barba",
+    "single blade azur lime olio barba",
+    "proraso azur lime beard oil"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-azur-lime-olio-barba.jpg"
+  },
+  {
+   "name": "Proraso Cypress & Vetyver Prebarba",
+   "brand": "Proraso",
+   "type": "prebarba",
+   "notesIt": "bergamotto, cipresso, legno di cedro, vetiver, ambra",
+   "notesEn": "bergamot, cypress, cedarwood, vetiver, amber",
+   "descIt": "Fragranza verde e legnosa: la freschezza del bergamotto accompagna il cipresso, sostenuta da legno di cedro e vetiver e riscaldata dall'ambra. Carattere asciutto, adatto a tutte le stagioni.",
+   "descEn": "A green, woody fragrance: the freshness of bergamot accompanies cypress, sustained by cedarwood and vetiver and warmed by amber. A dry character, suited to all seasons.",
+   "features": [
+    "verde_erbaceo",
+    "legnoso",
+    "agrumato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso cypress vetyver prebarba",
+    "proraso cypress & vetyver prebarba",
+    "single blade cypress vetyver prebarba",
+    "proraso cypress vetyver pre shave"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-cypress-vetyver-prebarba.jpg"
+  },
+  {
+   "name": "Proraso Cypress & Vetyver Crema",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto, cipresso, legno di cedro, vetiver, ambra",
+   "notesEn": "bergamot, cypress, cedarwood, vetiver, amber",
+   "descIt": "Fragranza verde e legnosa: la freschezza del bergamotto accompagna il cipresso, sostenuta da legno di cedro e vetiver e riscaldata dall'ambra. Carattere asciutto, adatto a tutte le stagioni.",
+   "descEn": "A green, woody fragrance: the freshness of bergamot accompanies cypress, sustained by cedarwood and vetiver and warmed by amber. A dry character, suited to all seasons.",
+   "features": [
+    "verde_erbaceo",
+    "legnoso",
+    "agrumato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso cypress vetyver",
+    "proraso cypress & vetyver",
+    "single blade cypress vetyver",
+    "proraso cypress vetyver crema",
+    "proraso cypress vetyver crema da barba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-cypress-vetyver-crema.jpg"
+  },
+  {
+   "name": "Proraso Cypress & Vetyver Dopobarba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, cipresso, legno di cedro, vetiver, ambra",
+   "notesEn": "bergamot, cypress, cedarwood, vetiver, amber",
+   "descIt": "Fragranza verde e legnosa: la freschezza del bergamotto accompagna il cipresso, sostenuta da legno di cedro e vetiver e riscaldata dall'ambra. Carattere asciutto, adatto a tutte le stagioni.",
+   "descEn": "A green, woody fragrance: the freshness of bergamot accompanies cypress, sustained by cedarwood and vetiver and warmed by amber. A dry character, suited to all seasons.",
+   "features": [
+    "verde_erbaceo",
+    "legnoso",
+    "agrumato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso cypress vetyver dopobarba",
+    "proraso cypress & vetyver dopobarba",
+    "single blade cypress vetyver dopobarba",
+    "proraso cypress vetyver balsamo dopobarba",
+    "proraso cypress vetyver after shave balm"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-cypress-vetyver-dopobarba.jpg"
+  },
+  {
+   "name": "Proraso Cypress & Vetyver Colonia",
+   "brand": "Proraso",
+   "type": "colonia",
+   "notesIt": "bergamotto, cipresso, legno di cedro, vetiver, ambra",
+   "notesEn": "bergamot, cypress, cedarwood, vetiver, amber",
+   "descIt": "Fragranza verde e legnosa: la freschezza del bergamotto accompagna il cipresso, sostenuta da legno di cedro e vetiver e riscaldata dall'ambra. Carattere asciutto, adatto a tutte le stagioni.",
+   "descEn": "A green, woody fragrance: the freshness of bergamot accompanies cypress, sustained by cedarwood and vetiver and warmed by amber. A dry character, suited to all seasons.",
+   "features": [
+    "verde_erbaceo",
+    "legnoso",
+    "agrumato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso cypress vetyver colonia",
+    "proraso cypress & vetyver colonia",
+    "single blade cypress vetyver colonia",
+    "proraso cypress vetyver eau de cologne",
+    "proraso cypress vetyver profumo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-cypress-vetyver-colonia.jpg"
+  },
+  {
+   "name": "Proraso Cypress & Vetyver Shampoo Barba",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "bergamotto, cipresso, legno di cedro, vetiver, ambra",
+   "notesEn": "bergamot, cypress, cedarwood, vetiver, amber",
+   "descIt": "Fragranza verde e legnosa: la freschezza del bergamotto accompagna il cipresso, sostenuta da legno di cedro e vetiver e riscaldata dall'ambra. Carattere asciutto, adatto a tutte le stagioni.",
+   "descEn": "A green, woody fragrance: the freshness of bergamot accompanies cypress, sustained by cedarwood and vetiver and warmed by amber. A dry character, suited to all seasons.",
+   "features": [
+    "verde_erbaceo",
+    "legnoso",
+    "agrumato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso cypress vetyver shampoo barba",
+    "proraso cypress & vetyver shampoo barba",
+    "single blade cypress vetyver shampoo barba",
+    "proraso cypress vetyver detergente barba",
+    "proraso cypress vetyver beard wash"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-cypress-vetyver-shampoo-barba.jpg"
+  },
+  {
+   "name": "Proraso Cypress & Vetyver Balsamo Barba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, cipresso, legno di cedro, vetiver, ambra",
+   "notesEn": "bergamot, cypress, cedarwood, vetiver, amber",
+   "descIt": "Fragranza verde e legnosa: la freschezza del bergamotto accompagna il cipresso, sostenuta da legno di cedro e vetiver e riscaldata dall'ambra. Carattere asciutto, adatto a tutte le stagioni.",
+   "descEn": "A green, woody fragrance: the freshness of bergamot accompanies cypress, sustained by cedarwood and vetiver and warmed by amber. A dry character, suited to all seasons.",
+   "features": [
+    "verde_erbaceo",
+    "legnoso",
+    "agrumato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso cypress vetyver balsamo barba",
+    "proraso cypress & vetyver balsamo barba",
+    "single blade cypress vetyver balsamo barba",
+    "proraso cypress vetyver beard balm"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-cypress-vetyver-balsamo-barba.jpg"
+  },
+  {
+   "name": "Proraso Cypress & Vetyver Olio Barba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, cipresso, legno di cedro, vetiver, ambra",
+   "notesEn": "bergamot, cypress, cedarwood, vetiver, amber",
+   "descIt": "Fragranza verde e legnosa: la freschezza del bergamotto accompagna il cipresso, sostenuta da legno di cedro e vetiver e riscaldata dall'ambra. Carattere asciutto, adatto a tutte le stagioni.",
+   "descEn": "A green, woody fragrance: the freshness of bergamot accompanies cypress, sustained by cedarwood and vetiver and warmed by amber. A dry character, suited to all seasons.",
+   "features": [
+    "verde_erbaceo",
+    "legnoso",
+    "agrumato",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso cypress vetyver olio barba",
+    "proraso cypress & vetyver olio barba",
+    "single blade cypress vetyver olio barba",
+    "proraso cypress vetyver beard oil"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-cypress-vetyver-olio-barba.jpg"
+  },
+  {
+   "name": "Proraso Wood & Spice Prebarba",
+   "brand": "Proraso",
+   "type": "prebarba",
+   "notesIt": "cumino, zafferano, legno di cedro, sandalo, cisto, vaniglia",
+   "notesEn": "cumin, saffron, cedarwood, sandalwood, rock rose, vanilla",
+   "descIt": "Fragranza legnosa e speziata: cumino e zafferano aprono su un cuore di cedro e sandalo, con fondo persistente di cisto e vaniglia dolce. Carattere caldo e avvolgente, prevalentemente invernale.",
+   "descEn": "A woody, spicy fragrance: cumin and saffron open over a heart of cedar and sandalwood, with a lasting base of rock rose and sweet vanilla. A warm, enveloping character, predominantly for winter.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "dolce_gourmand",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "proraso wood spice prebarba",
+    "proraso wood & spice prebarba",
+    "single blade wood spice prebarba",
+    "proraso wood spice pre shave"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-wood-spice-prebarba.jpg"
+  },
+  {
+   "name": "Proraso Wood & Spice Crema",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "cumino, zafferano, legno di cedro, sandalo, cisto, vaniglia",
+   "notesEn": "cumin, saffron, cedarwood, sandalwood, rock rose, vanilla",
+   "descIt": "Fragranza legnosa e speziata: cumino e zafferano aprono su un cuore di cedro e sandalo, con fondo persistente di cisto e vaniglia dolce. Carattere caldo e avvolgente, prevalentemente invernale.",
+   "descEn": "A woody, spicy fragrance: cumin and saffron open over a heart of cedar and sandalwood, with a lasting base of rock rose and sweet vanilla. A warm, enveloping character, predominantly for winter.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "dolce_gourmand",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "proraso wood spice",
+    "proraso wood & spice",
+    "single blade wood spice",
+    "proraso wood spice crema",
+    "proraso wood spice crema da barba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-wood-spice-crema.jpg"
+  },
+  {
+   "name": "Proraso Wood & Spice Dopobarba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "cumino, zafferano, legno di cedro, sandalo, cisto, vaniglia",
+   "notesEn": "cumin, saffron, cedarwood, sandalwood, rock rose, vanilla",
+   "descIt": "Fragranza legnosa e speziata: cumino e zafferano aprono su un cuore di cedro e sandalo, con fondo persistente di cisto e vaniglia dolce. Carattere caldo e avvolgente, prevalentemente invernale.",
+   "descEn": "A woody, spicy fragrance: cumin and saffron open over a heart of cedar and sandalwood, with a lasting base of rock rose and sweet vanilla. A warm, enveloping character, predominantly for winter.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "dolce_gourmand",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "proraso wood spice dopobarba",
+    "proraso wood & spice dopobarba",
+    "single blade wood spice dopobarba",
+    "proraso wood spice balsamo dopobarba",
+    "proraso wood spice after shave balm"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-wood-spice-dopobarba.jpg"
+  },
+  {
+   "name": "Proraso Wood & Spice Colonia",
+   "brand": "Proraso",
+   "type": "colonia",
+   "notesIt": "cumino, zafferano, legno di cedro, sandalo, cisto, vaniglia",
+   "notesEn": "cumin, saffron, cedarwood, sandalwood, rock rose, vanilla",
+   "descIt": "Fragranza legnosa e speziata: cumino e zafferano aprono su un cuore di cedro e sandalo, con fondo persistente di cisto e vaniglia dolce. Carattere caldo e avvolgente, prevalentemente invernale.",
+   "descEn": "A woody, spicy fragrance: cumin and saffron open over a heart of cedar and sandalwood, with a lasting base of rock rose and sweet vanilla. A warm, enveloping character, predominantly for winter.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "dolce_gourmand",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "proraso wood spice colonia",
+    "proraso wood & spice colonia",
+    "single blade wood spice colonia",
+    "proraso wood spice eau de cologne",
+    "proraso wood spice profumo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-wood-spice-colonia.jpg"
+  },
+  {
+   "name": "Proraso Wood & Spice Shampoo Barba",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "cumino, zafferano, legno di cedro, sandalo, cisto, vaniglia",
+   "notesEn": "cumin, saffron, cedarwood, sandalwood, rock rose, vanilla",
+   "descIt": "Fragranza legnosa e speziata: cumino e zafferano aprono su un cuore di cedro e sandalo, con fondo persistente di cisto e vaniglia dolce. Carattere caldo e avvolgente, prevalentemente invernale.",
+   "descEn": "A woody, spicy fragrance: cumin and saffron open over a heart of cedar and sandalwood, with a lasting base of rock rose and sweet vanilla. A warm, enveloping character, predominantly for winter.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "dolce_gourmand",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "proraso wood spice shampoo barba",
+    "proraso wood & spice shampoo barba",
+    "single blade wood spice shampoo barba",
+    "proraso wood spice detergente barba",
+    "proraso wood spice beard wash"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-wood-spice-shampoo-barba.jpg"
+  },
+  {
+   "name": "Proraso Wood & Spice Balsamo Barba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "cumino, zafferano, legno di cedro, sandalo, cisto, vaniglia",
+   "notesEn": "cumin, saffron, cedarwood, sandalwood, rock rose, vanilla",
+   "descIt": "Fragranza legnosa e speziata: cumino e zafferano aprono su un cuore di cedro e sandalo, con fondo persistente di cisto e vaniglia dolce. Carattere caldo e avvolgente, prevalentemente invernale.",
+   "descEn": "A woody, spicy fragrance: cumin and saffron open over a heart of cedar and sandalwood, with a lasting base of rock rose and sweet vanilla. A warm, enveloping character, predominantly for winter.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "dolce_gourmand",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "proraso wood spice balsamo barba",
+    "proraso wood & spice balsamo barba",
+    "single blade wood spice balsamo barba",
+    "proraso wood spice beard balm"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-wood-spice-balsamo-barba.jpg"
+  },
+  {
+   "name": "Proraso Wood & Spice Olio Barba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "cumino, zafferano, legno di cedro, sandalo, cisto, vaniglia",
+   "notesEn": "cumin, saffron, cedarwood, sandalwood, rock rose, vanilla",
+   "descIt": "Fragranza legnosa e speziata: cumino e zafferano aprono su un cuore di cedro e sandalo, con fondo persistente di cisto e vaniglia dolce. Carattere caldo e avvolgente, prevalentemente invernale.",
+   "descEn": "A woody, spicy fragrance: cumin and saffron open over a heart of cedar and sandalwood, with a lasting base of rock rose and sweet vanilla. A warm, enveloping character, predominantly for winter.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "dolce_gourmand",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "proraso wood spice olio barba",
+    "proraso wood & spice olio barba",
+    "single blade wood spice olio barba",
+    "proraso wood spice beard oil"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-wood-spice-olio-barba.jpg"
+  },
+  {
+   "name": "Proraso Wood & Spice Cera Baffi",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "cumino, zafferano, legno di cedro, sandalo, cisto, vaniglia",
+   "notesEn": "cumin, saffron, cedarwood, sandalwood, rock rose, vanilla",
+   "descIt": "Fragranza legnosa e speziata: cumino e zafferano aprono su un cuore di cedro e sandalo, con fondo persistente di cisto e vaniglia dolce. Carattere caldo e avvolgente, prevalentemente invernale.",
+   "descEn": "A woody, spicy fragrance: cumin and saffron open over a heart of cedar and sandalwood, with a lasting base of rock rose and sweet vanilla. A warm, enveloping character, predominantly for winter.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "dolce_gourmand",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "proraso wood spice cera baffi",
+    "proraso wood & spice cera baffi",
+    "single blade wood spice cera baffi",
+    "proraso wood spice moustache wax"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-wood-spice-cera-baffi.jpg"
+  },
+  {
+   "name": "Proraso Wood & Spice Olio Caldo Barba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "cumino, zafferano, legno di cedro, sandalo, cisto, vaniglia",
+   "notesEn": "cumin, saffron, cedarwood, sandalwood, rock rose, vanilla",
+   "descIt": "Fragranza legnosa e speziata: cumino e zafferano aprono su un cuore di cedro e sandalo, con fondo persistente di cisto e vaniglia dolce. Carattere caldo e avvolgente, prevalentemente invernale.",
+   "descEn": "A woody, spicy fragrance: cumin and saffron open over a heart of cedar and sandalwood, with a lasting base of rock rose and sweet vanilla. A warm, enveloping character, predominantly for winter.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "dolce_gourmand",
+    "classico_barbiere"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "proraso wood spice olio caldo",
+    "proraso wood & spice olio caldo",
+    "single blade wood spice olio caldo",
+    "proraso wood spice hot oil",
+    "proraso wood spice trattamento olio caldo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-wood-spice-olio-caldo.jpg"
+  },
+  {
+   "name": "Proraso Verde Prebarba",
+   "brand": "Proraso",
+   "type": "prebarba",
+   "notesIt": "olio di eucalipto, mentolo",
+   "notesEn": "eucalyptus oil, menthol",
+   "descIt": "Fragranza verde e balsamica di eucalipto e mentolo, fresca e tonificante: il profumo classico da barbiere di Proraso, dal carattere prevalentemente estivo.",
+   "descEn": "A green, balsamic fragrance of eucalyptus and menthol, fresh and toning: Proraso's classic barbershop scent, predominantly summer in character.",
+   "features": [
+    "fresco_mentolato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso verde prebarba",
+    "proraso green pre shave",
+    "proraso crema pre barba verde",
+    "proraso rinfrescante prebarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-verde-prebarba.jpg"
+  },
+  {
+   "name": "Proraso Verde Crema",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "olio di eucalipto, mentolo",
+   "notesEn": "eucalyptus oil, menthol",
+   "descIt": "La fragranza rinfrescante originale Proraso: eucalipto e mentolo in un profumo verde, pulito e balsamico, dal carattere prevalentemente estivo.",
+   "descEn": "Proraso's original refreshing fragrance: eucalyptus and menthol in a green, clean, balsamic scent, predominantly summer in character.",
+   "features": [
+    "fresco_mentolato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso verde crema",
+    "proraso green shaving cream",
+    "proraso verde tubo",
+    "proraso sapone in tubo verde"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-verde-crema.jpg"
+  },
+  {
+   "name": "Proraso Verde Schiuma",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "olio di eucalipto, mentolo",
+   "notesEn": "eucalyptus oil, menthol",
+   "descIt": "La schiuma pronta della linea Verde: stesso profumo fresco e balsamico di eucalipto e mentolo, verde e mentolato, dal carattere prevalentemente estivo.",
+   "descEn": "The ready foam of the Green line: the same fresh, balsamic eucalyptus and menthol scent, green and cooling, predominantly summer in character.",
+   "features": [
+    "fresco_mentolato",
+    "verde_erbaceo",
+    "classico_barbiere"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso verde schiuma",
+    "proraso green shaving foam",
+    "proraso schiuma rinfrescante"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-verde-schiuma.jpg"
+  },
+  {
+   "name": "Proraso Verde Dopobarba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "olio di eucalipto, mentolo",
+   "notesEn": "eucalyptus oil, menthol",
+   "descIt": "Lozione dopobarba classica al profumo di eucalipto e mentolo: fresca, balsamica e mentolata, il tradizionale splash da barbiere dal carattere prevalentemente estivo.",
+   "descEn": "Classic aftershave lotion scented with eucalyptus and menthol: fresh, balsamic and cooling, the traditional barbershop splash, predominantly summer in character.",
+   "features": [
+    "fresco_mentolato",
+    "classico_barbiere",
+    "verde_erbaceo"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso verde dopobarba",
+    "proraso green aftershave lotion",
+    "proraso lozione verde",
+    "proraso verde splash"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-verde-dopobarba.jpg"
+  },
+  {
+   "name": "Proraso Verde Balsamo Dopobarba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "olio di eucalipto, mentolo",
+   "notesEn": "eucalyptus oil, menthol",
+   "descIt": "Balsamo dopobarba senza alcol con la fragranza Verde di eucalipto e mentolo: fresca e balsamica ma più morbida della lozione, adatta a tutte le stagioni.",
+   "descEn": "Alcohol-free aftershave balm with the Green eucalyptus and menthol fragrance: fresh and balsamic yet softer than the lotion, suited to all seasons.",
+   "features": [
+    "fresco_mentolato",
+    "verde_erbaceo"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso verde balsamo",
+    "proraso green aftershave balm",
+    "proraso balsamo dopobarba verde"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-verde-balsamo.jpg"
+  },
+  {
+   "name": "Proraso Bianco Prebarba",
+   "brand": "Proraso",
+   "type": "prebarba",
+   "notesIt": "tè verde, avena, lime, mela",
+   "notesEn": "green tea, oat, lime, apple",
+   "descIt": "Fragranza delicata e leggera della linea Bianca: tè verde e avena con un profumo fruttato appena accennato di lime e mela, adatto a tutte le stagioni.",
+   "descEn": "The White line's delicate, light fragrance: green tea and oat with a barely-there fruity scent of lime and apple, suited to all seasons.",
+   "features": [
+    "fruttato",
+    "agrumato",
+    "verde_erbaceo"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "proraso bianco prebarba",
+    "proraso white pre shave",
+    "proraso crema pre barba bianca",
+    "proraso sensitive prebarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-bianco-prebarba.jpg"
+  },
+  {
+   "name": "Proraso Bianco Crema",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "tè verde, avena, lime, mela",
+   "notesEn": "green tea, oat, lime, apple",
+   "descIt": "Crema in tubo della linea per pelli sensibili: profumo tenue di tè verde e avena con note fruttate di lime e mela, leggero e adatto a tutte le stagioni.",
+   "descEn": "Tube cream of the sensitive-skin line: a soft scent of green tea and oat with fruity notes of lime and apple, light and suited to all seasons.",
+   "features": [
+    "fruttato",
+    "agrumato",
+    "verde_erbaceo"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "proraso bianco crema",
+    "proraso white shaving cream",
+    "proraso bianco tubo",
+    "proraso sensitive crema"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-bianco-crema.jpg"
+  },
+  {
+   "name": "Proraso Bianco Schiuma",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "tè verde, avena, lime, mela",
+   "notesEn": "green tea, oat, lime, apple",
+   "descIt": "Schiuma pronta della linea Bianca: la stessa fragranza delicata di tè verde e avena con un tocco fruttato di lime e mela, leggera e adatta a tutte le stagioni.",
+   "descEn": "Ready foam of the White line: the same delicate green tea and oat fragrance with a fruity touch of lime and apple, light and suited to all seasons.",
+   "features": [
+    "fruttato",
+    "agrumato",
+    "verde_erbaceo"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "proraso bianco schiuma",
+    "proraso white shaving foam",
+    "proraso schiuma pelli sensibili"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-bianco-schiuma.jpg"
+  },
+  {
+   "name": "Proraso Bianco Balsamo Dopobarba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "tè verde, avena, lime, mela",
+   "notesEn": "green tea, oat, lime, apple",
+   "descIt": "Balsamo dopobarba senza alcol della linea Bianca: fragranza delicata e fruttata di lime e mela su fondo di tè verde e avena, leggera e adatta a tutte le stagioni.",
+   "descEn": "Alcohol-free aftershave balm of the White line: a delicate fruity fragrance of lime and apple over green tea and oat, light and suited to all seasons.",
+   "features": [
+    "fruttato",
+    "agrumato",
+    "verde_erbaceo"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "proraso bianco balsamo",
+    "proraso white aftershave balm",
+    "proraso balsamo dopobarba bianco",
+    "proraso sensitive balsamo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-bianco-balsamo.jpg"
+  },
+  {
+   "name": "Proraso Rosso Prebarba",
+   "brand": "Proraso",
+   "type": "prebarba",
+   "notesIt": "olio di sandalo, burro di karité",
+   "notesEn": "sandalwood oil, shea butter",
+   "descIt": "Fragranza calda e legnosa di olio di sandalo e burro di karité: il profumo morbido e avvolgente della linea Rossa, dal carattere prevalentemente autunnale e invernale.",
+   "descEn": "A warm, woody fragrance of sandalwood oil and shea butter: the soft, enveloping scent of the Red line, predominantly autumn and winter in character.",
+   "features": [
+    "legnoso",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso rosso prebarba",
+    "proraso red pre shave",
+    "proraso crema pre barba rossa",
+    "proraso sandalo prebarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-rosso-prebarba.jpg"
+  },
+  {
+   "name": "Proraso Rosso Crema",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "olio di sandalo, burro di karité",
+   "notesEn": "sandalwood oil, shea butter",
+   "descIt": "Crema in tubo al profumo intenso e caldo di sandalo e karité: legnosa e morbida, la fragranza della linea per barbe dure, dal carattere prevalentemente invernale.",
+   "descEn": "Tube cream with the warm, rich scent of sandalwood and shea: woody and soft, the fragrance of the coarse-beard line, predominantly winter in character.",
+   "features": [
+    "legnoso",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso rosso crema",
+    "proraso red shaving cream",
+    "proraso rosso tubo",
+    "proraso sandalo crema"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-rosso-crema.jpg"
+  },
+  {
+   "name": "Proraso Rosso Schiuma",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "olio di sandalo, burro di karité",
+   "notesEn": "sandalwood oil, shea butter",
+   "descIt": "Schiuma pronta della linea Rossa: stessa fragranza calda e legnosa di sandalo e burro di karité, morbida e avvolgente, dal carattere prevalentemente invernale.",
+   "descEn": "Ready foam of the Red line: the same warm, woody fragrance of sandalwood and shea butter, soft and enveloping, predominantly winter in character.",
+   "features": [
+    "legnoso",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso rosso schiuma",
+    "proraso red shaving foam",
+    "proraso schiuma barbe dure"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-rosso-schiuma.jpg"
+  },
+  {
+   "name": "Proraso Rosso Dopobarba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "olio di sandalo, burro di karité",
+   "notesEn": "sandalwood oil, shea butter",
+   "descIt": "Lozione dopobarba al sandalo: fragranza legnosa, calda e morbida grazie al burro di karité, lo splash tradizionale della linea Rossa, dal carattere prevalentemente invernale.",
+   "descEn": "Sandalwood aftershave lotion: a woody, warm and soft fragrance thanks to shea butter, the Red line's traditional splash, predominantly winter in character.",
+   "features": [
+    "legnoso",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso rosso dopobarba",
+    "proraso red aftershave lotion",
+    "proraso lozione rossa",
+    "proraso sandalo dopobarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-rosso-dopobarba.jpg"
+  },
+  {
+   "name": "Proraso Rosso Balsamo Dopobarba",
+   "brand": "Proraso",
+   "type": "dopobarba",
+   "notesIt": "olio di sandalo, burro di karité",
+   "notesEn": "sandalwood oil, shea butter",
+   "descIt": "Balsamo dopobarba senza alcol al profumo di sandalo e karité: legnoso, caldo e morbido, la versione cremosa della fragranza Rossa, dal carattere prevalentemente invernale.",
+   "descEn": "Alcohol-free aftershave balm scented with sandalwood and shea: woody, warm and soft, the creamy version of the Red fragrance, predominantly winter in character.",
+   "features": [
+    "legnoso",
+    "dolce_gourmand"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "proraso rosso balsamo",
+    "proraso red aftershave balm",
+    "proraso balsamo dopobarba rosso"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-rosso-balsamo.jpg"
+  },
+  {
+   "name": "Proraso Blu Prebarba",
+   "brand": "Proraso",
+   "type": "prebarba",
+   "notesIt": "aloe vera, vitamina E, liquirizia, ambra, muschio",
+   "notesEn": "aloe vera, vitamin E, liquorice, amber, musk",
+   "descIt": "Fragranza moderna della linea Blu: accordo di felce con tocchi speziati su fondo di ambra e muschio, con aloe vera e liquirizia; delicata e adatta a tutte le stagioni.",
+   "descEn": "The Blue line's modern fragrance: a fern accord with spicy touches over a base of amber and musk, with aloe vera and liquorice; delicate and suited to all seasons.",
+   "features": [
+    "verde_erbaceo",
+    "speziato",
+    "talcato"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "proraso blu prebarba",
+    "proraso blue pre shave",
+    "proraso crema pre barba blu",
+    "proraso protettiva prebarba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-blu-prebarba.jpg"
+  },
+  {
+   "name": "Proraso Blu Crema",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "aloe vera, vitamina E, liquirizia, ambra, muschio",
+   "notesEn": "aloe vera, vitamin E, liquorice, amber, musk",
+   "descIt": "Crema in tubo della linea protettiva: profumo moderno e speziato di felce con fondo di ambra e muschio, fresco e pulito, adatto a tutte le stagioni.",
+   "descEn": "Tube cream of the protective line: a modern, spicy fern scent with a base of amber and musk, fresh and clean, suited to all seasons.",
+   "features": [
+    "verde_erbaceo",
+    "speziato",
+    "talcato"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "proraso blu crema",
+    "proraso blue shaving cream",
+    "proraso blu tubo",
+    "proraso aloe crema"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-blu-crema.jpg"
+  },
+  {
+   "name": "Proraso Blu Schiuma",
+   "brand": "Proraso",
+   "type": "sapone_crema",
+   "notesIt": "aloe vera, vitamina E, liquirizia, ambra, muschio",
+   "notesEn": "aloe vera, vitamin E, liquorice, amber, musk",
+   "descIt": "Schiuma pronta della linea Blu: stessa fragranza moderna di felce, ambra e muschio con aloe vera e liquirizia, fresca e delicata, adatta a tutte le stagioni.",
+   "descEn": "Ready foam of the Blue line: the same modern fern, amber and musk fragrance with aloe vera and liquorice, fresh and delicate, suited to all seasons.",
+   "features": [
+    "verde_erbaceo",
+    "speziato",
+    "talcato"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "proraso blu schiuma",
+    "proraso blue shaving foam",
+    "proraso schiuma protettiva"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/proraso-blu-schiuma.jpg"
+  },
+  {
+   "name": "Cella Crema Rapida",
+   "brand": "Cella",
+   "type": "sapone_crema",
+   "notesIt": "mandorla dolce, olio di mandorla",
+   "notesEn": "sweet almond, almond oil",
+   "descIt": "Crema trasparente senza pennello all'olio di mandorla: la fragranza è la mandorla dolce classica di casa, in versione più leggera e discreta rispetto alla ciotola. Carattere dolce e da barbiere, adatto a tutte le stagioni.",
+   "descEn": "Brushless transparent cream with almond oil: the fragrance is the house's classic sweet almond, in a lighter, more discreet version than the bowl. Sweet, barbershop character, suited to all seasons.",
+   "features": [
+    "dolce_gourmand",
+    "classico_barbiere"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "cella crema rapida",
+    "cella rapida",
+    "cella crema senza pennello",
+    "cella fast cream"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-crema-rapida.jpg"
+  },
+  {
+   "name": "Cella Gel Prebarba",
+   "brand": "Cella",
+   "type": "prebarba",
+   "notesIt": "note fresche e delicate, agrumi, fiori",
+   "notesEn": "fresh, delicate notes, citrus, flowers",
+   "descIt": "Fragranza fresca e delicata, diversa dalla mandorla della crema: un profilo pulito, leggermente agrumato e floreale, appena percepibile. Carattere fresco, adatto a tutte le stagioni.",
+   "descEn": "A fresh, delicate fragrance, unlike the cream's almond: a clean, lightly citrus and floral profile, only just perceptible. Fresh character, suited to all seasons.",
+   "features": [
+    "agrumato",
+    "classico_barbiere"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "cella gel prebarba",
+    "cella prebarba",
+    "cella gel pre barba"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-gel-prebarba.jpg"
+  },
+  {
+   "name": "Cella Dopobarba",
+   "brand": "Cella",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, limone, lime, timo, gelsomino, rosa, pepe, legno di cedro, muschio, patchouli",
+   "notesEn": "bergamot, lemon, lime, thyme, jasmine, rose, pepper, cedarwood, moss, patchouli",
+   "descIt": "Lozione dalla fragranza da colonia classica, non alla mandorla: apertura agrumata di bergamotto, limone e lime, cuore aromatico-floreale con timo, gelsomino, rosa e pepe, fondo di cedro, muschio e patchouli. Carattere fresco e da barbiere, per tutte le stagioni.",
+   "descEn": "A classic cologne-style lotion fragrance, not almond: a citrus opening of bergamot, lemon and lime, an aromatic-floral heart of thyme, jasmine, rose and pepper, and a base of cedarwood, moss and patchouli. Fresh, barbershop character for all seasons.",
+   "features": [
+    "agrumato",
+    "classico_barbiere",
+    "legnoso",
+    "verde_erbaceo"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "cella dopobarba",
+    "cella lozione",
+    "cella lozione dopobarba",
+    "cella after shave lotion"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-dopobarba.jpg"
+  },
+  {
+   "name": "Cella Balsamo Dopobarba",
+   "brand": "Cella",
+   "type": "dopobarba",
+   "notesIt": "bergamotto, limone, lime, timo, gelsomino, rosa, pepe, legno di cedro, muschio, patchouli, burro di karité",
+   "notesEn": "bergamot, lemon, lime, thyme, jasmine, rose, pepper, cedarwood, moss, patchouli, shea butter",
+   "descIt": "Balsamo con la stessa fragranza da colonia classica della lozione — agrumi, timo, gelsomino, rosa e pepe su fondo di cedro, muschio e patchouli — resa più morbida e rotonda dal burro di karité. Carattere fresco e da barbiere, per tutte le stagioni.",
+   "descEn": "Balm with the same classic cologne fragrance as the lotion — citrus, thyme, jasmine, rose and pepper over cedarwood, moss and patchouli — made softer and rounder by shea butter. Fresh, barbershop character for all seasons.",
+   "features": [
+    "agrumato",
+    "classico_barbiere",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "cella balsamo dopobarba",
+    "cella balsamo",
+    "cella after shave balm"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-balsamo-dopobarba.jpg"
+  },
+  {
+   "name": "Cella Colonia Citrus and Wood",
+   "brand": "Cella",
+   "type": "colonia",
+   "notesIt": "pompelmo, bergamotto, legno di sandalo, patchouli",
+   "notesEn": "grapefruit, bergamot, sandalwood, patchouli",
+   "descIt": "Colonia dopobarba spray agrumata e legnosa: apertura luminosa di pompelmo e bergamotto che evolve nel calore del sandalo e nella profondità del patchouli. Carattere fresco ma strutturato, più primaverile-estivo.",
+   "descEn": "A citrus and woody aftershave cologne spray: a bright opening of grapefruit and bergamot evolving into the warmth of sandalwood and the depth of patchouli. Fresh yet structured character, more spring-summer in feel.",
+   "features": [
+    "agrumato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "cella colonia citrus and wood",
+    "cella citrus wood",
+    "cella colonia dopobarba spray",
+    "cella citrus and wood"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-colonia-citrus-wood.jpg"
+  },
+  {
+   "name": "Cella Bio Crema da Barba Tubo",
+   "brand": "Cella",
+   "type": "sapone_crema",
+   "notesIt": "aloe vera, note fruttate, pepe rosa, rosa damascena, gelsomino, betulla, labdano, legni preziosi, ambra, muschio",
+   "notesEn": "aloe vera, fruity notes, pink pepper, Damask rose, jasmine, birch, labdanum, precious woods, amber, musk",
+   "descIt": "Versione in tubo della crema Bio all'aloe vera biologica, con la fragranza di linea: apertura fruttata e pepe rosa, cuore di rosa damascena, gelsomino e betulla, fondo caldo di labdano, legni, ambra e muschio. Carattere floreale-legnoso, per tutte le stagioni.",
+   "descEn": "Tube version of the Bio cream with organic aloe vera, carrying the line fragrance: a fruity, pink-pepper opening, a heart of Damask rose, jasmine and birch, and a warm base of labdanum, woods, amber and musk. Floral-woody character for all seasons.",
+   "features": [
+    "floreale",
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "cella bio crema tubo",
+    "cella bio tubo",
+    "cella crema da barba bio tubo",
+    "cella bio aloe tubo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-bio-crema-tubo.jpg"
+  },
+  {
+   "name": "Cella Bio Gel Prebarba",
+   "brand": "Cella",
+   "type": "prebarba",
+   "notesIt": "aloe vera, note fruttate, pepe rosa, rosa damascena, gelsomino, betulla, legni preziosi, ambra, muschio",
+   "notesEn": "aloe vera, fruity notes, pink pepper, Damask rose, jasmine, birch, precious woods, amber, musk",
+   "descIt": "Gel prebarba Bio all'aloe vera biologica con la fragranza di linea: note fruttate e pepe rosa in apertura, cuore di rosa damascena, gelsomino e betulla, fondo di legni preziosi, ambra e muschio. Carattere floreale-speziato, per tutte le stagioni.",
+   "descEn": "Bio pre-shave gel with organic aloe vera and the line fragrance: fruity notes and pink pepper at the top, Damask rose, jasmine and birch in the heart, precious woods, amber and musk at the base. Floral-spicy character for all seasons.",
+   "features": [
+    "floreale",
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "cella bio gel prebarba",
+    "cella bio prebarba",
+    "cella gel prebarba bio"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-bio-gel-prebarba.jpg"
+  },
+  {
+   "name": "Cella Bio Dopobarba",
+   "brand": "Cella",
+   "type": "dopobarba",
+   "notesIt": "aloe vera, note fruttate, pepe rosa, rosa damascena, gelsomino, betulla, labdano, legni preziosi, ambra, muschio",
+   "notesEn": "aloe vera, fruity notes, pink pepper, Damask rose, jasmine, birch, labdanum, precious woods, amber, musk",
+   "descIt": "Lozione Bio all'aloe vera biologica con la fragranza ufficiale di linea: esordio fruttato con pepe rosa, cuore elegante di rosa damascena e gelsomino con l'aura fumosa della betulla, fondo caldo di labdano, legni preziosi, ambra e muschio. Carattere caldo-floreale, più autunnale-invernale.",
+   "descEn": "Bio lotion with organic aloe vera and the line's official fragrance: a fruity opening with pink pepper, an elegant heart of Damask rose and jasmine with the smoky aura of birch, and a warm base of labdanum, precious woods, amber and musk. Warm-floral character, more autumn-winter in feel.",
+   "features": [
+    "floreale",
+    "speziato",
+    "legnoso",
+    "fruttato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "cella bio dopobarba",
+    "cella bio lozione",
+    "cella bio lozione dopobarba",
+    "cella dopobarba aloe"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-bio-dopobarba.jpg"
+  },
+  {
+   "name": "Cella Bio Balsamo Dopobarba",
+   "brand": "Cella",
+   "type": "dopobarba",
+   "notesIt": "aloe vera, note fruttate, pepe rosa, rosa damascena, gelsomino, betulla, labdano, legni preziosi, ambra, muschio",
+   "notesEn": "aloe vera, fruity notes, pink pepper, Damask rose, jasmine, birch, labdanum, precious woods, amber, musk",
+   "descIt": "Balsamo Bio all'aloe vera biologica con la fragranza di linea — frutta e pepe rosa, rosa damascena, gelsomino e betulla, fondo di labdano, legni, ambra e muschio — in versione più morbida e delicata della lozione. Carattere caldo-floreale, per tutte le stagioni.",
+   "descEn": "Bio balm with organic aloe vera and the line fragrance — fruit and pink pepper, Damask rose, jasmine and birch, over labdanum, woods, amber and musk — in a softer, more delicate version than the lotion. Warm-floral character for all seasons.",
+   "features": [
+    "floreale",
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "cella bio balsamo dopobarba",
+    "cella bio balsamo",
+    "cella balsamo aloe"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-bio-balsamo-dopobarba.jpg"
+  },
+  {
+   "name": "Cella Bio Colonia Cool and Spicy",
+   "brand": "Cella",
+   "type": "colonia",
+   "notesIt": "pepe rosa, legno di labdano, spezie, aloe vera",
+   "notesEn": "pink pepper, labdanum wood, spices, aloe vera",
+   "descIt": "Colonia dopobarba spray della linea Bio: fragranza intensa e persistente di pepe rosa, legno di labdano e spezie, fresca nell'apertura e calda e resinosa nel fondo. Carattere speziato-legnoso, più autunnale-invernale.",
+   "descEn": "Aftershave cologne spray from the Bio line: an intense, long-lasting fragrance of pink pepper, labdanum wood and spices, fresh at the opening and warm and resinous at the base. Spicy-woody character, more autumn-winter in feel.",
+   "features": [
+    "speziato",
+    "legnoso"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "cella bio colonia cool and spicy",
+    "cella cool and spicy",
+    "cella colonia cool spicy",
+    "cella cool spicy"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-bio-colonia-cool-spicy.jpg"
+  },
+  {
+   "name": "Cella Epic Sapone Buongiorno al Sandalo",
+   "brand": "Cella",
+   "type": "sapone_crema",
+   "notesIt": "elemi, limone, bergamotto, petitgrain, fiori d'arancio, gelsomino, rosa turca, cardamomo, sandalo, fava tonka, patchouli, cedro, muschio di quercia",
+   "notesEn": "elemi, lemon, bergamot, petitgrain, orange blossom, jasmine, Turkish rose, cardamom, sandalwood, tonka bean, patchouli, cedarwood, oakmoss",
+   "descIt": "Crema sapone Epic dal profumo legnoso e caldo costruito su sandalo e patchouli: apertura agrumata di elemi, limone, bergamotto e petitgrain, cuore floreale-speziato, fondo profondo di sandalo, tonka, cedro e muschio di quercia. Carattere prevalentemente invernale.",
+   "descEn": "Epic cream soap with a warm, woody scent built on sandalwood and patchouli: a citrus opening of elemi, lemon, bergamot and petitgrain, a floral-spicy heart, and a deep base of sandalwood, tonka, cedarwood and oakmoss. Predominantly winter character.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "floreale"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "cella epic sandalo",
+    "cella buongiorno al sandalo",
+    "cella epic sapone sandalo",
+    "cella sandalo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-epic-sapone-sandalo.jpg"
+  },
+  {
+   "name": "Cella Epic Crema Buongiorno al Sandalo",
+   "brand": "Cella",
+   "type": "sapone_crema",
+   "notesIt": "elemi, limone, bergamotto, petitgrain, fiori d'arancio, gelsomino, rosa turca, cardamomo, sandalo, fava tonka, patchouli, cedro, muschio di quercia",
+   "notesEn": "elemi, lemon, bergamot, petitgrain, orange blossom, jasmine, Turkish rose, cardamom, sandalwood, tonka bean, patchouli, cedarwood, oakmoss",
+   "descIt": "Crema da barba morbida Epic con la fragranza Buongiorno al Sandalo: agrumi ed elemi in apertura, cuore di fiori d'arancio, gelsomino, rosa e cardamomo, fondo caldo di sandalo, patchouli, cedro e tonka. Carattere legnoso e avvolgente, prevalentemente invernale.",
+   "descEn": "Epic soft shaving cream with the Buongiorno al Sandalo fragrance: citrus and elemi at the top, orange blossom, jasmine, rose and cardamom in the heart, and a warm base of sandalwood, patchouli, cedarwood and tonka. Woody, enveloping character, predominantly winter in feel.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "floreale"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "cella epic crema sandalo",
+    "cella crema buongiorno al sandalo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-epic-crema-sandalo.jpg"
+  },
+  {
+   "name": "Cella Epic Prebarba Buongiorno al Sandalo",
+   "brand": "Cella",
+   "type": "prebarba",
+   "notesIt": "elemi, limone, bergamotto, petitgrain, fiori d'arancio, gelsomino, rosa turca, cardamomo, sandalo, fava tonka, patchouli, cedro, muschio di quercia",
+   "notesEn": "elemi, lemon, bergamot, petitgrain, orange blossom, jasmine, Turkish rose, cardamom, sandalwood, tonka bean, patchouli, cedarwood, oakmoss",
+   "descIt": "Gel prebarba Epic con la fragranza legnosa Buongiorno al Sandalo, centrata su sandalo e patchouli con apertura agrumata e cuore floreale-speziato. Carattere caldo e legnoso, prevalentemente invernale.",
+   "descEn": "Epic pre-shave gel with the woody Buongiorno al Sandalo fragrance, centred on sandalwood and patchouli with a citrus opening and a floral-spicy heart. Warm, woody character, predominantly winter in feel.",
+   "features": [
+    "legnoso",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "cella epic prebarba sandalo",
+    "cella epic pre shave sandalo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-epic-prebarba-sandalo.jpg"
+  },
+  {
+   "name": "Cella Epic Dopobarba Buongiorno al Sandalo",
+   "brand": "Cella",
+   "type": "dopobarba",
+   "notesIt": "elemi, limone, bergamotto, petitgrain, fiori d'arancio, gelsomino, rosa turca, cardamomo, sandalo, fava tonka, patchouli, cedro, muschio di quercia",
+   "notesEn": "elemi, lemon, bergamot, petitgrain, orange blossom, jasmine, Turkish rose, cardamom, sandalwood, tonka bean, patchouli, cedarwood, oakmoss",
+   "descIt": "Dopobarba spray Epic dalla fragranza legnoso-aromatica Buongiorno al Sandalo: apertura luminosa di elemi e agrumi, cuore floreale con cardamomo, fondo intenso di sandalo, patchouli, cedro, tonka e muschio di quercia. Carattere caldo, prevalentemente invernale.",
+   "descEn": "Epic aftershave spray with the woody-aromatic Buongiorno al Sandalo fragrance: a bright elemi and citrus opening, a floral heart with cardamom, and an intense base of sandalwood, patchouli, cedarwood, tonka and oakmoss. Warm character, predominantly winter in feel.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "floreale"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "cella epic dopobarba sandalo",
+    "cella dopobarba buongiorno al sandalo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-epic-dopobarba-sandalo.jpg"
+  },
+  {
+   "name": "Cella Epic Cremagel Dopobarba Buongiorno al Sandalo",
+   "brand": "Cella",
+   "type": "dopobarba",
+   "notesIt": "elemi, limone, bergamotto, petitgrain, fiori d'arancio, gelsomino, rosa turca, cardamomo, sandalo, fava tonka, patchouli, cedro, muschio di quercia",
+   "notesEn": "elemi, lemon, bergamot, petitgrain, orange blossom, jasmine, Turkish rose, cardamom, sandalwood, tonka bean, patchouli, cedarwood, oakmoss",
+   "descIt": "Cremagel dopobarba Epic con la fragranza Buongiorno al Sandalo: agrumi ed elemi in apertura, cuore floreale-speziato e fondo intenso di sandalo, patchouli e legni. Carattere caldo e legnoso, prevalentemente invernale.",
+   "descEn": "Epic aftershave cream-gel with the Buongiorno al Sandalo fragrance: citrus and elemi at the top, a floral-spicy heart and an intense base of sandalwood, patchouli and woods. Warm, woody character, predominantly winter in feel.",
+   "features": [
+    "legnoso",
+    "speziato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "cella epic cremagel sandalo",
+    "cella cremagel buongiorno al sandalo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-epic-cremagel-sandalo.jpg"
+  },
+  {
+   "name": "Cella Epic Eau de Parfum Buongiorno al Sandalo",
+   "brand": "Cella",
+   "type": "colonia",
+   "notesIt": "elemi, limone, bergamotto, petitgrain, fiori d'arancio, gelsomino, rosa turca, cardamomo, sandalo, fava tonka, patchouli, cedro, muschio di quercia",
+   "notesEn": "elemi, lemon, bergamot, petitgrain, orange blossom, jasmine, Turkish rose, cardamom, sandalwood, tonka bean, patchouli, cedarwood, oakmoss",
+   "descIt": "Eau de parfum Epic con la fragranza Buongiorno al Sandalo in concentrazione piena: apertura di elemi e agrumi, cuore floreale con cardamomo, fondo intenso e persistente di sandalo, patchouli, cedro, tonka e muschio di quercia. Carattere caldo, prevalentemente invernale.",
+   "descEn": "Epic eau de parfum with the Buongiorno al Sandalo fragrance at full concentration: an elemi and citrus opening, a floral heart with cardamom, and an intense, lasting base of sandalwood, patchouli, cedarwood, tonka and oakmoss. Warm character, predominantly winter in feel.",
+   "features": [
+    "legnoso",
+    "speziato",
+    "floreale"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "cella epic eau de parfum sandalo",
+    "cella epic profumo sandalo",
+    "cella buongiorno al sandalo profumo"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-epic-edp-sandalo.jpg"
+  },
+  {
+   "name": "Cella Epic Sapone Riserva Fresco",
+   "brand": "Cella",
+   "type": "sapone_crema",
+   "notesIt": "limone, bergamotto, arancia dolce, menta, basilico, gelsomino sambac, rosa bulgara, spezie, iris, fava tonka, patchouli, vetiver, muschio di quercia, ambra",
+   "notesEn": "lemon, bergamot, sweet orange, mint, basil, jasmine sambac, Bulgarian rose, spices, iris, tonka bean, patchouli, vetiver, oakmoss, amber",
+   "descIt": "Crema sapone Epic dalla fragranza agrumato-aromatica Riserva Fresco: apertura verde e frizzante di limone, bergamotto, arancia, menta e basilico, cuore floreale-speziato, fondo morbido di tonka, vetiver e ambra. Carattere fresco, prevalentemente estivo.",
+   "descEn": "Epic cream soap with the citrus-aromatic Riserva Fresco fragrance: a green, sparkling opening of lemon, bergamot, orange, mint and basil, a floral-spicy heart, and a soft base of tonka, vetiver and amber. Fresh character, predominantly summer in feel.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "fresco_mentolato",
+    "floreale"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "cella epic riserva fresco",
+    "cella riserva fresco",
+    "cella epic sapone riserva fresco"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-epic-sapone-riserva-fresco.jpg"
+  },
+  {
+   "name": "Cella Epic Crema Riserva Fresco",
+   "brand": "Cella",
+   "type": "sapone_crema",
+   "notesIt": "limone, bergamotto, arancia dolce, menta, basilico, gelsomino sambac, rosa bulgara, spezie, iris, fava tonka, patchouli, vetiver, muschio di quercia, ambra",
+   "notesEn": "lemon, bergamot, sweet orange, mint, basil, jasmine sambac, Bulgarian rose, spices, iris, tonka bean, patchouli, vetiver, oakmoss, amber",
+   "descIt": "Crema da barba morbida Epic con la fragranza Riserva Fresco: apertura agrumata e verde di limone, bergamotto, menta e basilico, cuore di gelsomino sambac, rosa e iris, fondo di tonka, vetiver e ambra. Carattere fresco, prevalentemente estivo.",
+   "descEn": "Epic soft shaving cream with the Riserva Fresco fragrance: a citrus-green opening of lemon, bergamot, mint and basil, a heart of jasmine sambac, rose and iris, and a base of tonka, vetiver and amber. Fresh character, predominantly summer in feel.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "fresco_mentolato"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "cella epic crema riserva fresco",
+    "cella crema riserva fresco"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-epic-crema-riserva-fresco.jpg"
+  },
+  {
+   "name": "Cella Epic Prebarba Riserva Fresco",
+   "brand": "Cella",
+   "type": "prebarba",
+   "notesIt": "limone, bergamotto, arancia dolce, menta, basilico, gelsomino sambac, rosa bulgara, spezie, iris, fava tonka, patchouli, vetiver, muschio di quercia, ambra",
+   "notesEn": "lemon, bergamot, sweet orange, mint, basil, jasmine sambac, Bulgarian rose, spices, iris, tonka bean, patchouli, vetiver, oakmoss, amber",
+   "descIt": "Gel prebarba Epic con la fragranza Riserva Fresco: apertura fresca e agrumata con menta e basilico, cuore floreale-speziato e fondo morbido di tonka, vetiver e ambra. Carattere fresco, prevalentemente estivo.",
+   "descEn": "Epic pre-shave gel with the Riserva Fresco fragrance: a fresh citrus opening with mint and basil, a floral-spicy heart and a soft base of tonka, vetiver and amber. Fresh character, predominantly summer in feel.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "fresco_mentolato"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "cella epic prebarba riserva fresco",
+    "cella epic pre shave riserva fresco"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-epic-prebarba-riserva-fresco.jpg"
+  },
+  {
+   "name": "Cella Epic Dopobarba Riserva Fresco",
+   "brand": "Cella",
+   "type": "dopobarba",
+   "notesIt": "limone, bergamotto, arancia dolce, menta, basilico, gelsomino sambac, rosa bulgara, spezie, iris, fava tonka, patchouli, vetiver, muschio di quercia, ambra",
+   "notesEn": "lemon, bergamot, sweet orange, mint, basil, jasmine sambac, Bulgarian rose, spices, iris, tonka bean, patchouli, vetiver, oakmoss, amber",
+   "descIt": "Dopobarba spray Epic con la fragranza agrumato-aromatica Riserva Fresco: limone, bergamotto, menta e basilico in apertura, cuore di gelsomino sambac, rosa e iris, fondo di tonka, vetiver, muschio di quercia e ambra. Carattere fresco, prevalentemente estivo.",
+   "descEn": "Epic aftershave spray with the citrus-aromatic Riserva Fresco fragrance: lemon, bergamot, mint and basil at the top, jasmine sambac, rose and iris in the heart, and tonka, vetiver, oakmoss and amber at the base. Fresh character, predominantly summer in feel.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "floreale"
+   ],
+   "intensity": "media",
+   "aliases": [
+    "cella epic dopobarba riserva fresco",
+    "cella dopobarba riserva fresco"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-epic-dopobarba-riserva-fresco.jpg"
+  },
+  {
+   "name": "Cella Epic Cremagel Dopobarba Riserva Fresco",
+   "brand": "Cella",
+   "type": "dopobarba",
+   "notesIt": "limone, bergamotto, arancia dolce, menta, basilico, gelsomino sambac, rosa bulgara, spezie, iris, fava tonka, patchouli, vetiver, muschio di quercia, ambra",
+   "notesEn": "lemon, bergamot, sweet orange, mint, basil, jasmine sambac, Bulgarian rose, spices, iris, tonka bean, patchouli, vetiver, oakmoss, amber",
+   "descIt": "Cremagel dopobarba Epic con la fragranza Riserva Fresco: apertura agrumata e verde con menta e basilico, cuore floreale-speziato, fondo di tonka, patchouli, vetiver e ambra. Carattere fresco, prevalentemente estivo.",
+   "descEn": "Epic aftershave cream-gel with the Riserva Fresco fragrance: a citrus-green opening with mint and basil, a floral-spicy heart, and a base of tonka, patchouli, vetiver and amber. Fresh character, predominantly summer in feel.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "fresco_mentolato"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "cella epic cremagel riserva fresco",
+    "cella cremagel riserva fresco"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-epic-cremagel-riserva-fresco.jpg"
+  },
+  {
+   "name": "Cella Epic Eau de Parfum Riserva Fresco",
+   "brand": "Cella",
+   "type": "colonia",
+   "notesIt": "limone, bergamotto, arancia dolce, menta, basilico, gelsomino sambac, rosa bulgara, spezie, iris, fava tonka, patchouli, vetiver, muschio di quercia, ambra",
+   "notesEn": "lemon, bergamot, sweet orange, mint, basil, jasmine sambac, Bulgarian rose, spices, iris, tonka bean, patchouli, vetiver, oakmoss, amber",
+   "descIt": "Eau de parfum Epic con la fragranza Riserva Fresco in concentrazione piena: apertura agrumata e verde di limone, bergamotto, menta e basilico, cuore floreale-speziato, fondo di tonka, vetiver e ambra. Carattere fresco, prevalentemente estivo.",
+   "descEn": "Epic eau de parfum with the Riserva Fresco fragrance at full concentration: a citrus-green opening of lemon, bergamot, mint and basil, a floral-spicy heart, and a base of tonka, vetiver and amber. Fresh character, predominantly summer in feel.",
+   "features": [
+    "agrumato",
+    "verde_erbaceo",
+    "floreale"
+   ],
+   "intensity": "intensa",
+   "aliases": [
+    "cella epic eau de parfum riserva fresco",
+    "cella epic profumo riserva fresco"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-epic-edp-riserva-fresco.jpg"
+  },
+  {
+   "name": "Cella Colonia Classica",
+   "brand": "Cella",
+   "type": "colonia",
+   "notesIt": "agrumi, fiori di campo",
+   "notesEn": "citrus fruits, wildflowers",
+   "descIt": "Colonia storica di casa Cella, documentata dal 1897: un blend fresco di agrumi e fiori di campo nello stile delle classiche acque di colonia. Carattere fresco e leggero, prevalentemente estivo. Prodotto fuori produzione.",
+   "descEn": "Cella's historic cologne, documented since 1897: a fresh blend of citrus fruits and wildflowers in the style of classic eau de cologne. Fresh, light character, predominantly summer in feel. Discontinued product.",
+   "features": [
+    "agrumato",
+    "floreale"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "cella colonia classica",
+    "cella colonia 1897",
+    "cella classica"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-colonia-classica.jpg"
+  },
+  {
+   "name": "Cella Eau de Lavande",
+   "brand": "Cella",
+   "type": "colonia",
+   "notesIt": "lavanda",
+   "notesEn": "lavender",
+   "descIt": "Colonia storica di casa Cella alla lavanda: un profumo di lavanda dolce, pulito e delicato, nello stile delle colonie classiche. Carattere floreale e fresco, adatto a tutte le stagioni. Prodotto fuori produzione.",
+   "descEn": "Cella's historic lavender cologne: a sweet, clean and delicate lavender scent in the style of classic colognes. Floral, fresh character suited to all seasons. Discontinued product.",
+   "features": [
+    "floreale",
+    "verde_erbaceo"
+   ],
+   "intensity": "leggera",
+   "aliases": [
+    "cella eau de lavande",
+    "cella lavanda",
+    "cella colonia lavanda"
+   ],
+   "imageUrl": "https://raw.githubusercontent.com/shavinglandia-app/shavinglandia-catalogo/main/prodotti/cella-eau-de-lavande.jpg"
   }
  ]
 }
